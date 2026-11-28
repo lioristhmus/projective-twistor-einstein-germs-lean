@@ -37,4 +37,6 @@ $$
 
 Here $X_N(1)$ evaluates the degree-$N$ coefficient polynomial. On the spacetime side the theorem compares all six components of the selected section. On the ray atlas it compares the distinguished sections $I$ and $X$ and their three Gram pairings in the chosen chart frame, as well as the stored Cauchy data. For a fixed amplitude and input parameter, the section coordinates and these three pairings are constant in the chart variables. The full rank-six transition matrices, nonlinear changes of the trial atlas, and fixed finite conditioned point/spin diagrams remain outside this milestone. [Scope and build record](README.md)
 
+See also the [separate finite Laurent calculation using AxiomMath/Stacks](README.md#finite-laurent-calculation-using-axiommathstacks).
+
 This blueprint is licensed under [CC BY 4.0](LICENSE-CC-BY-4.0.md).

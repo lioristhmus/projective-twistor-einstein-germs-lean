@@ -15,9 +15,15 @@ The [proof blueprint for Theorem 6.3](BLUEPRINT.md) follows the finite and analy
 - On the ray atlas, the comparison covers the distinguished sections `I` and `X`, their three Gram pairings and the stored Cauchy data. The full componentwise comparison of the rank-six ray-bundle matrices (manuscript line 1304), nonlinear changes of trial atlas (lines 1052–1086), and fixed finite conditioned point/spin diagrams (line 1309) remain outside this milestone.
 - Some Lean comments retain line numbers from manuscript v1.0 or describe obligations at an earlier stage of the proof. Use the numbered statements in the linked v1.1 manuscript and the propositions in the checked declarations to locate the claims.
 
+## Finite Laurent calculation using AxiomMath/Stacks
+
+A separate supplement uses the projective-line Čech calculation in AxiomMath/Stacks for a finite Laurent calculation related to the source data in Paper 1. [`FiniteLaurentMiddle.exists_unique_middle`](ProjectiveTwistorEinsteinGerms/Twistor/FiniteLaurentMiddle.lean#L77) uses two Stacks lemmas to prove that the middle Laurent part is uniquely determined modulo the Čech differential. [`SourceCechDifferential.lean`](ProjectiveTwistorEinsteinGerms/Twistor/SourceCechDifferential.lean) relates the differential to the chart difference used for the source data.
+
+The six supplementary modules form a separate import closure. Their source hashes match an earlier successful build with the pinned Lean and Mathlib versions. That verification audited 87 declarations in the calculation and the port and found only `propext`, `Classical.choice`, and `Quot.sound`. The package entry point and the 4,109-module, 20-declaration audit below retain their original scope. See [third-party source and attribution](THIRD-PARTY.md#axiommathstacks).
+
 ## Source and build
 
-The [license](LICENSE) gives the terms for code and documentation. [Third-party source](THIRD-PARTY.md) identifies the bundled mathlib adaptation.
+The [license](LICENSE) gives the terms for code and documentation. [Third-party source](THIRD-PARTY.md) identifies the bundled mathlib and AxiomMath/Stacks adaptations.
 
 The [package entry point](ProjectiveTwistorEinsteinGerms.lean) imports 20 declarations whose axioms were checked. Together they cover 4,109 project modules. The rebuild for the final Theorem 6.3 declaration selected 3,785 project modules. The endpoint declarations for Theorems B.4 and 3.3 and the four endpoints for Proposition 4.1 were verified separately. Some lemmas used for Proposition 4.1 also occur in the proof of Theorem 6.3. For the forward construction in Theorem 2.4, the [checked declaration](ProjectiveTwistorEinsteinGerms/Cards/Closed/C_2_4_metric_level_generated_strict_v2.lean) shows that the ray data of the analytic normalization at ε = 1 recover a marked Einstein metric germ whose two free curvature records agree with the input. Coverage of Theorem 2.4 is partial. The results of §§7–10 are outside this release.
 

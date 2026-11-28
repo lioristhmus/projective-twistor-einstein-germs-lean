@@ -1,0 +1,84 @@
+{
+  "revision": "012108f61d7f92a6ffc35ec3f263b6da5d438125",
+  "repository": "https://github.com/AxiomMath/Stacks",
+  "license": "Apache-2.0",
+  "license_git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+  "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+  "license_fixed_root_tree_blob_verified": true,
+  "original_stack_files": 4,
+  "original_stack_bytes": 37886,
+  "math_namespace_original": "Stacks.ProjectiveSpace.Cohomology",
+  "math_namespace_port": "ProjectiveTwistorEinsteinGerms.StacksS3a",
+  "changes": [
+    "local import paths",
+    "mathematical namespace relocation only",
+    "provenance/license comment header"
+  ],
+  "files": [
+    {
+      "module": "StacksCore.Tactic.EgaSgaAttribute",
+      "path": "StacksCore/Tactic/EgaSgaAttribute.lean",
+      "bytes": 9878,
+      "sha256": "4a6bc26a770f086b204b9be63bbfc166ec8ba262facc7a3dfd9e5fd99f9368d9",
+      "imports": [
+        "Lean"
+      ],
+      "port": "ProjectiveTwistorEinsteinGerms/Ports/StacksS3a/EgaSgaAttribute.lean",
+      "port_module": "ProjectiveTwistorEinsteinGerms.Ports.StacksS3a.EgaSgaAttribute",
+      "ported_sha256": "e87e73505738a609e66190ed9e80371f7edb1d5b00796ad43b6a393ac6c1f4d4",
+      "math_namespace": "unchanged meta tooling",
+      "proof_body_changes": false,
+      "upstream_git_blob": "2637dbbc559d89151b43e1e986e331348dc1a6f4"
+    },
+    {
+      "module": "StacksCore.Tactic.StacksAttribute",
+      "path": "StacksCore/Tactic/StacksAttribute.lean",
+      "bytes": 3387,
+      "sha256": "12d2f68a0fd94dd869328b15cc9d23c9f0422a0c77e5ed1ddef00e37522c4e46",
+      "imports": [
+        "Mathlib.Tactic.CrossRefAttribute",
+        "Mathlib.Tactic.CrossRefAttribute",
+        "StacksCore.Tactic.EgaSgaAttribute"
+      ],
+      "port": "ProjectiveTwistorEinsteinGerms/Ports/StacksS3a/StacksAttribute.lean",
+      "port_module": "ProjectiveTwistorEinsteinGerms.Ports.StacksS3a.StacksAttribute",
+      "ported_sha256": "1379ec2f35d3ced55231c9d4c7307b8360b4993ec597e8b7c1cb56bdaf6c0cba",
+      "math_namespace": "unchanged meta tooling",
+      "proof_body_changes": false,
+      "upstream_git_blob": "d9c13b9a3fbfba820e6333ea62addc27ea5c42fd"
+    },
+    {
+      "module": "StacksFrontier.AlgebraicGeometry.ProjectiveSpace.Cohomology.LaurentCharts",
+      "path": "StacksFrontier/AlgebraicGeometry/ProjectiveSpace/Cohomology/LaurentCharts.lean",
+      "bytes": 10440,
+      "sha256": "21a18be14d08923b593d2a7bfefda654d3fa14b0ff9b541cec1ef81c1947e6a0",
+      "imports": [
+        "Mathlib.LinearAlgebra.Finsupp.Supported",
+        "Mathlib.RingTheory.MvPolynomial.Homogeneous",
+        "StacksCore.Tactic.StacksAttribute"
+      ],
+      "port": "ProjectiveTwistorEinsteinGerms/Ports/StacksS3a/LaurentCharts.lean",
+      "port_module": "ProjectiveTwistorEinsteinGerms.Ports.StacksS3a.LaurentCharts",
+      "ported_sha256": "84e12b0863887d718c586a9ed6c465a5b5365e040e63f83bf2e3af490285c36c",
+      "math_namespace": "ProjectiveTwistorEinsteinGerms.StacksS3a",
+      "proof_body_changes": false,
+      "upstream_git_blob": "00adf87226990f504e20c238eb75699b0975692a"
+    },
+    {
+      "module": "StacksFrontier.AlgebraicGeometry.ProjectiveSpace.Cohomology.ProjectiveLine",
+      "path": "StacksFrontier/AlgebraicGeometry/ProjectiveSpace/Cohomology/ProjectiveLine.lean",
+      "bytes": 14181,
+      "sha256": "c380e884e84cdcfcaba74ceff6cabf19c90d52197d5166a3f92cb274b858ce85",
+      "imports": [
+        "StacksFrontier.AlgebraicGeometry.ProjectiveSpace.Cohomology.LaurentCharts"
+      ],
+      "port": "ProjectiveTwistorEinsteinGerms/Ports/StacksS3a/ProjectiveLine.lean",
+      "port_module": "ProjectiveTwistorEinsteinGerms.Ports.StacksS3a.ProjectiveLine",
+      "ported_sha256": "c05aa663262e11a0343a874e7fec2b26d6fce88404638a7a2dc565b63f3a79ee",
+      "math_namespace": "ProjectiveTwistorEinsteinGerms.StacksS3a",
+      "proof_body_changes": false,
+      "upstream_git_blob": "5d957526dad2912c1198d897456dd66366fcaa7a"
+    }
+  ],
+  "compatibility": "Lean4.35 fixed mathlib verified;no upstream proof-body changes"
+}
