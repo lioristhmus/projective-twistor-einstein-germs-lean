@@ -19,7 +19,7 @@ The [proof blueprint for Theorem 6.3](BLUEPRINT.md) follows the finite and analy
 
 A separate supplement uses the projective-line Čech calculation in AxiomMath/Stacks for a finite Laurent calculation related to the source data in Paper 1. [`FiniteLaurentMiddle.exists_unique_middle`](ProjectiveTwistorEinsteinGerms/Twistor/FiniteLaurentMiddle.lean#L77) uses two Stacks lemmas to prove that the middle Laurent part is uniquely determined modulo the Čech differential. [`SourceCechDifferential.lean`](ProjectiveTwistorEinsteinGerms/Twistor/SourceCechDifferential.lean) relates the differential to the chart difference used for the source data.
 
-The six supplementary modules form a separate import closure. Their source hashes match an earlier successful build with the pinned Lean and Mathlib versions. That verification audited 87 declarations in the calculation and the port and found only `propext`, `Classical.choice`, and `Quot.sound`. The package entry point and the 4,109-module, 20-declaration audit below retain their original scope. See [third-party source and attribution](THIRD-PARTY.md#axiommathstacks).
+The six supplementary modules form a separate import closure. See the [supplement build and axiom checks](#stacks-supplement) and [upstream attribution](THIRD-PARTY.md#axiommathstacks).
 
 ## Source and build
 
@@ -27,8 +27,44 @@ The [license](LICENSE) gives the terms for code and documentation. [Third-party 
 
 The [package entry point](ProjectiveTwistorEinsteinGerms.lean) imports 20 declarations whose axioms were checked. Together they cover 4,109 project modules. The rebuild for the final Theorem 6.3 declaration selected 3,785 project modules. The endpoint declarations for Theorems B.4 and 3.3 and the four endpoints for Proposition 4.1 were verified separately. Some lemmas used for Proposition 4.1 also occur in the proof of Theorem 6.3. For the forward construction in Theorem 2.4, the [checked declaration](ProjectiveTwistorEinsteinGerms/Cards/Closed/C_2_4_metric_level_generated_strict_v2.lean) shows that the ray data of the analytic normalization at ε = 1 recover a marked Einstein metric germ whose two free curvature records agree with the input. Coverage of Theorem 2.4 is partial. The results of §§7–10 are outside this release.
 
-The toolchain is Lean 4.35.0. The Lake configuration pins mathlib to `56a005855ea17e0b0958f73ec801ae140b0a1679` and the manifest records the public Git revisions of its dependencies. With the toolchain and dependencies available, the package target is `lake build ProjectiveTwistorEinsteinGerms`. Building the full target can require substantial resources.
-
-On 28 November 2026 the package was rebuilt offline with the public Lake configuration and locally available copies of its pinned dependencies, starting with an empty project build directory. The rebuild compiled all 4,109 project modules and the package entry point. Both `lake build ProjectiveTwistorEinsteinGerms` and `lake build` exited successfully. Each of the 20 target declarations was checked with `#print axioms` after importing its own module and again after importing the package entry point. All 20 reported exactly `propext`, `Classical.choice` and `Quot.sound`. After an attribution comment was added to `CatalanMajorant.lean`, the changed module was recompiled, both package builds passed again, and the axiom check through the package entry point returned the same three axioms for all 20 declarations.
-
 The manuscript SHA-256 is `4656ea43e242db566847247a8a189417760055f0a0dd7f3efa2f71e8f3e4f379`. File hashes for this source package are in [SHA256SUMS](SHA256SUMS). From the package root, use `shasum -a 256 -c SHA256SUMS` or `sha256sum -c SHA256SUMS` to verify them.
+
+### Main formalization
+
+With Git and elan installed, run the following from an empty working directory to reproduce the main package at its tested revision. The checkout selects Lean 4.35.0. `lake env true` fetches the dependencies pinned by the manifest, including mathlib at `56a005855ea17e0b0958f73ec801ae140b0a1679`. The cache command fetches the official mathlib build artifacts.
+
+```sh
+git clone https://github.com/lioristhmus/projective-twistor-einstein-germs-lean.git main-repro
+cd main-repro
+git checkout --detach 07ffaa0bdd4e2ae8b9d1f819b8b510d016812dbd
+lake env true
+lake exe cache get
+lake build ProjectiveTwistorEinsteinGerms
+lake build
+```
+
+In the Linux arm64 reproduction, all nine dependency checkouts matched the manifest. The project started with an empty build directory. To bound resource usage, the run compiled the 4,109 project modules offline in 14 batches before running the two final build commands above. Both returned exit code 0. A check file imported only `ProjectiveTwistorEinsteinGerms` and ran `#print axioms` on each of its 20 endpoint declarations. All 20 reported exactly `propext`, `Classical.choice`, and `Quot.sound`.
+
+The original release verification on 28 November 2026 also checked each endpoint through its individual module. After an attribution comment was added to `CatalanMajorant.lean`, the changed module was recompiled, both package builds passed, and all 20 axiom checks passed again through the package entry point.
+
+### Stacks supplement
+
+The default build covers the main package. To reproduce the six-module supplement, start a second checkout alongside `main-repro` and build the six modules explicitly. Run the commands below from the **parent directory** of `main-repro`. The reproduction reused its fetched dependencies and mathlib cache by copying only `.lake/packages`. The supplement checkout started with no project build artifacts.
+
+```sh
+git clone https://github.com/lioristhmus/projective-twistor-einstein-germs-lean.git stacks-repro
+cd stacks-repro
+git checkout --detach 721a9ffea8cfe8404717a757e70e535218043a8e
+mkdir -p .lake
+cp -a ../main-repro/.lake/packages .lake/packages
+P=ProjectiveTwistorEinsteinGerms
+lake build \
+  +$P.Ports.StacksS3a.EgaSgaAttribute \
+  +$P.Ports.StacksS3a.StacksAttribute \
+  +$P.Ports.StacksS3a.LaurentCharts \
+  +$P.Ports.StacksS3a.ProjectiveLine \
+  +$P.Twistor.FiniteLaurentMiddle \
+  +$P.Twistor.SourceCechDifferential
+```
+
+The six-module build returned exit code 0. After importing `ProjectiveTwistorEinsteinGerms.Twistor.SourceCechDifferential`, the reproduction checked 17 selected declarations (five from `FiniteLaurentMiddle`, nine from `SourceCechDifferential`, and three from the Stacks port). Each reported exactly `propext`, `Classical.choice`, and `Quot.sound`. An earlier audit of the same supplement sources checked 87 declarations in the calculation and the port and found only these axioms. The main-package build above was tested at `07ffaa0`. The run at `721a9ff` targeted the supplement.
