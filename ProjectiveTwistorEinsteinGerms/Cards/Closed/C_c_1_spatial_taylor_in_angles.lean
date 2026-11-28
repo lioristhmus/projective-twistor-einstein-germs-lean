@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_spatial_taylor_in_angles_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_amp_coeff_spatial_deriv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_spatial_radial_eval
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_spatial_taylor_in_angles : T_c_1_spatial_taylor_in_angles := S_c_1_spatial_taylor_in_angles_v1 C_6_amp_coeff_spatial_deriv C_c_1_spatial_radial_eval
+
+end ProjectiveTwistorEinsteinGerms.Cards

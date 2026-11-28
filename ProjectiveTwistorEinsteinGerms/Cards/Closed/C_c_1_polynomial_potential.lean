@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_polynomial_potential_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_ricci_formula
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_lap_onto
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_pderiv_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_sym_grad_potential
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_polynomial_potential : T_c_1_polynomial_potential := S_c_1_polynomial_potential_v1 C_5_poly_ricci_formula C_5_poly_lap_onto C_5_poly_pderiv_hom C_5_poly_sym_grad_potential
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_family_geodesic_flow_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_christoffel_cauchy_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_uniform_geodesic_flow
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_near_identity_cauchy
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_complex_geodesic_endpoint
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_family_geodesic_flow : T_4_2_family_geodesic_flow := S_4_2_family_geodesic_flow_v1 C_4_1_christoffel_cauchy_bound C_4_1_uniform_geodesic_flow C_4_1_near_identity_cauchy C_4_2_complex_geodesic_endpoint
+
+end ProjectiveTwistorEinsteinGerms.Cards

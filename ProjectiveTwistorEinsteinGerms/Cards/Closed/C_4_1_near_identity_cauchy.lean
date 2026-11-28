@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_1_near_identity_cauchy_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_fderiv_cauchy_bound
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_1_near_identity_cauchy : T_4_1_near_identity_cauchy := S_4_1_near_identity_cauchy_v1 C_holo_fderiv_cauchy_bound
+
+end ProjectiveTwistorEinsteinGerms.Cards

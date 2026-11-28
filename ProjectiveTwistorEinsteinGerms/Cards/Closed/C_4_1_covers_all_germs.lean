@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_1_covers_all_germs_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_general_germ_converse
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_factorial_iff_record
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_record_realization
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_marked_isometry_uniqueness
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_1_covers_all_germs : T_4_1_covers_all_germs := S_4_1_covers_all_germs_v1 C_4_1_general_germ_converse C_4_1_factorial_iff_record C_4_1_record_realization C_4_1_marked_isometry_uniqueness
+
+end ProjectiveTwistorEinsteinGerms.Cards

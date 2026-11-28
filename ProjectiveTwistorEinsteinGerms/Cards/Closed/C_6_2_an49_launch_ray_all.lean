@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an49_launch_ray_all_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_ray_object_pullback
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_holo_contact
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_moser_overlap_atlas_same
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an19_conj_ray_object
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an49_launch_ray_all : T_6_2_an49_launch_ray_all := S_6_2_an49_launch_ray_all_v1 C_4_3_ray_object_pullback C_5_flat_charts_holo_contact C_6_2_moser_overlap_atlas_same C_6_2_an19_conj_ray_object
+
+end ProjectiveTwistorEinsteinGerms.Cards

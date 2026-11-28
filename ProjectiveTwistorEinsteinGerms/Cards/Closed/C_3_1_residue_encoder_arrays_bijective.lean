@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_residue_encoder_arrays_bijective_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_encoder_formula
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_residue_encoder_arrays_bijective : T_3_1_residue_encoder_arrays_bijective := S_3_1_residue_encoder_arrays_bijective_v1 C_3_1_residue_encoder_formula
+
+end ProjectiveTwistorEinsteinGerms.Cards

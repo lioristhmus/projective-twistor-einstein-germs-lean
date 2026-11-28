@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_1_ray_jet_identity_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_ray_contraction_hasDerivAt
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_1_ray_jet_identity : T_4_1_ray_jet_identity := S_4_1_ray_jet_identity_v1 C_4_1_ray_contraction_hasDerivAt
+
+end ProjectiveTwistorEinsteinGerms.Cards

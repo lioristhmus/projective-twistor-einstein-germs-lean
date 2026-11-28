@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_geodesic_covariant_jacobi_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_geodesic_first_variation
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_connection_variation
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_raised_curvature_contract
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_christoffel_levi_civita
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_geodesic_covariant_jacobi : T_5_3_geodesic_covariant_jacobi := S_5_3_geodesic_covariant_jacobi_v1 C_5_3_geodesic_first_variation C_5_3_connection_variation C_4_raised_curvature_contract C_4_christoffel_levi_civita
+
+end ProjectiveTwistorEinsteinGerms.Cards

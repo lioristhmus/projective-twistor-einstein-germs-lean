@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_integral_graph_derivative_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_integral_graph_derivative : T_4_2_integral_graph_derivative := S_4_2_integral_graph_derivative_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

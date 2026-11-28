@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_central_stored_nine_covectors_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_central_stored_north_gradient
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_north_graph_covector_apply
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_local
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_central_stored_nine_covectors : T_6_3_central_stored_nine_covectors := S_6_3_central_stored_nine_covectors_v1 C_6_3_central_stored_north_gradient C_6_3_north_graph_covector_apply C_4_2_sky_branch C_4_2_hit_estimates C_4_2_sky_local
+
+end ProjectiveTwistorEinsteinGerms.Cards

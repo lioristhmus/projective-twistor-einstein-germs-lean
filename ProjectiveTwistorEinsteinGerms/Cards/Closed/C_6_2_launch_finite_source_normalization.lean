@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_launch_finite_source_normalization_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_launch_finite_source_normalization : T_6_2_launch_finite_source_normalization := S_6_2_launch_finite_source_normalization_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

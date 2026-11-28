@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_cech_power_series_family_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_series_differentiable
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_cech_power_series_family : T_3_1_cech_power_series_family := S_3_1_cech_power_series_family_v1 C_holo_series_differentiable
+
+end ProjectiveTwistorEinsteinGerms.Cards

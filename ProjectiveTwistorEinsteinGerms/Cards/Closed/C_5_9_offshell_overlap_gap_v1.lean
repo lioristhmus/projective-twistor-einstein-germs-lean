@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_9_offshell_overlap_gap_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_9_offshell_overlap_gap_v1 : T_5_9_offshell_overlap_gap_v1 := S_5_9_offshell_overlap_gap_v1_v1 C_4_2_hit_estimates
+
+end ProjectiveTwistorEinsteinGerms.Cards

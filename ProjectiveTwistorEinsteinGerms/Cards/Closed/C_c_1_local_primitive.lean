@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_local_primitive_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_circle_integral_differentiable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_double_primitive
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_pderiv_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_local_primitive : T_c_1_local_primitive := S_c_1_local_primitive_v1 C_holo_circle_integral_differentiable C_5_double_primitive C_5_poly_pderiv_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

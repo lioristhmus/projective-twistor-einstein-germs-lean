@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_canonical_transverse_hit_jet_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_inner
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_canonical_transverse_hit_jet : T_6_3_canonical_transverse_hit_jet := S_6_3_canonical_transverse_hit_jet_v1 C_6_jet_multivariate_comp_lift C_6_jet_multivariate_comp_inner C_6_jet_trunc_lift C_6_jet_trunc_ring_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

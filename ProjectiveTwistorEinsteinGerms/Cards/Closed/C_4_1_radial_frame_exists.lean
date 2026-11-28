@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_1_radial_frame_exists_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_family_radial_frame
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_1_radial_frame_exists : T_4_1_radial_frame_exists := S_4_1_radial_frame_exists_v1 C_4_1_family_radial_frame
+
+end ProjectiveTwistorEinsteinGerms.Cards

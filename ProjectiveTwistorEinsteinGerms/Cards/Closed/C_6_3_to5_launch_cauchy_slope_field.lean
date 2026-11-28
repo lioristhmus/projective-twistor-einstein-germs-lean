@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_to5_launch_cauchy_slope_field_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_to5_sky_kod_eq_graph_fderiv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_to5_velocity_eq_field
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_to5_launch_cauchy_slope_field : T_6_3_to5_launch_cauchy_slope_field := S_6_3_to5_launch_cauchy_slope_field_v1 C_6_3_to5_sky_kod_eq_graph_fderiv C_6_3_to5_velocity_eq_field
+
+end ProjectiveTwistorEinsteinGerms.Cards

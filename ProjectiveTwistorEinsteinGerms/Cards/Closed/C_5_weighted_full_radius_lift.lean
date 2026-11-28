@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_weighted_full_radius_lift_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_weighted_scalar_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_weighted_overlap
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_H0
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_weighted_full_radius_lift : T_5_weighted_full_radius_lift := S_5_weighted_full_radius_lift_v1 C_5_weighted_scalar_lift C_5_weighted_overlap C_p1p1_cech_H0
+
+end ProjectiveTwistorEinsteinGerms.Cards

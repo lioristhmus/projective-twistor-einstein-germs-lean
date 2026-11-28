@@ -1,0 +1,19 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_symbol_rep_facts_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_pderiv_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_ricci_formula
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_weyl_killing
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_record_linear
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_killing_schouten
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_div_hess
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_ddiv_target
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_radial_basic
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_symbol_rep_facts : T_5_symbol_rep_facts := S_5_symbol_rep_facts_v1 C_5_poly_pderiv_hom C_5_poly_ricci_formula C_5_symbol_weyl_killing C_5_symbol_record_linear C_5_symbol_killing_schouten C_5_symbol_div_hess C_5_symbol_ddiv_target C_5_symbol_radial_basic
+
+end ProjectiveTwistorEinsteinGerms.Cards

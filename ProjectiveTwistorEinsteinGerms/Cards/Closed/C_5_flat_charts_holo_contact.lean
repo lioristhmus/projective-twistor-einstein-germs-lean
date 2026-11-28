@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_flat_charts_holo_contact_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_cocycle
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_contact
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_flat_charts_holo_contact : T_5_flat_charts_holo_contact := S_5_flat_charts_holo_contact_v1 C_5_flat_charts_cocycle C_5_flat_charts_contact
+
+end ProjectiveTwistorEinsteinGerms.Cards

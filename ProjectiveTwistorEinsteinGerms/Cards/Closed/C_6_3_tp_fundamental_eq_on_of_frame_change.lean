@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_tp_fundamental_eq_on_of_frame_change_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_optical_fundamental_eq_on_same_potential
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_optical_potential_constant_frame_change
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_tp_fundamental_eq_on_of_frame_change : T_6_3_tp_fundamental_eq_on_of_frame_change := S_6_3_tp_fundamental_eq_on_of_frame_change_v1 C_5_3_optical_fundamental_eq_on_same_potential C_5_3_optical_potential_constant_frame_change
+
+end ProjectiveTwistorEinsteinGerms.Cards

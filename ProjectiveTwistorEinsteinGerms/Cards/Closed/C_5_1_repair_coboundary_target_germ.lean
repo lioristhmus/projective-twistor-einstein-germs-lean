@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_1_repair_coboundary_target_germ_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_contact
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_cocycle
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_1_repair_coboundary_target_germ : T_5_1_repair_coboundary_target_germ := S_5_1_repair_coboundary_target_germ_v1 C_5_flat_charts_contact C_5_flat_charts_cocycle
+
+end ProjectiveTwistorEinsteinGerms.Cards

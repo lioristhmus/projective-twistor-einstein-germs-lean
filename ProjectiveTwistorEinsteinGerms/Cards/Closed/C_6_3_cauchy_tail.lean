@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_cauchy_tail_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_taylor_coeff_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_taylor_hasSum
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_geometric_tail
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_cauchy_tail : T_6_3_cauchy_tail := S_6_3_cauchy_tail_v1 C_6_3_taylor_coeff_bound C_6_3_taylor_hasSum C_6_3_geometric_tail
+
+end ProjectiveTwistorEinsteinGerms.Cards

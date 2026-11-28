@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_joint_initialized_tractor_transport_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_linear
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_linear_ode_star
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_joint_initialized_tractor_transport : T_5_3_joint_initialized_tractor_transport := S_5_3_joint_initialized_tractor_transport_v1 C_4_2_tractor_linear C_holo_linear_ode_star C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

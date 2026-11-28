@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_actual_time_jet_eq_on_of_launch_germ_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_amp_coeff_spatial_deriv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_trunc_formula
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_actual_time_jet_eq_on_of_launch_germ : T_6_3_actual_time_jet_eq_on_of_launch_germ := S_6_3_actual_time_jet_eq_on_of_launch_germ_v1 C_6_amp_coeff_spatial_deriv C_6_jet_coeff_trunc_formula C_5_jet_coeff_basic
+
+end ProjectiveTwistorEinsteinGerms.Cards

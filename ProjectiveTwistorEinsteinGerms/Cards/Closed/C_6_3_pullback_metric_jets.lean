@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_pullback_metric_jets_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_partial_fderiv_apply
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_tg_jet_trunc_finset_sum
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_vec
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_amp_coeff_spatial_deriv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_trunc_formula
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_pullback_metric_jets : T_6_3_pullback_metric_jets := S_6_3_pullback_metric_jets_v1 C_6_3_partial_fderiv_apply C_6_3_tg_jet_trunc_finset_sum C_6_jet_multivariate_comp_vec C_6_amp_coeff_spatial_deriv C_6_jet_coeff_trunc_formula C_6_jet_trunc_ring_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

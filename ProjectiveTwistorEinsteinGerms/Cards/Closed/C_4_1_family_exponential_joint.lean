@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_1_family_exponential_joint_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_uniform_geodesic_flow
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_real_geodesic_hessian
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_pullback_near_identity_bounds
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_near_identity_cauchy
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_christoffel_cauchy_bound
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_1_family_exponential_joint : T_4_1_family_exponential_joint := S_4_1_family_exponential_joint_v1 C_4_1_uniform_geodesic_flow C_4_1_real_geodesic_hessian C_4_1_pullback_near_identity_bounds C_4_1_near_identity_cauchy C_4_1_christoffel_cauchy_bound
+
+end ProjectiveTwistorEinsteinGerms.Cards

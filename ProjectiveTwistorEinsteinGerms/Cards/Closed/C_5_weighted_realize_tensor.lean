@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_weighted_realize_tensor_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_weighted_primitive_holomorphic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_double_primitive
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_weighted_ray_transition
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_weighted_overlap
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_delta_delta
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_weighted_realize_tensor : T_5_weighted_realize_tensor := S_5_weighted_realize_tensor_v2 C_5_weighted_primitive_holomorphic C_5_double_primitive C_5_weighted_ray_transition C_5_weighted_overlap C_p1p1_cech_delta_delta
+
+end ProjectiveTwistorEinsteinGerms.Cards

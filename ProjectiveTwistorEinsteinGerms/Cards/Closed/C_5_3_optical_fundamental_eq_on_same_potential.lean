@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_optical_fundamental_eq_on_same_potential_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_solution_transport
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_optical_fundamental_eq_on_same_potential : T_5_3_optical_fundamental_eq_on_same_potential := S_5_3_optical_fundamental_eq_on_same_potential_v1 C_5_3_solution_transport
+
+end ProjectiveTwistorEinsteinGerms.Cards

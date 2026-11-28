@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_stored_interchart_multiplier_readout_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hilbert_transition
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_stored_interchart_multiplier_readout : T_6_3_stored_interchart_multiplier_readout := S_6_3_stored_interchart_multiplier_readout_v1 C_4_2_hilbert_transition
+
+end ProjectiveTwistorEinsteinGerms.Cards

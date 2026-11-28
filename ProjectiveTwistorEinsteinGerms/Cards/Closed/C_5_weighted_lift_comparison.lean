@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_weighted_lift_comparison_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_weighted_hessian_eval
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_weighted_hessian_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_weighted_tensor_injective
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_H0
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_weighted_lift_comparison : T_5_weighted_lift_comparison := S_5_weighted_lift_comparison_v2 C_5_weighted_hessian_eval C_5_weighted_hessian_hom C_5_weighted_tensor_injective C_p1p1_cech_H0
+
+end ProjectiveTwistorEinsteinGerms.Cards

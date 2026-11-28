@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_9_rehit_overlap_factors_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft14_step_jet_calculus_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an18_clock_family
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an20_clock1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an32_time_clock
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_compact_parameter_inverse
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_congruent
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_9_rehit_overlap_factors_v1 : T_5_9_rehit_overlap_factors_v1 := S_5_9_rehit_overlap_factors_v1_v1 C_5_ft14_step_jet_calculus_v1 C_6_2_an18_clock_family C_6_2_an20_clock1 C_6_2_an32_time_clock C_6_2_compact_parameter_inverse C_6_jet_multivariate_comp_congruent
+
+end ProjectiveTwistorEinsteinGerms.Cards

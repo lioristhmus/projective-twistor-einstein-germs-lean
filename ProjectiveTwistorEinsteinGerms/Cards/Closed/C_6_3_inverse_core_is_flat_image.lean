@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_inverse_core_is_flat_image_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_inverse_core_is_flat_image : T_6_3_inverse_core_is_flat_image := S_6_3_inverse_core_is_flat_image_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

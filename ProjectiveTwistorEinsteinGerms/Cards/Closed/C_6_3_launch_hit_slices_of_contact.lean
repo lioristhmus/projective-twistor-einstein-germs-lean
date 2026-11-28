@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_launch_hit_slices_of_contact_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_launch_fresh_optics_to_fresh
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_launch_hit_slices_of_contact : T_6_3_launch_hit_slices_of_contact := S_6_3_launch_hit_slices_of_contact_v1 C_6_2_launch_fresh_optics_to_fresh
+
+end ProjectiveTwistorEinsteinGerms.Cards

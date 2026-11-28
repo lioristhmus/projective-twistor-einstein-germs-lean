@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_sky_glue_speed_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch_estimates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_flow_reparam
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_speed
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_unique
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_sky_glue_speed : T_4_2_sky_glue_speed := S_4_2_sky_glue_speed_v1 C_4_2_sky_branch C_4_2_sky_branch_estimates C_4_2_flow_reparam C_4_2_hit_speed C_4_2_hit_unique
+
+end ProjectiveTwistorEinsteinGerms.Cards

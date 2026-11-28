@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_cech_family_exists_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_laurent_taylor_expansion
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_laurent_coeff_bound_uniform
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_coeff_family_holomorphic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_series_split_family
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_cech_family_exists : T_3_1_cech_family_exists := S_3_1_cech_family_exists_v1 C_3_1_cech_laurent_taylor_expansion C_3_1_cech_laurent_coeff_bound_uniform C_3_1_cech_coeff_family_holomorphic C_3_1_cech_series_split_family
+
+end ProjectiveTwistorEinsteinGerms.Cards

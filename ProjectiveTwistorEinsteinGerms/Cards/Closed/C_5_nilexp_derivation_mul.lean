@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_nilexp_derivation_mul_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_finite_cauchy_product
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_nilexp_derivation_mul : T_5_nilexp_derivation_mul := S_5_nilexp_derivation_mul_v1 C_5_finite_cauchy_product
+
+end ProjectiveTwistorEinsteinGerms.Cards

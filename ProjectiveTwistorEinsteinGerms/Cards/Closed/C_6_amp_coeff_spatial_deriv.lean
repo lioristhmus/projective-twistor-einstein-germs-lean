@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_amp_coeff_spatial_deriv_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_amp_coeff_circle
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_circle_integral_differentiable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_circle_integral_iteratedFDeriv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_iteratedFDeriv_comp_affine
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_amp_coeff_spatial_deriv : T_6_amp_coeff_spatial_deriv := S_6_amp_coeff_spatial_deriv_v1 C_6_jet_amp_coeff_circle C_holo_osgood C_holo_circle_integral_differentiable C_holo_circle_integral_iteratedFDeriv C_holo_iteratedFDeriv_comp_affine
+
+end ProjectiveTwistorEinsteinGerms.Cards

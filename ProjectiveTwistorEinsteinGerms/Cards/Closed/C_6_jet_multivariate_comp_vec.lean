@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_jet_multivariate_comp_vec_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_congruent
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_jet_multivariate_comp_vec : T_6_jet_multivariate_comp_vec := S_6_jet_multivariate_comp_vec_v1 C_6_jet_multivariate_comp_congruent
+
+end ProjectiveTwistorEinsteinGerms.Cards

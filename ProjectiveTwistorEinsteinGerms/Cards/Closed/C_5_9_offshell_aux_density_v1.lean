@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_9_offshell_aux_density_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_null_readout
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_kodaira
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_sky_screen_evaluation
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_9_offshell_aux_density_v1 : T_5_9_offshell_aux_density_v1 := S_5_9_offshell_aux_density_v1_v1 C_4_2_null_readout C_4_2_sky_kodaira C_5_3_sky_screen_evaluation
+
+end ProjectiveTwistorEinsteinGerms.Cards

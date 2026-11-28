@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_tractor_transport_null_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_linear
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_tractor_canonical_algebra
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_transport_parallel
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_geodesic_metric_conservation
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_tractor_transport_null : T_4_2_tractor_transport_null := S_4_2_tractor_transport_null_v1 C_4_2_tractor_linear C_4_tractor_canonical_algebra C_4_2_tractor_transport_parallel C_4_2_geodesic_metric_conservation
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_1_factorial_realization_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_record_realization
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_factorial_iff_record
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_1_factorial_realization : T_4_1_factorial_realization := S_4_1_factorial_realization_v1 C_4_1_record_realization C_4_1_factorial_iff_record
+
+end ProjectiveTwistorEinsteinGerms.Cards

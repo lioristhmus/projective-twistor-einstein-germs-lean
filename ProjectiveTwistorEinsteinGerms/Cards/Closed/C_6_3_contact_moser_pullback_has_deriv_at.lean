@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_contact_moser_pullback_has_deriv_at_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_analytic_at_generation_flat_model_form
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_contact_moser_pullback_has_deriv_at : T_6_3_contact_moser_pullback_has_deriv_at := S_6_3_contact_moser_pullback_has_deriv_at_v1 C_6_3_analytic_at_generation_flat_model_form
+
+end ProjectiveTwistorEinsteinGerms.Cards

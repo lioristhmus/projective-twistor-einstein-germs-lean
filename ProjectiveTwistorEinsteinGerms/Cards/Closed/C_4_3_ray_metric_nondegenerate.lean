@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_ray_metric_nondegenerate_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_screen_decomposition
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_ray_metric_nondegenerate : T_4_3_ray_metric_nondegenerate := S_4_3_ray_metric_nondegenerate_v1 C_4_3_screen_decomposition
+
+end ProjectiveTwistorEinsteinGerms.Cards

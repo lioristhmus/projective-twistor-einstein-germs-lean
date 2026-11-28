@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_amp_coeff_coordinate_partial_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_amp_coeff_spatial_deriv
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_amp_coeff_coordinate_partial : T_6_3_amp_coeff_coordinate_partial := S_6_3_amp_coeff_coordinate_partial_v1 C_6_amp_coeff_spatial_deriv
+
+end ProjectiveTwistorEinsteinGerms.Cards

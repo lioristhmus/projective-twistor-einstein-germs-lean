@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_joint_readout_jets_after_composition_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_vec
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_residue
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_joint_readout_jets_after_composition : T_6_3_joint_readout_jets_after_composition := S_6_3_joint_readout_jets_after_composition_v1 C_6_jet_multivariate_comp_vec C_6_jet_trunc_residue
+
+end ProjectiveTwistorEinsteinGerms.Cards

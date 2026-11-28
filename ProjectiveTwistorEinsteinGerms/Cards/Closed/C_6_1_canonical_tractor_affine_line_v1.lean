@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_1_canonical_tractor_affine_line_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_const_data
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_transport_null
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_1_canonical_tractor_affine_line_v1 : T_6_1_canonical_tractor_affine_line_v1 := S_6_1_canonical_tractor_affine_line_v1_v1 C_4_2_tractor_const_data C_4_2_tractor_transport_null
+
+end ProjectiveTwistorEinsteinGerms.Cards

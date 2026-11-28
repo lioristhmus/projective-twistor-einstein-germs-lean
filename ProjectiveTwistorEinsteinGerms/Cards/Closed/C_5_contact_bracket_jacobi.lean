@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_contact_bracket_jacobi_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_contact_field_commutator
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_contact_bracket_jacobi : T_5_contact_bracket_jacobi := S_5_contact_bracket_jacobi_v1 C_5_contact_field_commutator
+
+end ProjectiveTwistorEinsteinGerms.Cards

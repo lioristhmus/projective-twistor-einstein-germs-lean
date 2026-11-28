@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_1_family_exponential_chart_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_family_exponential_joint
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_1_family_exponential_chart : T_4_1_family_exponential_chart := S_4_1_family_exponential_chart_v1 C_4_1_family_exponential_joint
+
+end ProjectiveTwistorEinsteinGerms.Cards

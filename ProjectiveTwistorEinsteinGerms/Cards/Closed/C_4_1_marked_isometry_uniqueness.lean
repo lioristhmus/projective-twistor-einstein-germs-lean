@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_1_marked_isometry_uniqueness_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_exists_normal_isometric
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_record_fixed_mark_invariant
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_2_4_fixed_mark_isometric_trans
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_a_4_formal_marked_normal_uniqueness
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_1_marked_isometry_uniqueness : T_4_1_marked_isometry_uniqueness := S_4_1_marked_isometry_uniqueness_v1 C_4_1_exists_normal_isometric C_4_1_record_fixed_mark_invariant C_2_4_fixed_mark_isometric_trans C_a_4_formal_marked_normal_uniqueness
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_hit_cocycle_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_flow_reparam
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_hit_cocycle : T_4_2_hit_cocycle := S_4_2_hit_cocycle_v1 C_4_2_hit_estimates C_4_2_flow_reparam
+
+end ProjectiveTwistorEinsteinGerms.Cards

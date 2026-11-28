@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_native_optical_column_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_native_optical_jet_analytic
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_native_optical_column : T_5_3_native_optical_column := S_5_3_native_optical_column_v1 C_5_3_native_optical_jet_analytic
+
+end ProjectiveTwistorEinsteinGerms.Cards

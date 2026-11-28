@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_jet_coeff_vanish_of_bound_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_taylor_coeff_bound
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_jet_coeff_vanish_of_bound : T_6_jet_coeff_vanish_of_bound := S_6_jet_coeff_vanish_of_bound_v1 C_6_3_taylor_coeff_bound
+
+end ProjectiveTwistorEinsteinGerms.Cards

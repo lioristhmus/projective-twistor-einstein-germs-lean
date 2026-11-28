@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_cut_jacobi_initial_data_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_cut_jacobi_null_constraints
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_geodesic_covariant_jacobi
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_cut_jacobi_initial_data : T_5_3_cut_jacobi_initial_data := S_5_3_cut_jacobi_initial_data_v1 C_5_3_cut_jacobi_null_constraints C_5_3_geodesic_covariant_jacobi
+
+end ProjectiveTwistorEinsteinGerms.Cards

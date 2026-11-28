@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an49_core_construction_v2_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an9_original_family_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an9_material_sky_hit_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an9_moser_supply_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an38_stored_supply_v2
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an49_core_construction_v2 : T_6_2_an49_core_construction_v2 := S_6_2_an49_core_construction_v2_v1 C_6_2_an9_original_family_v2 C_6_2_an9_material_sky_hit_v2 C_6_2_an9_moser_supply_v2 C_6_2_an38_stored_supply_v2
+
+end ProjectiveTwistorEinsteinGerms.Cards

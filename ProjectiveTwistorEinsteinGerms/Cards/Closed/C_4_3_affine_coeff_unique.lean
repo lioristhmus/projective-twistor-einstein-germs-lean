@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_affine_coeff_unique_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_glue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_negative
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_affine_coeff_unique : T_4_3_affine_coeff_unique := S_4_3_affine_coeff_unique_v1 C_4_3_sky_glue C_p1p1_section_negative
+
+end ProjectiveTwistorEinsteinGerms.Cards

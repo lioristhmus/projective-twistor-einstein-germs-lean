@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_launch_direct_analytic_normalization_v2_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_fnc_analytic_supply_v2
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_launch_direct_analytic_normalization_v2 : T_6_2_launch_direct_analytic_normalization_v2 := S_6_2_launch_direct_analytic_normalization_v2_v1 C_6_2_fnc_analytic_supply_v2
+
+end ProjectiveTwistorEinsteinGerms.Cards

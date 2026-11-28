@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_3_radial_vacuum_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_radial_curvature
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_curv_deriv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_euler
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_3_radial_vacuum : T_c_3_radial_vacuum := S_c_3_radial_vacuum_v1 C_5_poly_radial_curvature C_5_poly_curv_deriv C_5_poly_euler
+
+end ProjectiveTwistorEinsteinGerms.Cards

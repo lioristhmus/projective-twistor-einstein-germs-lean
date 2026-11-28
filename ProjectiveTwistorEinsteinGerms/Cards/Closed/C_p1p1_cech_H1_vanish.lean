@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_p1p1_cech_H1_vanish_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_H1_vanish_family
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_p1p1_cech_H1_vanish : T_p1p1_cech_H1_vanish := S_p1p1_cech_H1_vanish_v1 C_p1p1_cech_H1_vanish_family
+
+end ProjectiveTwistorEinsteinGerms.Cards

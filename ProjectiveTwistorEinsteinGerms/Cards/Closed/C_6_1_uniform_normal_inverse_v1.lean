@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_1_uniform_normal_inverse_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_family_exponential_joint
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_family_hit_flow_data
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_1_uniform_contraction_inverse_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_1_uniform_normal_inverse_v1 : T_6_1_uniform_normal_inverse_v1 := S_6_1_uniform_normal_inverse_v1_v1 C_4_1_family_exponential_joint C_4_2_family_hit_flow_data C_6_1_uniform_contraction_inverse_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

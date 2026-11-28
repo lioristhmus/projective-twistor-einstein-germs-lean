@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_optical_potential_constant_frame_change_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_schwarzian_constant_frame_conjugacy
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_optical_potential_constant_frame_change : T_5_3_optical_potential_constant_frame_change := S_5_3_optical_potential_constant_frame_change_v1 C_5_3_schwarzian_constant_frame_conjugacy
+
+end ProjectiveTwistorEinsteinGerms.Cards

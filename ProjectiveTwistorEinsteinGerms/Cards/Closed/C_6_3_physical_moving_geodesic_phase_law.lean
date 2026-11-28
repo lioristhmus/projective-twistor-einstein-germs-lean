@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_physical_moving_geodesic_phase_law_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_physical_moving_geodesic_phase_law : T_6_3_physical_moving_geodesic_phase_law := S_6_3_physical_moving_geodesic_phase_law_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

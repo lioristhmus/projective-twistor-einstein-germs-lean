@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an48_optics_bundle_base_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an18_clock_family
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an20_clock1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an48_optics_bundle_base : T_6_2_an48_optics_bundle_base := S_6_2_an48_optics_bundle_base_v1 C_6_2_an18_clock_family C_6_2_an20_clock1
+
+end ProjectiveTwistorEinsteinGerms.Cards

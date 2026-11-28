@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_metric_screen_ricci_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_metric_null_terms
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_metric_screen_ricci : T_5_3_metric_screen_ricci := S_5_3_metric_screen_ricci_v1 C_5_3_metric_null_terms
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_symbol_ricci_gauge_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_contracted_bianchi
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_schouten_eta
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_euler
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_pderiv_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_symbol_ricci_gauge : T_5_symbol_ricci_gauge := S_5_symbol_ricci_gauge_v1 C_5_poly_contracted_bianchi C_5_poly_schouten_eta C_5_poly_euler C_5_poly_pderiv_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

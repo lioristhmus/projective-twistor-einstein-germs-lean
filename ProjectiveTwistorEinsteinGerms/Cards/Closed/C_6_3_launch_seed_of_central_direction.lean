@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_launch_seed_of_central_direction_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_launch_seed_of_central_direction : T_6_3_launch_seed_of_central_direction := S_6_3_launch_seed_of_central_direction_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

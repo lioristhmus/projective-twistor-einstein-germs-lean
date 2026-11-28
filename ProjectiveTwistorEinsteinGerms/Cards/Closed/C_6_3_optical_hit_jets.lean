@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_optical_hit_jets_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_trunc_formula
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_vec
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_matrix_mul
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_optical_hit_jets : T_6_3_optical_hit_jets := S_6_3_optical_hit_jets_v1 C_6_jet_coeff_trunc_formula C_6_jet_multivariate_comp_vec C_6_jet_trunc_matrix_mul
+
+end ProjectiveTwistorEinsteinGerms.Cards

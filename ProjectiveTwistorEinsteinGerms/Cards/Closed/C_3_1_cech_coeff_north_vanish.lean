@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_cech_coeff_north_vanish_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_circle_integral_swap
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_circle_integral_param_continuous
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_slice_vanish
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_cech_coeff_north_vanish : T_3_1_cech_coeff_north_vanish := S_3_1_cech_coeff_north_vanish_v1 C_circle_integral_swap C_circle_integral_param_continuous C_3_1_cech_slice_vanish
+
+end ProjectiveTwistorEinsteinGerms.Cards

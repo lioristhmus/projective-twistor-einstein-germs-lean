@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_to5_sky_kod_eq_graph_fderiv_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_to5_k5_alpha_fderiv_jet1_comp
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_to5_sky_kod_eq_graph_fderiv : T_6_3_to5_sky_kod_eq_graph_fderiv := S_6_3_to5_sky_kod_eq_graph_fderiv_v1 C_6_3_to5_k5_alpha_fderiv_jet1_comp
+
+end ProjectiveTwistorEinsteinGerms.Cards

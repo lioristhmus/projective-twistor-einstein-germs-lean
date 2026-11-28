@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an49_aux_kernel_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_sky_screen_evaluation
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_kodaira
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_null_readout
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an49_aux_kernel : T_6_2_an49_aux_kernel := S_6_2_an49_aux_kernel_v1 C_5_3_sky_screen_evaluation C_4_2_sky_kodaira C_4_2_null_readout
+
+end ProjectiveTwistorEinsteinGerms.Cards

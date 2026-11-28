@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_p1p1_cech_laurent_split_holo_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_circle_integral_differentiable
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_p1p1_cech_laurent_split_holo : T_p1p1_cech_laurent_split_holo := S_p1p1_cech_laurent_split_holo_v1 C_holo_circle_integral_differentiable
+
+end ProjectiveTwistorEinsteinGerms.Cards

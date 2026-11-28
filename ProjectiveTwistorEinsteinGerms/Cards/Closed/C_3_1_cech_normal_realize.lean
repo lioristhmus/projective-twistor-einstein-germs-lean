@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_cech_normal_realize_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_series_differentiable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_domain_geometry
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_normal_uniform_bound
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_cech_normal_realize : T_3_1_cech_normal_realize := S_3_1_cech_normal_realize_v1 C_holo_series_differentiable C_3_1_cech_domain_geometry C_3_1_cech_normal_uniform_bound
+
+end ProjectiveTwistorEinsteinGerms.Cards

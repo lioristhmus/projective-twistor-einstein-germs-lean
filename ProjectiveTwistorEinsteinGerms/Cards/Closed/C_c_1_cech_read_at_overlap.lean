@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_cech_read_at_overlap_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_cocycle
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_cech_read_at_overlap : T_c_1_cech_read_at_overlap := S_c_1_cech_read_at_overlap_v1 C_5_flat_charts_cocycle
+
+end ProjectiveTwistorEinsteinGerms.Cards

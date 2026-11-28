@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_poly_contracted_bianchi_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_ricci_formula
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_poly_contracted_bianchi : T_5_poly_contracted_bianchi := S_5_poly_contracted_bianchi_v1 C_5_poly_ricci_formula
+
+end ProjectiveTwistorEinsteinGerms.Cards

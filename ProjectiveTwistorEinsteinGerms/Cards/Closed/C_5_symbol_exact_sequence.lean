@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_symbol_exact_sequence_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_rep_facts
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_pi_iota
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_kernel
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_image
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_dm_surjective
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_q2_zero
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_symbol_exact_sequence : T_5_symbol_exact_sequence := S_5_symbol_exact_sequence_v1 C_5_symbol_rep_facts C_5_symbol_pi_iota C_5_symbol_kernel C_5_symbol_image C_5_symbol_dm_surjective C_5_symbol_q2_zero
+
+end ProjectiveTwistorEinsteinGerms.Cards

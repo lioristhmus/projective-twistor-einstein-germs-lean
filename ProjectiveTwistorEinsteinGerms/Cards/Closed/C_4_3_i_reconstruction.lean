@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_i_reconstruction_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_marked_einstein
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_metric_unique
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_i_reconstruction : T_4_3_i_reconstruction := S_4_3_i_reconstruction_v1 C_4_3_frame_marked_einstein C_4_3_frame_metric_unique
+
+end ProjectiveTwistorEinsteinGerms.Cards

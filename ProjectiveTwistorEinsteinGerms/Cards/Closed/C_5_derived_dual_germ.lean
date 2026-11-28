@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_derived_dual_germ_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_normal_form
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_derived_dual_bijective
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_derived_dual_germ : T_5_derived_dual_germ := S_5_derived_dual_germ_v1 C_3_1_cech_normal_form C_5_derived_dual_bijective
+
+end ProjectiveTwistorEinsteinGerms.Cards

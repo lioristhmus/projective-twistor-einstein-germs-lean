@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_ft13_flat_normal_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_cocycle
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_trial_ray_derivative
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_amp_coeff_circle
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_circle_integral_differentiable
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_ft13_flat_normal_v1 : T_5_ft13_flat_normal_v1 := S_5_ft13_flat_normal_v1_v1 C_5_flat_charts_cocycle C_5_trial_ray_derivative C_6_jet_amp_coeff_circle C_holo_circle_integral_differentiable
+
+end ProjectiveTwistorEinsteinGerms.Cards

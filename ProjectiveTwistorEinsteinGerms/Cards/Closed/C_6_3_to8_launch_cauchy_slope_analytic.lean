@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_to8_launch_cauchy_slope_analytic_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_to7_launch_cauchy_slope_analytic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_to8_launch_analytic_sky_labels_uniform
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_atlas_core
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_to8_launch_cauchy_slope_analytic : T_6_3_to8_launch_cauchy_slope_analytic := S_6_3_to8_launch_cauchy_slope_analytic_v1 C_6_3_to7_launch_cauchy_slope_analytic C_6_3_to8_launch_analytic_sky_labels_uniform C_4_2_sky_basic C_4_2_hit_atlas_core
+
+end ProjectiveTwistorEinsteinGerms.Cards

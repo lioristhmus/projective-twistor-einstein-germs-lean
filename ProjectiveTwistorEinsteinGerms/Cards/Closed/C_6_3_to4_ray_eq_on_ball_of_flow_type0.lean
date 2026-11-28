@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_to4_ray_eq_on_ball_of_flow_type0_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_to4_ray_eq_on_ball_of_flow_type0 : T_6_3_to4_ray_eq_on_ball_of_flow_type0 := S_6_3_to4_ray_eq_on_ball_of_flow_type0_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

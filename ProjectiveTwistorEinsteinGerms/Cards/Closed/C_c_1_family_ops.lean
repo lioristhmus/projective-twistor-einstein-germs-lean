@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_family_ops_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_partial_differentiable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_interval_integral_fderiv
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_family_ops : T_c_1_family_ops := S_c_1_family_ops_v1 C_holo_partial_differentiable C_holo_interval_integral_fderiv
+
+end ProjectiveTwistorEinsteinGerms.Cards

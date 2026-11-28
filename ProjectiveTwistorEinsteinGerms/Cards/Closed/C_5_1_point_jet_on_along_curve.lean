@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_1_point_jet_on_along_curve_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_1_point_tangent_along_analytic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_outer
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_trunc_formula
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_residue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_1_point_jet_on_along_curve : T_5_1_point_jet_on_along_curve := S_5_1_point_jet_on_along_curve_v1 C_5_1_point_tangent_along_analytic C_6_jet_multivariate_comp_outer C_6_jet_coeff_trunc_formula C_6_jet_trunc_residue C_6_jet_trunc_ring_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

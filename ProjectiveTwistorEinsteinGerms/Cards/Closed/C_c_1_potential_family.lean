@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_potential_family_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_family_data
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_family_hbar
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_constraint_data
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_potential_family : T_c_1_potential_family := S_c_1_potential_family_v1 C_c_1_family_data C_c_1_family_hbar C_c_1_constraint_data
+
+end ProjectiveTwistorEinsteinGerms.Cards

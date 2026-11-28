@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_weighted_tensor_section_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_H0
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_weighted_tensor_section : T_5_weighted_tensor_section := S_5_weighted_tensor_section_v1 C_p1p1_cech_H0
+
+end ProjectiveTwistorEinsteinGerms.Cards

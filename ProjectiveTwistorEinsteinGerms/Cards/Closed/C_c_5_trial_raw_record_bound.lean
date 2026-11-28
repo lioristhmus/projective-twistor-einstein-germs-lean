@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_5_trial_raw_record_bound_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_5_trial_ordered_riemann_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_symmetrized_jet_record_components
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_5_trial_raw_record_bound : T_c_5_trial_raw_record_bound := S_c_5_trial_raw_record_bound_v1 C_c_5_trial_ordered_riemann_bound C_4_1_symmetrized_jet_record_components
+
+end ProjectiveTwistorEinsteinGerms.Cards

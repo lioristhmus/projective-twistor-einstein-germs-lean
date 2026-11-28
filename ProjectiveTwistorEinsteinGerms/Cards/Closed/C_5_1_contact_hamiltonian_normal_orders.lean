@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_1_contact_hamiltonian_normal_orders_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ideal_calculus
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_1_contact_hamiltonian_normal_orders : T_5_1_contact_hamiltonian_normal_orders := S_5_1_contact_hamiltonian_normal_orders_v1 C_5_ideal_calculus
+
+end ProjectiveTwistorEinsteinGerms.Cards

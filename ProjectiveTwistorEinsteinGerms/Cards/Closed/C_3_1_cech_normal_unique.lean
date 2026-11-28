@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_cech_normal_unique_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_coeff_normal_series
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_coeff_kills_coboundary
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_normal_realize
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_cech_normal_unique : T_3_1_cech_normal_unique := S_3_1_cech_normal_unique_v1 C_3_1_cech_coeff_normal_series C_3_1_cech_coeff_kills_coboundary C_3_1_cech_normal_realize
+
+end ProjectiveTwistorEinsteinGerms.Cards

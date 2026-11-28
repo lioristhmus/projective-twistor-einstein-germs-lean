@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_a_3_coeff_metric_ricci_rows_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_a_3_coeff_ricci_contraction_step
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_a_3_coeff_metric_ricci_rows : T_a_3_coeff_metric_ricci_rows := S_a_3_coeff_metric_ricci_rows_v1 C_a_3_coeff_ricci_contraction_step
+
+end ProjectiveTwistorEinsteinGerms.Cards

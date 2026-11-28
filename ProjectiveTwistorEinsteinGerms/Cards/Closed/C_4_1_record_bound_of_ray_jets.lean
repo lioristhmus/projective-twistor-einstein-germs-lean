@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_1_record_bound_of_ray_jets_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_component_ev_bounds
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_1_record_bound_of_ray_jets : T_4_1_record_bound_of_ray_jets := S_4_1_record_bound_of_ray_jets_v1 C_3_1_residue_component_ev_bounds
+
+end ProjectiveTwistorEinsteinGerms.Cards

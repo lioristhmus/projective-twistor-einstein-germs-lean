@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_short_plaque_invariance_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_restart_no_exit
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_flow_reparam
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_short_plaque_invariance : T_4_2_short_plaque_invariance := S_4_2_short_plaque_invariance_v1 C_4_2_short_restart_no_exit C_4_2_flow_reparam
+
+end ProjectiveTwistorEinsteinGerms.Cards

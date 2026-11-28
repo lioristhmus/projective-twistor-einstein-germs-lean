@@ -1,0 +1,19 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_symbol_kernel_bwd_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_ricci_gauge
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_jet_compatible
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_jet_vanish
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_linear_poincare
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_3_radial_vacuum
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_curv_poly_jet
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_radial_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_pderiv_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_symbol_kernel_bwd : T_5_symbol_kernel_bwd := S_5_symbol_kernel_bwd_v1 C_5_symbol_ricci_gauge C_5_symbol_jet_compatible C_5_poly_jet_vanish C_5_poly_linear_poincare C_c_3_radial_vacuum C_5_symbol_curv_poly_jet C_5_symbol_radial_basic C_5_poly_pderiv_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

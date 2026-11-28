@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_short_flow_rep_limit_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_rep_limits
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_short_flow_rep_limit : T_4_2_short_flow_rep_limit := S_4_2_short_flow_rep_limit_v1 C_4_2_short_rep_limits
+
+end ProjectiveTwistorEinsteinGerms.Cards

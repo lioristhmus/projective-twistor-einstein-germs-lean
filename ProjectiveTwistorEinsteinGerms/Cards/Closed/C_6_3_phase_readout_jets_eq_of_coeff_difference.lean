@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_phase_readout_jets_eq_of_coeff_difference_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_clm_comp
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_trunc_formula
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_phase_readout_jets_eq_of_coeff_difference : T_6_3_phase_readout_jets_eq_of_coeff_difference := S_6_3_phase_readout_jets_eq_of_coeff_difference_v1 C_6_jet_coeff_clm_comp C_6_jet_coeff_trunc_formula C_5_jet_coeff_basic
+
+end ProjectiveTwistorEinsteinGerms.Cards

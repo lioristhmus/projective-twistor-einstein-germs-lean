@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_5_intrinsic_metric_weight_symm_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_5_marked_metric_weight_readout
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_5_intrinsic_metric_weight_symm : T_5_5_intrinsic_metric_weight_symm := S_5_5_intrinsic_metric_weight_symm_v1 C_5_5_marked_metric_weight_readout
+
+end ProjectiveTwistorEinsteinGerms.Cards

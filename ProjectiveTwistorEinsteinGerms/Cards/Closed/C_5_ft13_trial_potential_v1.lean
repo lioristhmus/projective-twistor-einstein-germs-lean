@@ -1,0 +1,18 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_ft13_trial_potential_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_schouten_eta
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_exact_sequence
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_amp_coeff_spatial_deriv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_potential_explicit
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_interval_integral_fderiv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_spatial_radial_eval
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_ft13_trial_potential_v1 : T_5_ft13_trial_potential_v1 := S_5_ft13_trial_potential_v1_v1 C_5_poly_schouten_eta C_5_symbol_exact_sequence C_6_amp_coeff_spatial_deriv C_c_1_potential_explicit C_holo_interval_integral_fderiv C_holo_osgood C_c_1_spatial_radial_eval
+
+end ProjectiveTwistorEinsteinGerms.Cards

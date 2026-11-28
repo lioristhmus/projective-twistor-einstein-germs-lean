@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_transport_c_cartan_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_transcript_readout_formal_metric
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_finite_generation_metric_coeff_eq
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_joint_evaluation_pullback
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_pullback_metric_jets
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_transport_c_cartan : T_6_2_transport_c_cartan := S_6_2_transport_c_cartan_v1 C_6_2_transcript_readout_formal_metric C_6_2_finite_generation_metric_coeff_eq C_6_2_joint_evaluation_pullback C_6_3_pullback_metric_jets
+
+end ProjectiveTwistorEinsteinGerms.Cards

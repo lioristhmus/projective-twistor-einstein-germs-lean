@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_cech_weighted_eval_on_ray_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_trial_ray_derivative
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_cech_weighted_eval_on_ray : T_c_1_cech_weighted_eval_on_ray := S_c_1_cech_weighted_eval_on_ray_v1 C_5_trial_ray_derivative
+
+end ProjectiveTwistorEinsteinGerms.Cards

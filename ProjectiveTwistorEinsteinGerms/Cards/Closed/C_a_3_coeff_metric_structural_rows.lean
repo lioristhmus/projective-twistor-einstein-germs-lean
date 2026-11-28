@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_a_3_coeff_metric_structural_rows_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_2_formal_origin_native_symmetries
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_a_3_coeff_metric_structural_rows : T_a_3_coeff_metric_structural_rows := S_a_3_coeff_metric_structural_rows_v1 C_3_2_formal_origin_native_symmetries
+
+end ProjectiveTwistorEinsteinGerms.Cards

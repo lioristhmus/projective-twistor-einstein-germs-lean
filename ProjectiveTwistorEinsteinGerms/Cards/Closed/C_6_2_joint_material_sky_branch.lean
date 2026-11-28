@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_joint_material_sky_branch_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_joint_material_sky_hit_time
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_physical_hit_coordinates
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_joint_material_sky_branch : T_6_2_joint_material_sky_branch := S_6_2_joint_material_sky_branch_v1 C_4_2_sky_branch C_6_2_joint_material_sky_hit_time C_4_2_physical_hit_coordinates
+
+end ProjectiveTwistorEinsteinGerms.Cards

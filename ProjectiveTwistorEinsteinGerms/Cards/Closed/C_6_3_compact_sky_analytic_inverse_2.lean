@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_compact_sky_analytic_inverse_2_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_compact_sky_analytic_inverse
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_compact_sky_analytic_inverse_2 : T_6_3_compact_sky_analytic_inverse_2 := S_6_3_compact_sky_analytic_inverse_2_v1 C_6_3_compact_sky_analytic_inverse
+
+end ProjectiveTwistorEinsteinGerms.Cards

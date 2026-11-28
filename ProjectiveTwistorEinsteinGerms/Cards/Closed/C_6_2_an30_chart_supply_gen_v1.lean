@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an30_chart_supply_gen_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an30_selection_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an12_readout_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an12_sky_target_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an24_contact_radius_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an26_overlap_gap_gen_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_moser_overlap_atlas_same
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an30_chart_supply_gen_v1 : T_6_2_an30_chart_supply_gen_v1 := S_6_2_an30_chart_supply_gen_v1_v1 C_6_2_an30_selection_v2 C_6_2_an12_readout_v2 C_6_2_an12_sky_target_v2 C_6_2_an24_contact_radius_v2 C_6_2_an26_overlap_gap_gen_v1 C_6_2_moser_overlap_atlas_same
+
+end ProjectiveTwistorEinsteinGerms.Cards

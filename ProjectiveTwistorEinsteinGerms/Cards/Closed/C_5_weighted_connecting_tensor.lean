@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_weighted_connecting_tensor_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_weighted_tensor_section
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_weighted_ray_transition
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_weighted_overlap
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_pderiv_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_weighted_connecting_tensor : T_5_weighted_connecting_tensor := S_5_weighted_connecting_tensor_v1 C_5_weighted_tensor_section C_5_weighted_ray_transition C_5_weighted_overlap C_5_poly_pderiv_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

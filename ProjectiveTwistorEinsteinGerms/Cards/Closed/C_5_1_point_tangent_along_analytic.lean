@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_1_point_tangent_along_analytic_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_1_point_tangent_along_analytic : T_5_1_point_tangent_along_analytic := S_5_1_point_tangent_along_analytic_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_5_marked_space_coeff_analytic_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_spatial_taylor_in_angles
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_5_marked_space_coeff_analytic : T_5_5_marked_space_coeff_analytic := S_5_5_marked_space_coeff_analytic_v1 C_c_1_spatial_taylor_in_angles
+
+end ProjectiveTwistorEinsteinGerms.Cards

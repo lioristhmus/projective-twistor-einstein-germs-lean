@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_contact_chart_primitive_integral_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_pderiv_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_trial_ray_derivative
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_fixed_primitive_spec
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_contact_chart_primitive_integral : T_c_1_contact_chart_primitive_integral := S_c_1_contact_chart_primitive_integral_v1 C_5_poly_pderiv_hom C_5_trial_ray_derivative C_c_1_fixed_primitive_spec
+
+end ProjectiveTwistorEinsteinGerms.Cards

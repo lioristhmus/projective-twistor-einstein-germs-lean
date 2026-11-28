@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_optical_fundamental_jet_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_mul
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_solution_transport
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_optical_fundamental_jet : T_6_3_optical_fundamental_jet := S_6_3_optical_fundamental_jet_v1 C_5_jet_coeff_basic C_5_jet_coeff_mul C_5_3_solution_transport
+
+end ProjectiveTwistorEinsteinGerms.Cards

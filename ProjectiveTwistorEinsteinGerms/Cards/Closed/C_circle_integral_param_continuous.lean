@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_circle_integral_param_continuous_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_circle_integral_param_continuous : T_circle_integral_param_continuous := S_circle_integral_param_continuous_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

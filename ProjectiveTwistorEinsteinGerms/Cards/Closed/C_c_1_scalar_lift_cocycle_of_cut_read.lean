@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_scalar_lift_cocycle_of_cut_read_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_cocycle
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_cech_ray_transition
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_cech_weighted_eval_on_ray
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_scalar_lift_cocycle_of_cut_read : T_c_1_scalar_lift_cocycle_of_cut_read := S_c_1_scalar_lift_cocycle_of_cut_read_v1 C_5_flat_charts_cocycle C_c_1_cech_ray_transition C_c_1_cech_weighted_eval_on_ray
+
+end ProjectiveTwistorEinsteinGerms.Cards

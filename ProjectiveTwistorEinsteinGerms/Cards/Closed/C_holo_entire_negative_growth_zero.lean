@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_holo_entire_negative_growth_zero_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_entire_polynomial_growth
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_holo_entire_negative_growth_zero : T_holo_entire_negative_growth_zero := S_holo_entire_negative_growth_zero_v1 C_holo_entire_polynomial_growth
+
+end ProjectiveTwistorEinsteinGerms.Cards

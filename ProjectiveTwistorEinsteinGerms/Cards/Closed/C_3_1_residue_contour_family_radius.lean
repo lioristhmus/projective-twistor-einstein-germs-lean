@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_residue_contour_family_radius_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_family
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_contour_rep_independent
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_flat_contour_smooth
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_flat_contour_records
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_residue_contour_family_radius : T_3_1_residue_contour_family_radius := S_3_1_residue_contour_family_radius_v1 C_3_1_residue_family C_3_1_residue_contour_rep_independent C_3_1_residue_flat_contour_smooth C_3_1_residue_flat_contour_records
+
+end ProjectiveTwistorEinsteinGerms.Cards

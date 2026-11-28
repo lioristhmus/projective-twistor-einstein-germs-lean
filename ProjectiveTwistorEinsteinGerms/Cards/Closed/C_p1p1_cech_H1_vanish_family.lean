@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_p1p1_cech_H1_vanish_family_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_split_factor1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_split_factor2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_delta_delta
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_cocycle_edges
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_delta0_family
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_p1p1_cech_H1_vanish_family : T_p1p1_cech_H1_vanish_family := S_p1p1_cech_H1_vanish_family_v1 C_p1p1_cech_split_factor1 C_p1p1_cech_split_factor2 C_p1p1_cech_delta_delta C_p1p1_cech_cocycle_edges C_p1p1_cech_delta0_family
+
+end ProjectiveTwistorEinsteinGerms.Cards

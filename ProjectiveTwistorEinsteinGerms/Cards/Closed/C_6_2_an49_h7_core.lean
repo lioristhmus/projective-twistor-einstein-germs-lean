@@ -1,0 +1,18 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an49_h7_core_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_kodaira
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an35_sky_hit
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an32_time_clock
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an49_density_group
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an46_hvel
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an49_h7_core : T_6_2_an49_h7_core := S_6_2_an49_h7_core_v1 C_4_2_sky_branch C_4_2_hit_estimates C_4_2_sky_kodaira C_6_2_an35_sky_hit C_6_2_an32_time_clock C_6_2_an49_density_group C_6_2_an46_hvel
+
+end ProjectiveTwistorEinsteinGerms.Cards

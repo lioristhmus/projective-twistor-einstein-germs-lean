@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_cech_coeff_family_holomorphic_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_circle_integral_differentiable
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_cech_coeff_family_holomorphic : T_3_1_cech_coeff_family_holomorphic := S_3_1_cech_coeff_family_holomorphic_v1 C_holo_circle_integral_differentiable
+
+end ProjectiveTwistorEinsteinGerms.Cards

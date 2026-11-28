@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_cauchy_screen_jacobi_ode_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_parallel_frame_coordinates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_tidal_frame_full
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_metric_null_terms
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_cauchy_screen_jacobi_ode : T_5_3_cauchy_screen_jacobi_ode := S_5_3_cauchy_screen_jacobi_ode_v1 C_5_3_parallel_frame_coordinates C_5_3_tidal_frame_full C_5_3_metric_null_terms
+
+end ProjectiveTwistorEinsteinGerms.Cards

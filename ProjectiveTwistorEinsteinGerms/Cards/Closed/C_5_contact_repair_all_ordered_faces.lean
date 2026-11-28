@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_contact_repair_all_ordered_faces_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_cech_ordered_faces
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_cech_overlap_transport
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_read_comp
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_contact_repair_all_ordered_faces : T_5_contact_repair_all_ordered_faces := S_5_contact_repair_all_ordered_faces_v1 C_5_cech_ordered_faces C_5_cech_overlap_transport C_p1p1_cech_read_comp
+
+end ProjectiveTwistorEinsteinGerms.Cards

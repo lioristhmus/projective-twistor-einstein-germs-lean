@@ -1,0 +1,18 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_moser_joint_correction_data_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_scalar_family_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_trial_scalar_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_trial_scalar_cech_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_lifted_correction_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_moser_joint_correction_data_v1 : T_5_moser_joint_correction_data_v1 := S_5_moser_joint_correction_data_v1_v1 C_holo_osgood C_5_jet_coeff_basic C_5_jet_lift C_5_moser_scalar_family_v1 C_5_moser_trial_scalar_v1 C_5_moser_trial_scalar_cech_v1 C_5_moser_lifted_correction_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

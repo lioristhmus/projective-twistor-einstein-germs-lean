@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_physical_transition_from_sky_gluing_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_glue
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_physical_transition_from_sky_gluing : T_6_3_physical_transition_from_sky_gluing := S_6_3_physical_transition_from_sky_gluing_v1 C_4_2_sky_branch C_4_2_sky_glue
+
+end ProjectiveTwistorEinsteinGerms.Cards

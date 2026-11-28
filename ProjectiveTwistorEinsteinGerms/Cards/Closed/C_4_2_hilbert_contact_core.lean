@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_hilbert_contact_core_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hilbert_form_holo
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hilbert_nondeg
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_speed
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hilbert_transition
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_hilbert_contact_core : T_4_2_hilbert_contact_core := S_4_2_hilbert_contact_core_v1 C_4_2_hilbert_form_holo C_4_2_hilbert_nondeg C_4_2_hit_speed C_4_2_hilbert_transition
+
+end ProjectiveTwistorEinsteinGerms.Cards

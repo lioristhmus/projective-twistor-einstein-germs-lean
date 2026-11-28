@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_5_trial_ordered_riemann_bound_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_fderiv_cauchy_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_coord_partial_fderiv
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_5_trial_ordered_riemann_bound : T_c_5_trial_ordered_riemann_bound := S_c_5_trial_ordered_riemann_bound_v1 C_holo_fderiv_cauchy_bound C_4_coord_partial_fderiv
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_ft14_base_stage_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_cocycle
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_contact
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_1_flat_transition_analytic_at
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_5_trial_raw_record_bound
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_ft14_base_stage_v1 : T_5_ft14_base_stage_v1 := S_5_ft14_base_stage_v1_v1 C_5_flat_charts_cocycle C_5_flat_charts_contact C_5_jet_coeff_basic C_5_1_flat_transition_analytic_at C_c_5_trial_raw_record_bound
+
+end ProjectiveTwistorEinsteinGerms.Cards

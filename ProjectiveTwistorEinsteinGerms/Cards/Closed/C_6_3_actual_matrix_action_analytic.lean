@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_actual_matrix_action_analytic_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_actual_matrix_action_analytic : T_6_3_actual_matrix_action_analytic := S_6_3_actual_matrix_action_analytic_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

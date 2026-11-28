@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an49_witness_disc_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an26_witness_uniform_graph
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an26_physical_tsg_ray
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an49_witness_disc : T_6_2_an49_witness_disc := S_6_2_an49_witness_disc_v1 C_6_2_an26_witness_uniform_graph C_6_2_an26_physical_tsg_ray C_4_2_hit_estimates
+
+end ProjectiveTwistorEinsteinGerms.Cards

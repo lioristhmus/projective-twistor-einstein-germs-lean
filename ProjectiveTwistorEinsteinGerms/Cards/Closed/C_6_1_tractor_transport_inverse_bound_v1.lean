@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_1_tractor_transport_inverse_bound_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_christoffel_cauchy_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_linear
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_transport_parallel
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_linear_ode_star
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_1_tractor_transport_inverse_bound_v1 : T_6_1_tractor_transport_inverse_bound_v1 := S_6_1_tractor_transport_inverse_bound_v1_v1 C_4_1_christoffel_cauchy_bound C_4_2_tractor_linear C_4_2_tractor_transport_parallel C_holo_linear_ode_star C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

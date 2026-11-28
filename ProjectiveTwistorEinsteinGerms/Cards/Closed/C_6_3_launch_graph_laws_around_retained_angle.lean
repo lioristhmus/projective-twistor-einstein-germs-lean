@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_launch_graph_laws_around_retained_angle_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_launch_graph_laws_around_retained_angle : T_6_3_launch_graph_laws_around_retained_angle := S_6_3_launch_graph_laws_around_retained_angle_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

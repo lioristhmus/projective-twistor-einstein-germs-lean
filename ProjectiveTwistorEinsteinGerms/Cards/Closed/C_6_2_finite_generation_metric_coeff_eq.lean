@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_finite_generation_metric_coeff_eq_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_metric_coefficient_comparison
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_finite_generation_metric_coeff_eq : T_6_2_finite_generation_metric_coeff_eq := S_6_2_finite_generation_metric_coeff_eq_v1 C_6_3_metric_coefficient_comparison
+
+end ProjectiveTwistorEinsteinGerms.Cards

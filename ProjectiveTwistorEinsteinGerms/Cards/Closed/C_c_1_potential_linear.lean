@@ -1,0 +1,19 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_potential_linear_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_poisson_series
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_poisson_bounds
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_poisson_terms
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_constraint_data
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_wave_series
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_wave_uniqueness
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_partial_calculus
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_I1_calculus
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_potential_linear : T_c_1_potential_linear := S_c_1_potential_linear_v1 C_c_1_poisson_series C_c_1_poisson_bounds C_c_1_poisson_terms C_c_1_constraint_data C_c_1_wave_series C_c_1_wave_uniqueness C_c_1_partial_calculus C_c_1_I1_calculus
+
+end ProjectiveTwistorEinsteinGerms.Cards

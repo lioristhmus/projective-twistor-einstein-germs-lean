@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_cech_normal_uniform_bound_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_cech_normal_uniform_bound : T_3_1_cech_normal_uniform_bound := S_3_1_cech_normal_uniform_bound_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

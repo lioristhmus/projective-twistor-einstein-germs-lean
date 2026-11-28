@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_short_projective_arc_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_projective_velocity_derivative
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_short_projective_arc : T_4_2_short_projective_arc := S_4_2_short_projective_arc_v1 C_4_2_projective_velocity_derivative
+
+end ProjectiveTwistorEinsteinGerms.Cards

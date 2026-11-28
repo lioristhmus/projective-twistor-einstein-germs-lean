@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_actual_geodesic_joint_on_small_box_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_family_geodesic_flow
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_geodesic_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_actual_metric_bounded_joint_box_at_mark
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_actual_geodesic_joint_on_small_box : T_4_2_actual_geodesic_joint_on_small_box := S_4_2_actual_geodesic_joint_on_small_box_v1 C_4_2_family_geodesic_flow C_4_2_geodesic_unique C_4_2_actual_metric_bounded_joint_box_at_mark
+
+end ProjectiveTwistorEinsteinGerms.Cards

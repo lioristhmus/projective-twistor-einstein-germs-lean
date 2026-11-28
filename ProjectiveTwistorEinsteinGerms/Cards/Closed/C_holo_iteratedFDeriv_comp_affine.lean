@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_holo_iteratedFDeriv_comp_affine_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_holo_iteratedFDeriv_comp_affine : T_holo_iteratedFDeriv_comp_affine := S_holo_iteratedFDeriv_comp_affine_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

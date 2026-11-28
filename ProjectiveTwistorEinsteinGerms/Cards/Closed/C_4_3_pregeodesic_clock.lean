@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_pregeodesic_clock_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_star_primitive
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_pregeodesic_clock : T_4_3_pregeodesic_clock := S_4_3_pregeodesic_clock_v1 C_holo_star_primitive
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_launch_fresh_optics_to_fresh_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_launch_fresh_optics_to_fresh : T_6_2_launch_fresh_optics_to_fresh := S_6_2_launch_fresh_optics_to_fresh_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

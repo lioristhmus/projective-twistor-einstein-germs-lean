@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_density_residual_of_physical_potential_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_projective_covariance
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_density_clock_schwarzian
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_density_residual_of_physical_potential : T_5_3_density_residual_of_physical_potential := S_5_3_density_residual_of_physical_potential_v1 C_5_3_projective_covariance C_5_3_density_clock_schwarzian
+
+end ProjectiveTwistorEinsteinGerms.Cards

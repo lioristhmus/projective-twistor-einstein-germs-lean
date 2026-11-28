@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_1_contact_cubic_action_raises_normal_order_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ideal_calculus
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_1_contact_hamiltonian_normal_orders
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_1_contact_cubic_action_raises_normal_order : T_5_1_contact_cubic_action_raises_normal_order := S_5_1_contact_cubic_action_raises_normal_order_v1 C_5_ideal_calculus C_5_1_contact_hamiltonian_normal_orders
+
+end ProjectiveTwistorEinsteinGerms.Cards

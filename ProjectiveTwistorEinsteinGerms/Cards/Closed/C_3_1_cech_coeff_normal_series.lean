@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_cech_coeff_normal_series_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_coeff_hasSum
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_coeff_linear
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_coeff_monomial
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_cech_coeff_normal_series : T_3_1_cech_coeff_normal_series := S_3_1_cech_coeff_normal_series_v1 C_3_1_cech_coeff_hasSum C_3_1_cech_coeff_linear C_3_1_cech_coeff_monomial
+
+end ProjectiveTwistorEinsteinGerms.Cards

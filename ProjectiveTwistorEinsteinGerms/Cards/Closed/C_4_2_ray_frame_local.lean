@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_ray_frame_local_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_local
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_atlas_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_atlas_core
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_point_inj
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_frame_glue
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_ray_frame_local : T_4_2_ray_frame_local := S_4_2_ray_frame_local_v1 C_4_2_sky_local C_4_2_sky_basic C_4_2_ray_atlas_chart C_4_2_hit_atlas_core C_4_2_sky_point_inj C_4_2_ray_frame_glue
+
+end ProjectiveTwistorEinsteinGerms.Cards

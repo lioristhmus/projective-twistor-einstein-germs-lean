@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_1_cartan_ten_coframe_family_v1_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_1_cartan_ten_coframe_family_v1 : T_6_1_cartan_ten_coframe_family_v1 := S_6_1_cartan_ten_coframe_family_v1_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

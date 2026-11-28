@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_holo_linear_ode_family_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_segment_lift
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_holo_linear_ode_family : T_holo_linear_ode_family := S_holo_linear_ode_family_v1 C_holo_segment_lift
+
+end ProjectiveTwistorEinsteinGerms.Cards

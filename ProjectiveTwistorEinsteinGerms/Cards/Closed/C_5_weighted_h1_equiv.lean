@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_weighted_h1_equiv_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_weighted_full_radius_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_weighted_connecting_tensor
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_weighted_lift_comparison
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_weighted_realize_tensor
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_weighted_h1_equiv : T_5_weighted_h1_equiv := S_5_weighted_h1_equiv_v2 C_5_weighted_full_radius_lift C_5_weighted_connecting_tensor C_5_weighted_lift_comparison C_5_weighted_realize_tensor
+
+end ProjectiveTwistorEinsteinGerms.Cards

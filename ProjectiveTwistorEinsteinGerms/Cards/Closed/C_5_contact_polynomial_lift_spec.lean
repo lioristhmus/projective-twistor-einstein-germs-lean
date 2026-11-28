@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_contact_polynomial_lift_spec_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_pderiv_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_weighted_ray_transition
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_fixed_primitive_spec
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_contact_polynomial_lift_spec : T_5_contact_polynomial_lift_spec := S_5_contact_polynomial_lift_spec_v1 C_5_poly_pderiv_hom C_5_weighted_ray_transition C_c_1_fixed_primitive_spec
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_finite_projection_polynomial_analytic_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_finite_projection_polynomial_analytic : T_6_3_finite_projection_polynomial_analytic := S_6_3_finite_projection_polynomial_analytic_v1 C_holo_osgood C_5_jet_coeff_basic
+
+end ProjectiveTwistorEinsteinGerms.Cards

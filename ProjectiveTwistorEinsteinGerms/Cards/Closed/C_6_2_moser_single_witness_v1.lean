@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_moser_single_witness_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_segment_lift
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_moser_single_witness_v1 : T_6_2_moser_single_witness_v1 := S_6_2_moser_single_witness_v1_v1 C_holo_segment_lift
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_connection_variation_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_coord_partial_fderiv
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_connection_variation : T_5_3_connection_variation := S_5_3_connection_variation_v1 C_4_coord_partial_fderiv
+
+end ProjectiveTwistorEinsteinGerms.Cards

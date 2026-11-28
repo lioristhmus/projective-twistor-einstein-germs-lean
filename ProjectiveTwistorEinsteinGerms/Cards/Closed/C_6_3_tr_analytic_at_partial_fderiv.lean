@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_tr_analytic_at_partial_fderiv_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_tr_analytic_at_partial_fderiv : T_6_3_tr_analytic_at_partial_fderiv := S_6_3_tr_analytic_at_partial_fderiv_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

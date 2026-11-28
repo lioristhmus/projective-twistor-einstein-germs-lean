@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_normalized_scalar_graph_primitive_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_H1_vanish_family
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_H0_poly_section
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_normalized_scalar_graph_primitive : T_5_normalized_scalar_graph_primitive := S_5_normalized_scalar_graph_primitive_v1 C_p1p1_cech_H1_vanish_family C_p1p1_cech_H0_poly_section
+
+end ProjectiveTwistorEinsteinGerms.Cards

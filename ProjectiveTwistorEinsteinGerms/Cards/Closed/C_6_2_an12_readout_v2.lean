@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an12_readout_v2_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_glue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_legendre
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_normalized_spinor_scale
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_basic
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an12_readout_v2 : T_6_2_an12_readout_v2 := S_6_2_an12_readout_v2_v1 C_4_2_sky_branch C_4_2_sky_glue C_4_2_sky_legendre C_4_3_normalized_spinor_scale C_4_2_sky_basic
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_family_hbar_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_family_ops
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_series_differentiable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_wave_term_bounds
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_family_hbar : T_c_1_family_hbar := S_c_1_family_hbar_v1 C_c_1_family_ops C_holo_series_differentiable C_c_1_wave_term_bounds
+
+end ProjectiveTwistorEinsteinGerms.Cards

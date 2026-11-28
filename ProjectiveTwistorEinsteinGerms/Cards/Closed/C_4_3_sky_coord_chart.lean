@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_sky_coord_chart_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_coord_smooth
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_contDiffOn
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_sky_coord_chart : T_4_3_sky_coord_chart := S_4_3_sky_coord_chart_v1 C_4_3_sky_coord_smooth C_holo_contDiffOn
+
+end ProjectiveTwistorEinsteinGerms.Cards

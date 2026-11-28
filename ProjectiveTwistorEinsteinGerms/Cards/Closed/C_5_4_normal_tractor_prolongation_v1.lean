@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_4_normal_tractor_prolongation_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft13_linearized_curvature_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft14_step_jet_calculus_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_4_normal_tractor_prolongation_v1 : T_5_4_normal_tractor_prolongation_v1 := S_5_4_normal_tractor_prolongation_v1_v1 C_5_ft13_linearized_curvature_v1 C_5_ft14_step_jet_calculus_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

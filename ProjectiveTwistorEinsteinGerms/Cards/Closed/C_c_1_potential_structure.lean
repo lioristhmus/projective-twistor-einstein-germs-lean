@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_potential_structure_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_potential_linear
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_potential_homogeneous
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_potential_family
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_potential_real
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_potential_structure : T_c_1_potential_structure := S_c_1_potential_structure_v1 C_c_1_potential_linear C_c_1_potential_homogeneous C_c_1_potential_family C_c_1_potential_real
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_a_3_coeff_native_system_unique_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_a_3_coeff_native_system_unique : T_a_3_coeff_native_system_unique := S_a_3_coeff_native_system_unique_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

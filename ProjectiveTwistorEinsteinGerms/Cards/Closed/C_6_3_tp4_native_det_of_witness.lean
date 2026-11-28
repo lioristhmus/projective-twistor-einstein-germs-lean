@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_tp4_native_det_of_witness_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_tp2_native_coords
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_tp4_native_det_of_witness : T_6_3_tp4_native_det_of_witness := S_6_3_tp4_native_det_of_witness_v1 C_6_3_tp2_native_coords
+
+end ProjectiveTwistorEinsteinGerms.Cards

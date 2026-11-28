@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_hilbert_nondeg_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hilbert_form_holo
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_hilbert_nondeg : T_4_2_hilbert_nondeg := S_4_2_hilbert_nondeg_v1 C_4_2_hilbert_form_holo C_4_2_hit_estimates
+
+end ProjectiveTwistorEinsteinGerms.Cards

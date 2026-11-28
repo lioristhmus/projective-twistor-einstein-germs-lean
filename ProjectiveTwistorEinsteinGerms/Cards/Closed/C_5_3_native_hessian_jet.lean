@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_native_hessian_jet_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_native_hessian_joint
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_native_hessian_congr
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_amp_coeff_spatial_deriv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_trunc_formula
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_native_hessian_jet : T_5_3_native_hessian_jet := S_5_3_native_hessian_jet_v1 C_5_3_native_hessian_joint C_5_3_native_hessian_congr C_6_amp_coeff_spatial_deriv C_6_jet_coeff_trunc_formula
+
+end ProjectiveTwistorEinsteinGerms.Cards

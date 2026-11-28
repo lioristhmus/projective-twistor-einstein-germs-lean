@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_symbol_image_fwd_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_contracted_bianchi
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_symbol_image_fwd : T_5_symbol_image_fwd := S_5_symbol_image_fwd_v1 C_5_poly_contracted_bianchi
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_contact_repair_polynomial_second_spec_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_pderiv_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_weighted_overlap
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_contact_polynomial_symbol_read
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_contact_repair_line_primitive_spec
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_contact_repair_polynomial_second_spec : T_5_contact_repair_polynomial_second_spec := S_5_contact_repair_polynomial_second_spec_v1 C_5_poly_pderiv_hom C_5_weighted_overlap C_5_contact_polynomial_symbol_read C_5_contact_repair_line_primitive_spec
+
+end ProjectiveTwistorEinsteinGerms.Cards

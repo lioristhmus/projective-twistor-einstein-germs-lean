@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_launch_affine_group_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_tp3_launch_affine_slices
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_congruent
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_launch_contact_group
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_launch_cauchy_value_group
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_launch_optical_group
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_launch_affine_group : T_6_3_launch_affine_group := S_6_3_launch_affine_group_v1 C_6_3_tp3_launch_affine_slices C_6_jet_multivariate_comp_congruent C_6_3_launch_contact_group C_6_3_launch_cauchy_value_group C_6_3_launch_optical_group
+
+end ProjectiveTwistorEinsteinGerms.Cards

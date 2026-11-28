@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_to6_launch_on_graph_near_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_to6_exists_preimage_near_type0
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_to6_sky_family_hit_base_hit_dir
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_to6_launch_on_graph_near : T_6_3_to6_launch_on_graph_near := S_6_3_to6_launch_on_graph_near_v1 C_6_3_to6_exists_preimage_near_type0 C_6_3_to6_sky_family_hit_base_hit_dir
+
+end ProjectiveTwistorEinsteinGerms.Cards

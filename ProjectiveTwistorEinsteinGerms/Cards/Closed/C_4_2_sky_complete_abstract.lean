@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_sky_complete_abstract_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_O11
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_sky_complete_abstract : T_4_2_sky_complete_abstract := S_4_2_sky_complete_abstract_v1 C_p1p1_section_O11
+
+end ProjectiveTwistorEinsteinGerms.Cards

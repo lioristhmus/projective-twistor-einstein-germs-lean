@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_central_stored_north_physical_continuous_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_atlas_core
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_atlas_chart
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_central_stored_north_physical_continuous : T_6_3_central_stored_north_physical_continuous := S_6_3_central_stored_north_physical_continuous_v1 C_4_2_sky_basic C_4_2_hit_atlas_core C_4_2_ray_atlas_chart
+
+end ProjectiveTwistorEinsteinGerms.Cards

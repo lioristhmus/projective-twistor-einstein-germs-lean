@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_holo_polydisc_cauchy_coeff_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_iteratedFDeriv_comp_affine
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_iteratedFDeriv_iteratedFDeriv
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_holo_polydisc_cauchy_coeff : T_holo_polydisc_cauchy_coeff := S_holo_polydisc_cauchy_coeff_v1 C_holo_osgood C_holo_iteratedFDeriv_comp_affine C_holo_iteratedFDeriv_iteratedFDeriv
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_holo_entire_polynomial_growth_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_iteratedDeriv_cauchy_bound
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_holo_entire_polynomial_growth : T_holo_entire_polynomial_growth := S_holo_entire_polynomial_growth_v1 C_holo_iteratedDeriv_cauchy_bound
+
+end ProjectiveTwistorEinsteinGerms.Cards

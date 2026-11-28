@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_weighted_hessian_hom_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_pderiv_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_weighted_hessian_hom : T_5_weighted_hessian_hom := S_5_weighted_hessian_hom_v1 C_5_poly_pderiv_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

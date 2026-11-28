@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_to5_k5_alpha_fderiv_jet1_comp_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_to5_k5_alpha_fderiv_jet1_comp : T_6_3_to5_k5_alpha_fderiv_jet1_comp := S_6_3_to5_k5_alpha_fderiv_jet1_comp_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

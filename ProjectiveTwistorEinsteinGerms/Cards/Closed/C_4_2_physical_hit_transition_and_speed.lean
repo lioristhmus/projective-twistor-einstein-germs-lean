@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_physical_hit_transition_and_speed_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_inv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_physical_hit_coordinates
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_physical_hit_transition_and_speed : T_4_2_physical_hit_transition_and_speed := S_4_2_physical_hit_transition_and_speed_v1 C_6_jet_trunc_ring_hom C_6_jet_trunc_inv C_4_2_physical_hit_coordinates
+
+end ProjectiveTwistorEinsteinGerms.Cards

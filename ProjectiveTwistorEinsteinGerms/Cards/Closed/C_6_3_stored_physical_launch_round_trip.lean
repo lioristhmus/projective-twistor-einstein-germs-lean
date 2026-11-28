@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_stored_physical_launch_round_trip_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_stored_physical_launch_round_trip : T_6_3_stored_physical_launch_round_trip := S_6_3_stored_physical_launch_round_trip_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

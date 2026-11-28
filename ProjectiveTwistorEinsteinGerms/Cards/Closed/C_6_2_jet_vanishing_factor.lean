@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_jet_vanishing_factor_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_amp_coeff_circle
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_trunc_formula
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_circle_integral_differentiable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_jet_vanishing_factor : T_6_2_jet_vanishing_factor := S_6_2_jet_vanishing_factor_v1 C_6_jet_amp_coeff_circle C_6_jet_coeff_trunc_formula C_5_jet_coeff_basic C_holo_circle_integral_differentiable C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

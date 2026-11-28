@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_1_jet_pullback_eq_of_point_germ_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_1_point_tangent_along_analytic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_1_spatial_derivative_trunc_eq_of_point_germ
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_1_jet_pullback_eq_of_point_germ : T_5_1_jet_pullback_eq_of_point_germ := S_5_1_jet_pullback_eq_of_point_germ_v1 C_5_1_point_tangent_along_analytic C_6_jet_trunc_ring_hom C_5_1_spatial_derivative_trunc_eq_of_point_germ
+
+end ProjectiveTwistorEinsteinGerms.Cards

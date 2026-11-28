@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_2_4_actual_cartan_normal_taylor_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_2_4_actual_cartan_normal_taylor : T_2_4_actual_cartan_normal_taylor := S_2_4_actual_cartan_normal_taylor_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

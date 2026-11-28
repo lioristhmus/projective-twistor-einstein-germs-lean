@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_derived_dual_bijective_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_derived_dual_support
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_derived_dual_exp_transfer
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_derived_dual_bijective : T_5_derived_dual_bijective := S_5_derived_dual_bijective_v1 C_5_derived_dual_support C_5_derived_dual_exp_transfer
+
+end ProjectiveTwistorEinsteinGerms.Cards

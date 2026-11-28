@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_frame_change_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_change_const
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_affine_coeff_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_qfiber_span
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_change_fiber
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_change_span
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_frame_change : T_4_3_frame_change := S_4_3_frame_change_v1 C_4_3_frame_change_const C_4_3_affine_coeff_unique C_4_3_qfiber_span C_4_3_frame_change_fiber C_4_3_frame_change_span
+
+end ProjectiveTwistorEinsteinGerms.Cards

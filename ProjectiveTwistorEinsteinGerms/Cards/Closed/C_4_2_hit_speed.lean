@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_hit_speed_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_flow_reparam
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_inverse
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_hit_speed : T_4_2_hit_speed := S_4_2_hit_speed_v1 C_4_2_hit_estimates C_4_2_hit_unique C_4_2_flow_reparam C_4_2_hit_inverse
+
+end ProjectiveTwistorEinsteinGerms.Cards

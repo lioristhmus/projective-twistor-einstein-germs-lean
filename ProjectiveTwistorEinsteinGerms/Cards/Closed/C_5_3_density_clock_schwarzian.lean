@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_density_clock_schwarzian_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_density_clock_schwarzian : T_5_3_density_clock_schwarzian := S_5_3_density_clock_schwarzian_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

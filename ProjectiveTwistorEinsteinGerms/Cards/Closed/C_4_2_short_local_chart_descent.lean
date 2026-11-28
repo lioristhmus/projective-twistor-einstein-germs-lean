@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_short_local_chart_descent_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_short_local_chart_descent : T_4_2_short_local_chart_descent := S_4_2_short_local_chart_descent_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

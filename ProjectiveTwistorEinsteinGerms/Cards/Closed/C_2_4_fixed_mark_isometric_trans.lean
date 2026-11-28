@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_2_4_fixed_mark_isometric_trans_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_2_4_fixed_mark_isometric_trans : T_2_4_fixed_mark_isometric_trans := S_2_4_fixed_mark_isometric_trans_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

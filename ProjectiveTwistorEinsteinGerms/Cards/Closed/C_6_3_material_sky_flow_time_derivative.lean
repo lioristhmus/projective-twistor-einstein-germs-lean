@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_material_sky_flow_time_derivative_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_material_sky_flow_time_derivative : T_6_3_material_sky_flow_time_derivative := S_6_3_material_sky_flow_time_derivative_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

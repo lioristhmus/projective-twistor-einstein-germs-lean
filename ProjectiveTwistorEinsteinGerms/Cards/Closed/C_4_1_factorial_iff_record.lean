@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_1_factorial_iff_record_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_component_ev_bounds
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_1_factorial_iff_record : T_4_1_factorial_iff_record := S_4_1_factorial_iff_record_v1 C_3_1_residue_component_ev_bounds
+
+end ProjectiveTwistorEinsteinGerms.Cards

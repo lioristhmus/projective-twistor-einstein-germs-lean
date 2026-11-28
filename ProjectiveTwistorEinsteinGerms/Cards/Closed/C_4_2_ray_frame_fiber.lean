@@ -1,0 +1,22 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_ray_frame_fiber_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_frame_curve
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_frame_section
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_frame_local
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_local
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_atlas_core
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_submersion
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_kernel_abstract
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch_estimates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_atlas_chart
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_ray_frame_fiber : T_4_2_ray_frame_fiber := S_4_2_ray_frame_fiber_v1 C_4_2_ray_frame_curve C_4_2_ray_frame_section C_4_2_ray_frame_local C_4_2_sky_local C_4_2_hit_atlas_core C_4_2_sky_submersion C_4_2_sky_kernel_abstract C_4_2_sky_branch C_4_2_sky_branch_estimates C_4_2_sky_basic C_4_2_ray_atlas_chart
+
+end ProjectiveTwistorEinsteinGerms.Cards

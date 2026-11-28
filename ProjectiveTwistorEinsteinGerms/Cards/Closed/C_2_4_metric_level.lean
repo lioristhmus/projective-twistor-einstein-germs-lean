@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_2_4_metric_level_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_correspondence
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_cartan_realization_einstein_germ
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_general_germ_converse
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_record_fixed_mark_invariant
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_2_4_metric_level : T_2_4_metric_level := S_2_4_metric_level_v1 C_3_1_residue_correspondence C_4_1_cartan_realization_einstein_germ C_4_1_general_germ_converse C_4_1_record_fixed_mark_invariant
+
+end ProjectiveTwistorEinsteinGerms.Cards

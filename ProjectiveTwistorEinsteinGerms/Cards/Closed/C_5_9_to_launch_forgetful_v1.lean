@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_9_to_launch_forgetful_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_4_strict_v2_flat_base_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_9_to_launch_forgetful_v1 : T_5_9_to_launch_forgetful_v1 := S_5_9_to_launch_forgetful_v1_v1 C_5_4_strict_v2_flat_base_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

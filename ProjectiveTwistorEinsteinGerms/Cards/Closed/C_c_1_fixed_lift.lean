@@ -1,0 +1,18 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_fixed_lift_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_fischer_minimum
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_ray_moore_penrose
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_local_primitive
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_cocycle
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_holo_contact
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_contact
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_fixed_lift : T_c_1_fixed_lift := S_c_1_fixed_lift_v4.{0} C_c_1_fischer_minimum C_c_1_ray_moore_penrose C_c_1_local_primitive C_5_flat_charts_cocycle C_holo_osgood C_5_flat_charts_holo_contact C_5_flat_charts_contact
+
+end ProjectiveTwistorEinsteinGerms.Cards

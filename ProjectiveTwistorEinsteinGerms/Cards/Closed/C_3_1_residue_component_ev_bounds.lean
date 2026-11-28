@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_residue_component_ev_bounds_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_ev_norm_pointwise
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_eval_expansion
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_unit_circle_coeff
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_residue_component_ev_bounds : T_3_1_residue_component_ev_bounds := S_3_1_residue_component_ev_bounds_v1 C_3_1_residue_ev_norm_pointwise C_3_1_residue_eval_expansion C_3_1_residue_unit_circle_coeff
+
+end ProjectiveTwistorEinsteinGerms.Cards

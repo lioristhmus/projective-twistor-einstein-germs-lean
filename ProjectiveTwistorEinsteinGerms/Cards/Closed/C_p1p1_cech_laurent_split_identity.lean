@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_p1p1_cech_laurent_split_identity_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_annulus_cauchy_integral
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_p1p1_cech_laurent_split_identity : T_p1p1_cech_laurent_split_identity := S_p1p1_cech_laurent_split_identity_v1 C_holo_annulus_cauchy_integral
+
+end ProjectiveTwistorEinsteinGerms.Cards

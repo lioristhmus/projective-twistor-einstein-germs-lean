@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_hbar_solution_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_partial_calculus
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_gauge_propagation
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_wave_uniqueness
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_constraint_data
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_wave_series
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_gauge_initial
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_hbar_solution : T_c_1_hbar_solution := S_c_1_hbar_solution_v1 C_c_1_partial_calculus C_c_1_gauge_propagation C_c_1_wave_uniqueness C_c_1_constraint_data C_c_1_wave_series C_c_1_gauge_initial
+
+end ProjectiveTwistorEinsteinGerms.Cards

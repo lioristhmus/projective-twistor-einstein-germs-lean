@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_qfiber_span_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_coord_smooth
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_kodaira_jet
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_O11_jet_span
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_kodaira_coeff
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_qfiber_span : T_4_3_qfiber_span := S_4_3_qfiber_span_v1 C_4_3_sky_coord_smooth C_4_3_kodaira_jet C_p1p1_O11_jet_span C_4_3_kodaira_coeff
+
+end ProjectiveTwistorEinsteinGerms.Cards

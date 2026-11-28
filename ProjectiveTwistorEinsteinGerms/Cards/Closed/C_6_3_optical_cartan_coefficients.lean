@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_optical_cartan_coefficients_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_amp_coeff_spatial_deriv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_trunc_formula
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_optical_cartan_coefficients : T_6_3_optical_cartan_coefficients := S_6_3_optical_cartan_coefficients_v1 C_5_jet_coeff_basic C_6_amp_coeff_spatial_deriv C_6_jet_coeff_trunc_formula C_6_jet_trunc_ring_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

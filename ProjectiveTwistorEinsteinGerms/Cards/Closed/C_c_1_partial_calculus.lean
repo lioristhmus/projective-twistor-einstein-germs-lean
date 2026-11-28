@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_partial_calculus_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_partial_differentiable
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_partial_calculus : T_c_1_partial_calculus := S_c_1_partial_calculus_v1 C_holo_partial_differentiable
+
+end ProjectiveTwistorEinsteinGerms.Cards

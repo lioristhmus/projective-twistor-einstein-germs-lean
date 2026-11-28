@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_stored_evaluation_and_graph_jets_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_four_point_angle_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_vec
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_residue
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_stored_evaluation_and_graph_jets : T_6_3_stored_evaluation_and_graph_jets := S_6_3_stored_evaluation_and_graph_jets_v1 C_6_3_four_point_angle_bound C_6_jet_multivariate_comp_vec C_6_jet_trunc_residue
+
+end ProjectiveTwistorEinsteinGerms.Cards

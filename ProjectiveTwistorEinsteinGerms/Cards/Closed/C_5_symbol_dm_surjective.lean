@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_symbol_dm_surjective_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_closed_two_exact
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_div_onto
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_symbol_dm_surjective : T_5_symbol_dm_surjective := S_5_symbol_dm_surjective_v1 C_5_poly_closed_two_exact C_5_poly_div_onto
+
+end ProjectiveTwistorEinsteinGerms.Cards

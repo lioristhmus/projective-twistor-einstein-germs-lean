@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_actual_hilbert_gap_first_jet_on_compact_sky_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_hit_base_analytic_at
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_is_open_model_tube
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_actual_hilbert_gap_first_jet_on_compact_sky : T_6_3_actual_hilbert_gap_first_jet_on_compact_sky := S_6_3_actual_hilbert_gap_first_jet_on_compact_sky_v1 C_6_3_hit_base_analytic_at C_6_3_is_open_model_tube
+
+end ProjectiveTwistorEinsteinGerms.Cards

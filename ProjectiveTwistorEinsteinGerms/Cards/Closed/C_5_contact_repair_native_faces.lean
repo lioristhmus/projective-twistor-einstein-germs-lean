@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_contact_repair_native_faces_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_contact_repair_ordered_laurent_faces
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_contact_repair_native_faces : T_5_contact_repair_native_faces := S_5_contact_repair_native_faces_v1 C_5_contact_repair_ordered_laurent_faces
+
+end ProjectiveTwistorEinsteinGerms.Cards

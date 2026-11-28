@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_physical_branch_through_actual_flight_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_flow_reparam
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_physical_branch_through_actual_flight : T_4_2_physical_branch_through_actual_flight := S_4_2_physical_branch_through_actual_flight_v1 C_4_2_flow_reparam C_4_2_sky_branch
+
+end ProjectiveTwistorEinsteinGerms.Cards

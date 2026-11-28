@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_finite_spatial_metric_taylor_marked_normal_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_spatial_taylor_slice_at_analytic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_spatial_slice_analytic
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_finite_spatial_metric_taylor_marked_normal : T_6_3_finite_spatial_metric_taylor_marked_normal := S_6_3_finite_spatial_metric_taylor_marked_normal_v1 C_6_jet_trunc_ring_hom C_6_3_spatial_taylor_slice_at_analytic C_6_3_spatial_slice_analytic
+
+end ProjectiveTwistorEinsteinGerms.Cards

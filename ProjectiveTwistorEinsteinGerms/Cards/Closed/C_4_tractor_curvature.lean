@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_tractor_curvature_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_tractor_curv_trconn
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_tractor_canonical_algebra
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_christoffel_levi_civita
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_coord_partial_fderiv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_raised_curvature_contract
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_tractor_form_parallel
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_tractor_curvature : T_4_tractor_curvature := S_4_tractor_curvature_v1 C_4_tractor_curv_trconn C_4_tractor_canonical_algebra C_4_christoffel_levi_civita C_4_coord_partial_fderiv C_4_raised_curvature_contract C_4_tractor_form_parallel
+
+end ProjectiveTwistorEinsteinGerms.Cards

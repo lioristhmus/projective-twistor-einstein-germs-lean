@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_poly_jet_vanish_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_pderiv_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_euler
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_poly_jet_vanish : T_5_poly_jet_vanish := S_5_poly_jet_vanish_v1 C_5_poly_pderiv_hom C_5_poly_euler
+
+end ProjectiveTwistorEinsteinGerms.Cards

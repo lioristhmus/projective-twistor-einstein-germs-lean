@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_ft14_hit_landing_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft8_eikonal_incidence_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft14_ray_core_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft10_fund_ray_clauses_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft14_time_zero_incidence_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_cocycle
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_ft14_hit_landing_v1 : T_5_ft14_hit_landing_v1 := S_5_ft14_hit_landing_v1_v1 C_5_ft8_eikonal_incidence_v1 C_5_ft14_ray_core_v1 C_5_ft10_fund_ray_clauses_v1 C_5_ft14_time_zero_incidence_v1 C_holo_osgood C_5_flat_charts_cocycle
+
+end ProjectiveTwistorEinsteinGerms.Cards

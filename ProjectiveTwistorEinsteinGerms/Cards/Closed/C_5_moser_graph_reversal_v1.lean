@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_moser_graph_reversal_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_residue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_inner
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_outer
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_trunc_formula
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_local_moving_contact_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_moser_graph_reversal_v1 : T_5_moser_graph_reversal_v1 := S_5_moser_graph_reversal_v1_v1 C_6_jet_trunc_residue C_6_jet_multivariate_comp_inner C_6_jet_multivariate_comp_outer C_6_jet_coeff_trunc_formula C_5_moser_local_moving_contact_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_tv_launch_ray_angle_le_one_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_tv_launch_ray_angle_le_one : T_6_3_tv_launch_ray_angle_le_one := S_6_3_tv_launch_ray_angle_le_one_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

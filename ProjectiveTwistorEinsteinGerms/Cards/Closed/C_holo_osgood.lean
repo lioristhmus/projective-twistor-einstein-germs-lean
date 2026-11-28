@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_holo_osgood_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_contDiffOn
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_fderiv_cauchy_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_iteratedFDeriv_comp_affine
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_holo_osgood : T_holo_osgood := S_holo_osgood_v1 C_holo_contDiffOn C_holo_fderiv_cauchy_bound C_holo_iteratedFDeriv_comp_affine
+
+end ProjectiveTwistorEinsteinGerms.Cards

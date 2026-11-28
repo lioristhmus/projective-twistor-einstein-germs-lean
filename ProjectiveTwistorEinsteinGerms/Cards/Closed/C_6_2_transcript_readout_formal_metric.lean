@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_transcript_readout_formal_metric_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_gf_normal_formal_metric
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_transcript_readout_formal_metric : T_6_2_transcript_readout_formal_metric := S_6_2_transcript_readout_formal_metric_v1 C_6_2_gf_normal_formal_metric
+
+end ProjectiveTwistorEinsteinGerms.Cards

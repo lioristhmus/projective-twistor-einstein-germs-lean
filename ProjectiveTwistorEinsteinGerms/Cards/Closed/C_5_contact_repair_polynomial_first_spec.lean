@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_contact_repair_polynomial_first_spec_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_contact_repair_contour_cochain_spec
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_contact_repair_polynomial_first_spec : T_5_contact_repair_polynomial_first_spec := S_5_contact_repair_polynomial_first_spec_v1 C_5_contact_repair_contour_cochain_spec
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_time_series_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_series_differentiable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_series_fderiv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_partial_calculus
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_time_series : T_c_1_time_series := S_c_1_time_series_v1 C_holo_series_differentiable C_holo_series_fderiv C_c_1_partial_calculus
+
+end ProjectiveTwistorEinsteinGerms.Cards

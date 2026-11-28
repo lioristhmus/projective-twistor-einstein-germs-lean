@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_moser_local_trial_graph_step_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_trial_point_restriction_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_local_graph_extension_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_generated_stage_null_sky_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_moser_local_trial_graph_step_v1 : T_5_moser_local_trial_graph_step_v1 := S_5_moser_local_trial_graph_step_v1_v1 C_5_moser_trial_point_restriction_v1 C_5_moser_local_graph_extension_v1 C_5_moser_generated_stage_null_sky_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

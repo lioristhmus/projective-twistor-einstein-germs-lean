@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_symbol_pi_iota_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_3_radial_vacuum
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_curv_poly_jet
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_symbol_pi_iota : T_5_symbol_pi_iota := S_5_symbol_pi_iota_v1 C_c_3_radial_vacuum C_5_symbol_curv_poly_jet
+
+end ProjectiveTwistorEinsteinGerms.Cards

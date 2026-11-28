@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_jet_trunc_finset_sum_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_jet_trunc_finset_sum : T_6_3_jet_trunc_finset_sum := S_6_3_jet_trunc_finset_sum_v1 C_6_jet_trunc_ring_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_ft13_hessian_primitive_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_pderiv_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_amp_coeff_circle
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_series_differentiable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_series_fderiv
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_ft13_hessian_primitive_v1 : T_5_ft13_hessian_primitive_v1 := S_5_ft13_hessian_primitive_v1_v1 C_5_poly_pderiv_hom C_6_jet_amp_coeff_circle C_holo_osgood C_holo_series_differentiable C_holo_series_fderiv
+
+end ProjectiveTwistorEinsteinGerms.Cards

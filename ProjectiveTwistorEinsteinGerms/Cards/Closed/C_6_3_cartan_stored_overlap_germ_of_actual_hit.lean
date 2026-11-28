@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_cartan_stored_overlap_germ_of_actual_hit_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_stored_overlap_germ_of_marked_seed
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_cartan_stored_overlap_germ_of_actual_hit : T_6_3_cartan_stored_overlap_germ_of_actual_hit := S_6_3_cartan_stored_overlap_germ_of_actual_hit_v1 C_6_3_stored_overlap_germ_of_marked_seed
+
+end ProjectiveTwistorEinsteinGerms.Cards

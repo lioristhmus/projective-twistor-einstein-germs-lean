@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_actual_matrix_action_jets_eq_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_jet_trunc_finset_sum
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_actual_matrix_action_jets_eq : T_6_3_actual_matrix_action_jets_eq := S_6_3_actual_matrix_action_jets_eq_v1 C_6_3_jet_trunc_finset_sum C_6_jet_trunc_ring_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

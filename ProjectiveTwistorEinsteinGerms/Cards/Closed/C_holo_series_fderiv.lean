@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_holo_series_fderiv_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_fderiv_cauchy_bound
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_holo_series_fderiv : T_holo_series_fderiv := S_holo_series_fderiv_v1 C_holo_fderiv_cauchy_bound
+
+end ProjectiveTwistorEinsteinGerms.Cards

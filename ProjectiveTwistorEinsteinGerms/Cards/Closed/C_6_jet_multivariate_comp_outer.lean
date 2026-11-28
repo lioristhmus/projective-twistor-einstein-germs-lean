@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_jet_multivariate_comp_outer_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_taylor_coeff_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_taylor_hasSum
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_geometric_tail
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_eq_of_bound
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_jet_multivariate_comp_outer : T_6_jet_multivariate_comp_outer := S_6_jet_multivariate_comp_outer_v1 C_6_3_taylor_coeff_bound C_6_3_taylor_hasSum C_6_3_geometric_tail C_6_jet_trunc_eq_of_bound
+
+end ProjectiveTwistorEinsteinGerms.Cards

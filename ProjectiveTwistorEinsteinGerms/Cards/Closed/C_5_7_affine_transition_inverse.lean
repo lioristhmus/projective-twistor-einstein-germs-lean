@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_7_affine_transition_inverse_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_affine_transition_matrix
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_7_affine_transition_inverse : T_5_7_affine_transition_inverse := S_5_7_affine_transition_inverse_v1 C_5_7_affine_transition_matrix
+
+end ProjectiveTwistorEinsteinGerms.Cards

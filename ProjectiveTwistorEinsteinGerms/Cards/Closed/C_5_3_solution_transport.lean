@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_solution_transport_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_mixed_wronskian
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_solution_transport : T_5_3_solution_transport := S_5_3_solution_transport_v1 C_5_3_mixed_wronskian
+
+end ProjectiveTwistorEinsteinGerms.Cards

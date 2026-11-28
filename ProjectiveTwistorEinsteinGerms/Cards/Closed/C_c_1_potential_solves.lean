@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_potential_solves_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_hbar_solution
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_trace_reverse_source
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_trace_reversal
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_potential_solves : T_c_1_potential_solves := S_c_1_potential_solves_v1 C_c_1_hbar_solution C_c_1_trace_reverse_source C_c_1_trace_reversal
+
+end ProjectiveTwistorEinsteinGerms.Cards

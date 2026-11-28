@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_exp_flow_supply_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_exp_flow_core
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_residue
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_exp_flow_supply : T_6_2_exp_flow_supply := S_6_2_exp_flow_supply_v1 C_6_2_exp_flow_core C_6_jet_trunc_residue
+
+end ProjectiveTwistorEinsteinGerms.Cards

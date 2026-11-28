@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an49_optics_inputs_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an48_optics_bundle_base
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an49_optics_inputs : T_6_2_an49_optics_inputs := S_6_2_an49_optics_inputs_v1 C_6_2_an48_optics_bundle_base C_4_2_hit_estimates
+
+end ProjectiveTwistorEinsteinGerms.Cards

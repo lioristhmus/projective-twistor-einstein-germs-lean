@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_tr_launch_stored_ray_exists_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_tr_local_complex_time_flow
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_tr_launch_stored_ray_exists : T_6_3_tr_launch_stored_ray_exists := S_6_3_tr_launch_stored_ray_exists_v1 C_6_3_tr_local_complex_time_flow
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_scalar_graph_cech_orientation_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_scalar_graph_cech_orientation : T_5_scalar_graph_cech_orientation := S_5_scalar_graph_cech_orientation_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

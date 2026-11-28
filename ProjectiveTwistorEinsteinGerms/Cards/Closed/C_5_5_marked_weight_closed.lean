@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_5_marked_weight_closed_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_5_marked_lower_trial_schouten
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_5_marked_weight_partial
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_5_marked_weight_closed : T_5_5_marked_weight_closed := S_5_5_marked_weight_closed_v1 C_5_5_marked_lower_trial_schouten C_5_5_marked_weight_partial
+
+end ProjectiveTwistorEinsteinGerms.Cards

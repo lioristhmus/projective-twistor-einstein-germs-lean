@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_residue_factorial_iff_exp_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_factorial_exp_uniform
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_residue_factorial_iff_exp : T_3_1_residue_factorial_iff_exp := S_3_1_residue_factorial_iff_exp_v1 C_3_1_residue_factorial_exp_uniform
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_2_graph_conormal_kills_direction_derivative_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_2_graph_conormal_kills_direction_derivative : T_5_2_graph_conormal_kills_direction_derivative := S_5_2_graph_conormal_kills_direction_derivative_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

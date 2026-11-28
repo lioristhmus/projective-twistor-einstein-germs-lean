@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_cech_series_split_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_power_series_holomorphic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_laurent_regroup
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_cech_series_split : T_3_1_cech_series_split := S_3_1_cech_series_split_v1 C_3_1_cech_power_series_holomorphic C_3_1_cech_laurent_regroup
+
+end ProjectiveTwistorEinsteinGerms.Cards

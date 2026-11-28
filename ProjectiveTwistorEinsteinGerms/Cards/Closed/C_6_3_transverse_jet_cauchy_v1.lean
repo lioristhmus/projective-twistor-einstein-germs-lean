@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_transverse_jet_cauchy_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_taylor_coeff_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_taylor_hasSum
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_cauchy_tail
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_amp_coeff_spatial_deriv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_value_at_one
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_transverse_jet_cauchy_v1 : T_6_3_transverse_jet_cauchy_v1 := S_6_3_transverse_jet_cauchy_v1_v1 C_6_3_taylor_coeff_bound C_6_3_taylor_hasSum C_6_3_cauchy_tail C_6_amp_coeff_spatial_deriv C_6_jet_trunc_value_at_one
+
+end ProjectiveTwistorEinsteinGerms.Cards

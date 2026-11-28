@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_5_marked_trunc_germ_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_trunc_formula
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_5_marked_trunc_germ : T_5_5_marked_trunc_germ := S_5_5_marked_trunc_germ_v1 C_5_jet_coeff_basic C_6_jet_coeff_trunc_formula
+
+end ProjectiveTwistorEinsteinGerms.Cards

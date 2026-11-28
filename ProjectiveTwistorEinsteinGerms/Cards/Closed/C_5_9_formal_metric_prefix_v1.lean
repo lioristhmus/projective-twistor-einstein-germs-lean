@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_9_formal_metric_prefix_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_a_4_coeff_records_determine_formal_metric
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_spatial_deriv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_9_formal_metric_prefix_v1 : T_5_9_formal_metric_prefix_v1 := S_5_9_formal_metric_prefix_v1_v1 C_a_4_coeff_records_determine_formal_metric C_6_jet_coeff_spatial_deriv C_6_jet_trunc_ring_hom C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_cech_normal_form_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_normal_exists
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_normal_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_normal_realize
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_cech_normal_form : T_3_1_cech_normal_form := S_3_1_cech_normal_form_v1 C_3_1_cech_normal_exists C_3_1_cech_normal_unique C_3_1_cech_normal_realize
+
+end ProjectiveTwistorEinsteinGerms.Cards

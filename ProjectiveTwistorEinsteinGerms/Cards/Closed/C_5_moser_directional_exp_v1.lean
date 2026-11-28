@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_moser_directional_exp_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_mul
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_nilexp_derivation_mul
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_moser_directional_exp_v1 : T_5_moser_directional_exp_v1 := S_5_moser_directional_exp_v1_v1 C_5_jet_coeff_basic C_5_jet_coeff_mul C_5_nilexp_derivation_mul
+
+end ProjectiveTwistorEinsteinGerms.Cards

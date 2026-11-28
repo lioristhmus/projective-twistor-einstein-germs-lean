@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_actual_moser_buffered_target_germ_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_actual_moser_inverse_data
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_analytic_local_right_of_left
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_actual_moser_buffered_target_germ : T_6_3_actual_moser_buffered_target_germ := S_6_3_actual_moser_buffered_target_germ_v1 C_6_3_actual_moser_inverse_data C_6_3_analytic_local_right_of_left
+
+end ProjectiveTwistorEinsteinGerms.Cards

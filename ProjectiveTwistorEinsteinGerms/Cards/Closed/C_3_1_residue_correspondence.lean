@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_residue_correspondence_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_normal_form
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_encoder_supported
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_encoder_arrays_bijective
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_factorial_iff_exp
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_residue_correspondence : T_3_1_residue_correspondence := S_3_1_residue_correspondence_v1 C_3_1_cech_normal_form C_3_1_residue_encoder_supported C_3_1_residue_encoder_arrays_bijective C_3_1_residue_factorial_iff_exp
+
+end ProjectiveTwistorEinsteinGerms.Cards

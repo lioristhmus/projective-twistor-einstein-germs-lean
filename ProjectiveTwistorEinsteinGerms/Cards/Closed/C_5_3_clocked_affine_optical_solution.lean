@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_clocked_affine_optical_solution_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_half_density_change
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_clocked_affine_optical_solution : T_5_3_clocked_affine_optical_solution := S_5_3_clocked_affine_optical_solution_v1 C_5_3_half_density_change
+
+end ProjectiveTwistorEinsteinGerms.Cards

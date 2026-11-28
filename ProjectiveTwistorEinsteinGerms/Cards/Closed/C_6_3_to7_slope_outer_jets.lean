@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_to7_slope_outer_jets_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_amp_coeff_spatial_deriv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_trunc_formula
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_to7_slope_outer_jets : T_6_3_to7_slope_outer_jets := S_6_3_to7_slope_outer_jets_v1 C_6_jet_trunc_ring_hom C_6_amp_coeff_spatial_deriv C_6_jet_coeff_trunc_formula
+
+end ProjectiveTwistorEinsteinGerms.Cards

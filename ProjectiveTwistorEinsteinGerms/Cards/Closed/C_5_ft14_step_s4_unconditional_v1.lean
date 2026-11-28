@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_ft14_step_s4_unconditional_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft14_step_s4_of_zero_seed_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft13_zero_seed_class_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft14_fixed_presentation_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_ft14_step_s4_unconditional_v1 : T_5_ft14_step_s4_unconditional_v1 := S_5_ft14_step_s4_unconditional_v1_v1 C_5_ft14_step_s4_of_zero_seed_v1 C_5_ft13_zero_seed_class_v1 C_5_ft14_fixed_presentation_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

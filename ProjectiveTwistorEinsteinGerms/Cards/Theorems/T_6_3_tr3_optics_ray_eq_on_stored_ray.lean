@@ -1,0 +1,59 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_4_2_canonical_ray
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_5_scalar_graph_action
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_2_sky_incidence
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_6_2_normalization_successor_v10
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_6_3_launch_group_interfaces_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_6_3_launch_comparison_defs_v1
+public import Mathlib.Analysis.ODE.Gronwall
+public import Mathlib.Analysis.Complex.CauchyIntegral
+public import Mathlib.Analysis.Analytic.Uniqueness
+public import Mathlib.Analysis.Complex.RealDeriv
+public import Mathlib.Analysis.Convex.PathConnected
+public import Mathlib.Analysis.Calculus.FDeriv.Analytic
+public import Mathlib.Analysis.Calculus.FDeriv.Prod
+public import Mathlib.Analysis.Calculus.FDeriv.Mul
+public import Mathlib.Analysis.Analytic.Constructions
+public import Mathlib.Analysis.Analytic.Linear
+public import Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv
+public import Mathlib.Analysis.Normed.Operator.BoundedLinearMaps
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
+public import Mathlib.Analysis.Calculus.MeanValue
+public import Mathlib.Analysis.Calculus.Deriv.Mul
+public import Mathlib.Analysis.Calculus.Deriv.Comp
+
+@[expose] public section
+
+noncomputable section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+open FixedTangent PlaneWaves CoordinateFields Amplitude Filter
+open scoped Topology NNReal
+
+/-- `idF`/`idB`: every optics ray agrees with every stored ray on `U ∩ ball 0 ρ`, for `(ε, z)`
+near `(0, z₀)` (abstract form over an amplitude family; the hypotheses are those of
+`to7_launchCauchySlope_uniform` and the joint analyticity `hV` of the stored ray field). -/
+def T_6_3_tr3_optics_ray_eq_on_stored_ray : Prop :=
+  ∀ {P : GenerationPresentation}, ∀ {D : GenerationDomains}, ∀ {Y : ℂ → StoredRayTuple ℂ}, ∀ {phys : ℂ → RayTuple K5Chart}, ∀ {S : ℂ → RayTuple K5Chart}, ∀ {g : ℂ → MetricField}, ∀ (i : K5Chart), (∀ᶠ ε in 𝓝 (0 : ℂ), IsLaunchChartNormalization P D (Y ε) (phys ε) (S ε) ∧
+      IsStoredRayGeometry D (Y ε) (S ε) ∧ IsPrescribedAuxiliaryMetric D (Y ε) (g ε)) → (0 < D.pointRadius) → ∀ {z₀ : P9Pt}, (‖launchRayAngle z₀‖ < D.directionRadius) → (Tendsto (fun v : ℂ × P9Pt => launchRayStart P (Y v.1) i v.2)
+      (𝓝 ((0 : ℂ), z₀)) (𝓝 0)) → (AnalyticAt ℂ (fun v : ℂ × (MPt × K5Dir) => Y v.1 (.graph i) v.2)
+      ((0 : ℂ), ((0 : MPt), launchRayAngle z₀))) → (∀ s : Fin 2, AnalyticAt ℂ
+      (fun v : ℂ × (MPt × K5Dir) => Y v.1 (.graphDirectionInverse i s) v.2)
+      ((0 : ℂ), ((0 : MPt), launchRayAngle z₀))) → (∀ q : K5Dir, ‖q‖ < D.directionRadius →
+      generationLaunchLabel (Y 0) i 0 q = (q 0, q 1)) → (∀ᶠ v : ℂ × P9Pt in 𝓝 ((0 : ℂ), z₀),
+      v.2 = k5Jet1 (fun q' => Y v.1 (.graph i) (launchRayStart P (Y v.1) i v.2, q'))
+        (launchRayAngle v.2)) → (∀ᶠ w : ℂ × MPt in 𝓝 ((0 : ℂ), (0 : MPt)), match S w.1 with
+      | (_, O, φ, _, _, Q, _, _, _, _, _) =>
+        IsSkyChartCompatible O φ (Q w.2) ∧
+          ∀ a b u a' b' u', AtlasSame O φ (Q w.2 a b u) (Q w.2 a' b' u') →
+            P1P1Same a b u a' b' u') → (AnalyticAt ℂ
+      (fun p : (ℂ × K5Dir) × MPt => launchRayField (Y p.1.1) (g p.1.1) i p.1.2 p.2)
+      (((0 : ℂ), launchRayAngle z₀), (0 : MPt))) → ∀ {ρ : ℝ}, ∀ {X : ℂ → P9Pt → ℂ → MPt}, (0 < ρ) → (∀ᶠ y : ℂ × P9Pt in 𝓝 ((0 : ℂ), z₀),
+      IsLaunchStoredRay P (Y y.1) (g y.1) i y.2 ρ (X y.1 y.2)) → ∀ᶠ y : ℂ × P9Pt in 𝓝 ((0 : ℂ), z₀), ∀ (x : ℂ → MPt) (U : Set ℂ),
+      IsLaunchOpticsRay P (Y y.1) (S y.1) (g y.1) i y.2 x U →
+        Set.EqOn x (X y.1 y.2) (U ∩ Metric.ball (0 : ℂ) ρ)
+
+end ProjectiveTwistorEinsteinGerms.Cards

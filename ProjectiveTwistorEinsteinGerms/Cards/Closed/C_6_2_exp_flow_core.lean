@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_exp_flow_core_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_family_geodesic_flow
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_geodesic_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_metric_christoffel_differentiable
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_exp_flow_core : T_6_2_exp_flow_core := S_6_2_exp_flow_core_v1 C_4_2_family_geodesic_flow C_4_2_geodesic_unique C_metric_christoffel_differentiable
+
+end ProjectiveTwistorEinsteinGerms.Cards

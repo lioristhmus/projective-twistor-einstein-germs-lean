@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_short_rep_limits_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_local_representatives
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_short_rep_limits : T_4_2_short_rep_limits := S_4_2_short_rep_limits_v1 C_4_2_short_local_representatives
+
+end ProjectiveTwistorEinsteinGerms.Cards

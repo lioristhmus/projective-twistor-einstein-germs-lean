@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_frame_parallel_all_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_qfiber_span
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_pointwise_data
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_parallel_fiber
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_parallel_span
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_frame_parallel_all : T_4_3_frame_parallel_all := S_4_3_frame_parallel_all_v1 C_4_3_qfiber_span C_4_3_frame_pointwise_data C_4_3_frame_parallel_fiber C_4_3_frame_parallel_span
+
+end ProjectiveTwistorEinsteinGerms.Cards

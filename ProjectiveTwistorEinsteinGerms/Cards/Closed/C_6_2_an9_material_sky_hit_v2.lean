@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an9_material_sky_hit_v2_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_implicit
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch_estimates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an9_material_sky_hit_v2 : T_6_2_an9_material_sky_hit_v2 := S_6_2_an9_material_sky_hit_v2_v2 C_4_2_hit_implicit C_4_2_sky_branch_estimates C_4_2_sky_branch C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_finite_residue_marked_normal_of_metric_jets_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_residue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_marked_einstein_germ_congr
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_finite_residue_marked_normal_of_metric_jets : T_6_3_finite_residue_marked_normal_of_metric_jets := S_6_3_finite_residue_marked_normal_of_metric_jets_v1 C_6_jet_trunc_residue C_4_3_marked_einstein_germ_congr
+
+end ProjectiveTwistorEinsteinGerms.Cards

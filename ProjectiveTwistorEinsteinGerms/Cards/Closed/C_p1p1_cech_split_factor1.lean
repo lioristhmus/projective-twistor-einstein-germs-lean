@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_p1p1_cech_split_factor1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_laurent_split_identity
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_laurent_split_holo
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_p1p1_cech_split_factor1 : T_p1p1_cech_split_factor1 := S_p1p1_cech_split_factor1_v1 C_p1p1_cech_laurent_split_identity C_p1p1_cech_laurent_split_holo
+
+end ProjectiveTwistorEinsteinGerms.Cards

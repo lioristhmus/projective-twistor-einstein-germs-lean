@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_1_flat_transition_analytic_at_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_contact
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_1_flat_transition_analytic_at : T_5_1_flat_transition_analytic_at := S_5_1_flat_transition_analytic_at_v1 C_holo_osgood C_5_flat_charts_contact
+
+end ProjectiveTwistorEinsteinGerms.Cards

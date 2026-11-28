@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_cech_laurent_taylor_expansion_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_iterated_cauchy
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_torus_kernel_hasSum
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_cech_laurent_taylor_expansion : T_3_1_cech_laurent_taylor_expansion := S_3_1_cech_laurent_taylor_expansion_v1 C_3_1_cech_iterated_cauchy C_3_1_cech_torus_kernel_hasSum
+
+end ProjectiveTwistorEinsteinGerms.Cards

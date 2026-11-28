@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_metric_coefficient_comparison_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_a_4_coeff_records_determine_formal_metric
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_metric_coefficient_comparison : T_6_3_metric_coefficient_comparison := S_6_3_metric_coefficient_comparison_v1 C_a_4_coeff_records_determine_formal_metric
+
+end ProjectiveTwistorEinsteinGerms.Cards

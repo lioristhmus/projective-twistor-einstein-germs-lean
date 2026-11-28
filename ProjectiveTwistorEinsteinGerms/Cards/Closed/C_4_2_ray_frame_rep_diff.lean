@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_ray_frame_rep_diff_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch_estimates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_atlas_core
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_transition_holo
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_const_data
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_frame_matrix
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_ray_frame_rep_diff : T_4_2_ray_frame_rep_diff := S_4_2_ray_frame_rep_diff_v1 C_4_2_sky_branch C_4_2_sky_branch_estimates C_4_2_hit_atlas_core C_4_2_tractor_transition_holo C_4_2_tractor_const_data C_4_2_tractor_frame_matrix
+
+end ProjectiveTwistorEinsteinGerms.Cards

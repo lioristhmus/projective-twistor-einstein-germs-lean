@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_short_graph_cauchy_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_iteratedDeriv_cauchy_bound
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_short_graph_cauchy : T_4_2_short_graph_cauchy := S_4_2_short_graph_cauchy_v1 C_holo_iteratedDeriv_cauchy_bound
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_tractor_pairing_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_linear
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_tractor_form_parallel
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_bundle_form_fderiv
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_tractor_pairing : T_4_2_tractor_pairing := S_4_2_tractor_pairing_v1 C_4_2_tractor_linear C_4_tractor_form_parallel C_4_bundle_form_fderiv
+
+end ProjectiveTwistorEinsteinGerms.Cards

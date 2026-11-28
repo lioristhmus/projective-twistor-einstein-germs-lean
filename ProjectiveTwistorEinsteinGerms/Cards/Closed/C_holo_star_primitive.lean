@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_holo_star_primitive_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_interval_integral_fderiv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_contDiffOn
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_holo_star_primitive : T_holo_star_primitive := S_holo_star_primitive_v1 C_holo_interval_integral_fderiv C_holo_contDiffOn
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_9_offshell_hit_flow_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_family_hit_flow_data
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_joint_initialized_tractor_transport
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_joint_material_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_9_offshell_hit_flow_v1 : T_5_9_offshell_hit_flow_v1 := S_5_9_offshell_hit_flow_v1_v1 C_4_2_family_hit_flow_data C_4_2_hit_unique C_5_3_joint_initialized_tractor_transport C_6_2_joint_material_sky_branch C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

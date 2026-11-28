@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_native_hessian_analytic_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_native_hessian_joint
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_native_hessian_analytic : T_5_3_native_hessian_analytic := S_5_3_native_hessian_analytic_v1 C_5_3_native_hessian_joint
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_2_4_fixed_mark_isometric_iff_via_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_2_4_fixed_mark_isometric_iff_via : T_2_4_fixed_mark_isometric_iff_via := S_2_4_fixed_mark_isometric_iff_via_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an9_moser_supply_v2_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_segment_lift
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an9_moser_supply_v2 : T_6_2_an9_moser_supply_v2 := S_6_2_an9_moser_supply_v2_v1 C_holo_segment_lift
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,19 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_moser_point_top_scalar_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_inner
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_residue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_truncate
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_highest_mul
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_stage_moving_point_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_moser_point_top_scalar_v1 : T_5_moser_point_top_scalar_v1 := S_5_moser_point_top_scalar_v1_v1 C_holo_osgood C_6_jet_multivariate_comp_inner C_6_jet_trunc_lift C_6_jet_trunc_residue C_6_jet_trunc_truncate C_6_jet_trunc_ring_hom C_5_jet_highest_mul C_5_moser_stage_moving_point_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

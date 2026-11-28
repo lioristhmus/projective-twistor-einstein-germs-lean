@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_jet_trunc_matrix_inv_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_matrix_mul
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_of_remainder
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_trunc_formula
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_jet_trunc_matrix_inv : T_6_jet_trunc_matrix_inv := S_6_jet_trunc_matrix_inv_v1 C_6_jet_trunc_matrix_mul C_6_jet_trunc_of_remainder C_6_jet_coeff_trunc_formula
+
+end ProjectiveTwistorEinsteinGerms.Cards

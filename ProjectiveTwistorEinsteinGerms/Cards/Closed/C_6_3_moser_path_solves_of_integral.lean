@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_moser_path_solves_of_integral_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_moser_path_solves_of_integral : T_6_3_moser_path_solves_of_integral := S_6_3_moser_path_solves_of_integral_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_jet_ode_congruent_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_vanish_of_bound
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_jet_ode_congruent : T_6_jet_ode_congruent := S_6_jet_ode_congruent_v1 C_6_jet_coeff_vanish_of_bound
+
+end ProjectiveTwistorEinsteinGerms.Cards

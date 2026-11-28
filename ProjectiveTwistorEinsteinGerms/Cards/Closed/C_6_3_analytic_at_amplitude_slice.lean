@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_analytic_at_amplitude_slice_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_analytic_at_amplitude_slice : T_6_3_analytic_at_amplitude_slice := S_6_3_analytic_at_amplitude_slice_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

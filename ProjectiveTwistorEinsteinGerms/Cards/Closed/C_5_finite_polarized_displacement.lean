@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_finite_polarized_displacement_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_finite_polarized_displacement : T_5_finite_polarized_displacement := S_5_finite_polarized_displacement_v1 C_5_jet_coeff_basic
+
+end ProjectiveTwistorEinsteinGerms.Cards

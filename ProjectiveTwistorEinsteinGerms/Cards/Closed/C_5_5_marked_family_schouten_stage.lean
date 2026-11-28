@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_5_marked_family_schouten_stage_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_5_marked_stage_partial
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_5_marked_family_schouten_stage : T_5_5_marked_family_schouten_stage := S_5_5_marked_family_schouten_stage_v1 C_5_5_marked_stage_partial C_6_jet_trunc_ring_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

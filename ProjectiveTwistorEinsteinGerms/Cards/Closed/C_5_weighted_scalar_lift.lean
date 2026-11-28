@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_weighted_scalar_lift_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_H1_vanish
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_weighted_scalar_lift : T_5_weighted_scalar_lift := S_5_weighted_scalar_lift_v1 C_p1p1_cech_H1_vanish
+
+end ProjectiveTwistorEinsteinGerms.Cards

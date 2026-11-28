@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_stored_overlap_germ_of_marked_seed_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_actual_moser_buffered_target_germ
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_actual_moser_inverse_data
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_stored_overlap_germ_of_marked_seed : T_6_3_stored_overlap_germ_of_marked_seed := S_6_3_stored_overlap_germ_of_marked_seed_v1 C_6_3_actual_moser_buffered_target_germ C_6_3_actual_moser_inverse_data
+
+end ProjectiveTwistorEinsteinGerms.Cards

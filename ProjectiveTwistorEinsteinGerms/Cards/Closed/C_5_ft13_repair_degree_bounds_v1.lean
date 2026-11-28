@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_ft13_repair_degree_bounds_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_contact_kernel_repair_from_defect
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_contact_chart_primitive_integral
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_ft13_repair_degree_bounds_v1 : T_5_ft13_repair_degree_bounds_v1 := S_5_ft13_repair_degree_bounds_v1_v1 C_5_contact_kernel_repair_from_defect C_c_1_contact_chart_primitive_integral
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_2_formal_origin_native_symmetries_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_2_formal_metric_polynomial_truncation
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_2_formal_origin_native_symmetries : T_3_2_formal_origin_native_symmetries := S_3_2_formal_origin_native_symmetries_v1 C_3_2_formal_metric_polynomial_truncation
+
+end ProjectiveTwistorEinsteinGerms.Cards

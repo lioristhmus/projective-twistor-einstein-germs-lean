@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_family_maximal_projected_leaf_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_family_whole_integral_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_family_short_single_arc
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_projective_arc
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_family_maximal_projected_leaf : T_4_2_family_maximal_projected_leaf := S_4_2_family_maximal_projected_leaf_v1 C_4_2_family_whole_integral_chart C_4_2_family_short_single_arc C_4_2_short_projective_arc
+
+end ProjectiveTwistorEinsteinGerms.Cards

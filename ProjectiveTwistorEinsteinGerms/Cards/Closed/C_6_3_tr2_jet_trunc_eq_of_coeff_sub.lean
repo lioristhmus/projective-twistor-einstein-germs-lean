@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_tr2_jet_trunc_eq_of_coeff_sub_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_clm_comp
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_tr2_jet_trunc_eq_of_coeff_sub : T_6_3_tr2_jet_trunc_eq_of_coeff_sub := S_6_3_tr2_jet_trunc_eq_of_coeff_sub_v1 C_6_jet_coeff_clm_comp
+
+end ProjectiveTwistorEinsteinGerms.Cards

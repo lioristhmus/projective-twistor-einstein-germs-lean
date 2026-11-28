@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_moser_generated_central_sky_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ideal_calculus
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_cocycle
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_residue
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_moser_generated_central_sky_v1 : T_5_moser_generated_central_sky_v1 := S_5_moser_generated_central_sky_v1_v1 C_5_ideal_calculus C_5_flat_charts_cocycle C_5_jet_coeff_basic C_6_jet_trunc_lift C_6_jet_trunc_residue
+
+end ProjectiveTwistorEinsteinGerms.Cards

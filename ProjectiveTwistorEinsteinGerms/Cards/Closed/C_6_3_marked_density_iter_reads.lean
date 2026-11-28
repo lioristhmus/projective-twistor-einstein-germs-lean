@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_marked_density_iter_reads_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_residue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_marked_density_iter_reads : T_6_3_marked_density_iter_reads := S_6_3_marked_density_iter_reads_v1 C_6_jet_trunc_residue C_6_jet_trunc_ring_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

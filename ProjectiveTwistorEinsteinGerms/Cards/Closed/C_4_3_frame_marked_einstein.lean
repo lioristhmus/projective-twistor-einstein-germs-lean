@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_frame_marked_einstein_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_pointwise_data
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_parallel_all
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_einstein_local
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_frame_marked_einstein : T_4_3_frame_marked_einstein := S_4_3_frame_marked_einstein_v1 C_4_3_frame_pointwise_data C_4_3_frame_parallel_all C_4_3_frame_einstein_local
+
+end ProjectiveTwistorEinsteinGerms.Cards

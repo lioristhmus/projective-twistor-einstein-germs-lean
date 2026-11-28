@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_stored_direction_jets_after_four_evaluation_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_vec
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_stored_direction_jets_after_four_evaluation : T_6_3_stored_direction_jets_after_four_evaluation := S_6_3_stored_direction_jets_after_four_evaluation_v1 C_6_jet_multivariate_comp_vec
+
+end ProjectiveTwistorEinsteinGerms.Cards

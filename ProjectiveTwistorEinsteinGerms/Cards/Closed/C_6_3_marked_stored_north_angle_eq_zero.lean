@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_marked_stored_north_angle_eq_zero_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_2_graph_conormal_kills_direction_derivative
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_2_graph_jet_spatial_kernel
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_submersion
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_marked_stored_north_angle_eq_zero : T_6_3_marked_stored_north_angle_eq_zero := S_6_3_marked_stored_north_angle_eq_zero_v1 C_5_2_graph_conormal_kills_direction_derivative C_5_2_graph_jet_spatial_kernel C_4_2_sky_submersion
+
+end ProjectiveTwistorEinsteinGerms.Cards

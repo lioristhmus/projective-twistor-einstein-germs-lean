@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_ray_frame_curve_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_local_section
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch_estimates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_transport_cocycle
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_flow_reparam
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_linear
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_ray_frame_curve : T_4_2_ray_frame_curve := S_4_2_ray_frame_curve_v1 C_4_2_sky_local_section C_4_2_sky_branch C_4_2_sky_branch_estimates C_4_2_tractor_transport_cocycle C_4_2_flow_reparam C_4_2_tractor_linear
+
+end ProjectiveTwistorEinsteinGerms.Cards

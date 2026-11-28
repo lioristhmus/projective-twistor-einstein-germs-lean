@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_actual_moving_transverse_time_jets_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_canonical_transverse_hit_jet
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_residue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_actual_moving_transverse_time_jets : T_6_3_actual_moving_transverse_time_jets := S_6_3_actual_moving_transverse_time_jets_v1 C_6_3_canonical_transverse_hit_jet C_6_jet_multivariate_comp_lift C_6_jet_trunc_residue C_6_jet_trunc_ring_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

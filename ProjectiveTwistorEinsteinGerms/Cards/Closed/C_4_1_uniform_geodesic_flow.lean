@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_1_uniform_geodesic_flow_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_uniform_analytic_flow
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_1_uniform_geodesic_flow : T_4_1_uniform_geodesic_flow := S_4_1_uniform_geodesic_flow_v1 C_4_1_uniform_analytic_flow
+
+end ProjectiveTwistorEinsteinGerms.Cards

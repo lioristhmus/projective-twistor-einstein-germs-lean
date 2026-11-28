@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_5_marked_stored_weight_correction_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_5_marked_weight_closed
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_correction
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_5_marked_stored_weight_correction : T_5_5_marked_stored_weight_correction := S_5_5_marked_stored_weight_correction_v1 C_5_5_marked_weight_closed C_5_symbol_correction
+
+end ProjectiveTwistorEinsteinGerms.Cards

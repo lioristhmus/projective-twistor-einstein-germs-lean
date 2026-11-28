@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_5_intrinsic_flat_trace_weight_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_5_marked_lower_trial_schouten
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_5_intrinsic_flat_trace_weight : T_5_5_intrinsic_flat_trace_weight := S_5_5_intrinsic_flat_trace_weight_v1 C_5_5_marked_lower_trial_schouten
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_frame_middle_curvature_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_curvature_commutator
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_ray_theta_linear
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_raised_curvature_contract
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_coord_partial_fderiv
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_frame_middle_curvature : T_4_3_frame_middle_curvature := S_4_3_frame_middle_curvature_v1 C_4_3_frame_curvature_commutator C_4_3_ray_theta_linear C_4_raised_curvature_contract C_4_coord_partial_fderiv
+
+end ProjectiveTwistorEinsteinGerms.Cards

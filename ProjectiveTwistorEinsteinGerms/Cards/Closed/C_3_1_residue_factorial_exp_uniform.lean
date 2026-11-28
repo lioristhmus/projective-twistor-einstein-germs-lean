@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_residue_factorial_exp_uniform_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_component_ev_bounds
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_encoder_formula
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_residue_factorial_exp_uniform : T_3_1_residue_factorial_exp_uniform := S_3_1_residue_factorial_exp_uniform_v1 C_3_1_residue_component_ev_bounds C_3_1_residue_encoder_formula
+
+end ProjectiveTwistorEinsteinGerms.Cards

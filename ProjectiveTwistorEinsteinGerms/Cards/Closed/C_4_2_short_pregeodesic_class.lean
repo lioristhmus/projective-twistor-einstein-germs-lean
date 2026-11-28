@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_short_pregeodesic_class_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_pregeodesic_prescribed_speed
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_launch_germ
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_short_pregeodesic_class : T_4_2_short_pregeodesic_class := S_4_2_short_pregeodesic_class_v1 C_4_3_pregeodesic_prescribed_speed C_4_2_short_launch_germ
+
+end ProjectiveTwistorEinsteinGerms.Cards

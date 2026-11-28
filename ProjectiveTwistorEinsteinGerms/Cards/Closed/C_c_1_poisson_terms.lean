@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_poisson_terms_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_I1_calculus
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_partial_calculus
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_poisson_terms : T_c_1_poisson_terms := S_c_1_poisson_terms_v1 C_c_1_I1_calculus C_c_1_partial_calculus
+
+end ProjectiveTwistorEinsteinGerms.Cards

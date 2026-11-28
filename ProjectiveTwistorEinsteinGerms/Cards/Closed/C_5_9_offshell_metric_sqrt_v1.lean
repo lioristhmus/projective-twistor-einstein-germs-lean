@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_9_offshell_metric_sqrt_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft14_step_jet_calculus_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_congruent
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_residue
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_9_offshell_metric_sqrt_v1 : T_5_9_offshell_metric_sqrt_v1 := S_5_9_offshell_metric_sqrt_v1_v1 C_5_ft14_step_jet_calculus_v1 C_6_jet_multivariate_comp_congruent C_6_jet_trunc_residue
+
+end ProjectiveTwistorEinsteinGerms.Cards

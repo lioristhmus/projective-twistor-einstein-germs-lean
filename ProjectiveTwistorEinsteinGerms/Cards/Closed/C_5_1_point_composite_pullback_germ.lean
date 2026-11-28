@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_1_point_composite_pullback_germ_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_1_point_composite_pullback_germ : T_5_1_point_composite_pullback_germ := S_5_1_point_composite_pullback_germ_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

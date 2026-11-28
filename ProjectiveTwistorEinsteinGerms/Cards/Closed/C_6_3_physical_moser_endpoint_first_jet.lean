@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_physical_moser_endpoint_first_jet_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_physical_moser_endpoint_first_jet : T_6_3_physical_moser_endpoint_first_jet := S_6_3_physical_moser_endpoint_first_jet_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

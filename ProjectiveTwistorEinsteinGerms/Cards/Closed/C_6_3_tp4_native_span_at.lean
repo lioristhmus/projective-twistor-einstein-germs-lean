@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_tp4_native_span_at_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_tr3_p1p1_same_conv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_native_optical_column
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_tp4_native_span_at : T_6_3_tp4_native_span_at := S_6_3_tp4_native_span_at_v1 C_6_3_tr3_p1p1_same_conv C_5_3_native_optical_column
+
+end ProjectiveTwistorEinsteinGerms.Cards

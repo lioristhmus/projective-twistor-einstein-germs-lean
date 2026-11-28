@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_stored_pre_evaluation_from_actual_material_hit_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_local_material_branch_atlas
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_glue
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_stored_pre_evaluation_from_actual_material_hit : T_6_3_stored_pre_evaluation_from_actual_material_hit := S_6_3_stored_pre_evaluation_from_actual_material_hit_v1 C_6_3_local_material_branch_atlas C_4_2_sky_glue
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_kodaira_coeff_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_kodaira_line_section
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_glue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_O11
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_coord_smooth
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_kodaira_coeff : T_4_3_kodaira_coeff := S_4_3_kodaira_coeff_v1 C_4_3_kodaira_line_section C_4_3_sky_glue C_p1p1_section_O11 C_4_3_sky_coord_smooth
+
+end ProjectiveTwistorEinsteinGerms.Cards

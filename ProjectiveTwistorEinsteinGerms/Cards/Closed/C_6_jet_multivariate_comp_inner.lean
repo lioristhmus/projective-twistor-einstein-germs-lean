@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_jet_multivariate_comp_inner_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_residue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_eq_iff_congruent
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_eq_of_bound
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_jet_multivariate_comp_inner : T_6_jet_multivariate_comp_inner := S_6_jet_multivariate_comp_inner_v1 C_6_jet_trunc_residue C_6_jet_trunc_eq_iff_congruent C_6_jet_trunc_eq_of_bound
+
+end ProjectiveTwistorEinsteinGerms.Cards

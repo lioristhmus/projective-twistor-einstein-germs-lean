@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_short_transverse_uniqueness_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_parent_identity
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_time_separation
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_unique
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_short_transverse_uniqueness : T_4_2_short_transverse_uniqueness := S_4_2_short_transverse_uniqueness_v1 C_4_2_short_parent_identity C_4_2_short_time_separation C_4_2_hit_estimates C_4_2_hit_unique
+
+end ProjectiveTwistorEinsteinGerms.Cards

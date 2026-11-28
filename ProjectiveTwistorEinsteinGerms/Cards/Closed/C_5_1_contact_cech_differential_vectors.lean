@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_1_contact_cech_differential_vectors_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_contact_bracket_chart_naturality
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_contact
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_cocycle
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_1_flat_hamiltonian_field_transport
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_1_contact_cech_differential_vectors : T_5_1_contact_cech_differential_vectors := S_5_1_contact_cech_differential_vectors_v1 C_5_contact_bracket_chart_naturality C_5_flat_charts_contact C_5_flat_charts_cocycle C_5_1_flat_hamiltonian_field_transport
+
+end ProjectiveTwistorEinsteinGerms.Cards

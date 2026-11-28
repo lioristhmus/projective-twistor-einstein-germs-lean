@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_moser_target_hamiltonian_kernel_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_1_affine_operator_and_cauchy_translation
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_contact
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_directional_exp_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_moser_target_hamiltonian_kernel_v1 : T_5_moser_target_hamiltonian_kernel_v1 := S_5_moser_target_hamiltonian_kernel_v1_v1 C_5_jet_coeff_basic C_holo_osgood C_8_1_affine_operator_and_cauchy_translation C_5_flat_charts_contact C_5_moser_directional_exp_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

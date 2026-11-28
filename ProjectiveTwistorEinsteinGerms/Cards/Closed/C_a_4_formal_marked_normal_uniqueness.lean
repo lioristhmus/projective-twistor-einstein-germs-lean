@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_a_4_formal_marked_normal_uniqueness_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_a_4_formal_marked_normal_uniqueness : T_a_4_formal_marked_normal_uniqueness := S_a_4_formal_marked_normal_uniqueness_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

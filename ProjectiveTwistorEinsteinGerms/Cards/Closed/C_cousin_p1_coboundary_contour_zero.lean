@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_cousin_p1_coboundary_contour_zero_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_cousin_p1_coboundary_contour_zero : T_cousin_p1_coboundary_contour_zero := S_cousin_p1_coboundary_contour_zero_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

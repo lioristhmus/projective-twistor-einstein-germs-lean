@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_5_marked_stage_partial_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_5_marked_stage_partial : T_5_5_marked_stage_partial := S_5_5_marked_stage_partial_v1 C_6_jet_trunc_ring_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

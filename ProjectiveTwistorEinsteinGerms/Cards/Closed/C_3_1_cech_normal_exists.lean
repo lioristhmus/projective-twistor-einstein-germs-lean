@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_cech_normal_exists_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_laurent_taylor_expansion
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_laurent_coeff_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_series_split
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_cech_normal_exists : T_3_1_cech_normal_exists := S_3_1_cech_normal_exists_v1 C_3_1_cech_laurent_taylor_expansion C_3_1_cech_laurent_coeff_bound C_3_1_cech_series_split
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_moser_local_graph_extension_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_normalized_trial_all_graph_laws_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_trial_point_restriction_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_joint_scalar_tower_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_moser_local_graph_extension_v1 : T_5_moser_local_graph_extension_v1 := S_5_moser_local_graph_extension_v1_v1 C_5_moser_normalized_trial_all_graph_laws_v1 C_5_moser_trial_point_restriction_v1 C_5_moser_joint_scalar_tower_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

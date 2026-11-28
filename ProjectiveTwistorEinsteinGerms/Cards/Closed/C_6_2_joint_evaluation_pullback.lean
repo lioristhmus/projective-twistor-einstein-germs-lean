@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_joint_evaluation_pullback_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_joint_evaluation_pullback : T_6_2_joint_evaluation_pullback := S_6_2_joint_evaluation_pullback_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

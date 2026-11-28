@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_transport_bc_of_exp_flow_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_transport_c_cartan
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_transport_bc_of_exp_flow : T_6_2_transport_bc_of_exp_flow := S_6_2_transport_bc_of_exp_flow_v1 C_6_2_transport_c_cartan C_6_jet_trunc_ring_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

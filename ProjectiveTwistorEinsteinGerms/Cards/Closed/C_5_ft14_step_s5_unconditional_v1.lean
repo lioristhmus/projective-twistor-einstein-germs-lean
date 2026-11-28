@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_ft14_step_s5_unconditional_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_pderiv_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_correction
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft5_nine_density_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft14_fixed_presentation_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft14_step_s5_density_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft14_step_s5_optical_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_ft14_step_s5_unconditional_v1 : T_5_ft14_step_s5_unconditional_v1 := S_5_ft14_step_s5_unconditional_v1_v1 C_5_poly_pderiv_hom C_5_symbol_correction C_5_ft5_nine_density_v1 C_5_ft14_fixed_presentation_v1 C_5_ft14_step_s5_density_v1 C_5_ft14_step_s5_optical_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

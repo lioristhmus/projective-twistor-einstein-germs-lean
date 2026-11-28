@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_equal_phase_coeff_of_scalar_jets_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_clm_comp
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_trunc_formula
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_equal_phase_coeff_of_scalar_jets : T_6_3_equal_phase_coeff_of_scalar_jets := S_6_3_equal_phase_coeff_of_scalar_jets_v1 C_6_jet_coeff_clm_comp C_6_jet_coeff_trunc_formula
+
+end ProjectiveTwistorEinsteinGerms.Cards

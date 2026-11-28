@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_contact_polynomial_repair_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_weighted_overlap
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_delta_delta
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_contact_polynomial_lift_spec
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_contact_polynomial_symbol_read
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_contact_polynomial_repair : T_5_contact_polynomial_repair := S_5_contact_polynomial_repair_v1 C_5_weighted_overlap C_p1p1_cech_delta_delta C_5_contact_polynomial_lift_spec C_5_contact_polynomial_symbol_read
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an49_optics_first_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_clocked_affine_optical_solution
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an49_optics_first : T_6_2_an49_optics_first := S_6_2_an49_optics_first_v1 C_5_3_clocked_affine_optical_solution
+
+end ProjectiveTwistorEinsteinGerms.Cards

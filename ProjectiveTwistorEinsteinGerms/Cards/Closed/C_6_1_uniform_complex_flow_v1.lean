@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_1_uniform_complex_flow_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_uniform_analytic_flow
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_1_uniform_complex_flow_v1 : T_6_1_uniform_complex_flow_v1 := S_6_1_uniform_complex_flow_v1_v1 C_4_1_uniform_analytic_flow
+
+end ProjectiveTwistorEinsteinGerms.Cards

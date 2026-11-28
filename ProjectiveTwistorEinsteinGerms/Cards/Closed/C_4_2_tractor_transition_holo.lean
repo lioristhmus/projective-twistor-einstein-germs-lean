@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_tractor_transition_holo_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_const_data
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_frame_matrix
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_local_time
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_open_holo
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_unique
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_tractor_transition_holo : T_4_2_tractor_transition_holo := S_4_2_tractor_transition_holo_v1 C_4_2_tractor_const_data C_4_2_tractor_frame_matrix C_4_2_hit_local_time C_4_2_hit_open_holo C_4_2_hit_unique
+
+end ProjectiveTwistorEinsteinGerms.Cards

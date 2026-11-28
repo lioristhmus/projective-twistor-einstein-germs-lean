@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_1_uniform_quotient_submersion_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_1_uniform_contraction_inverse_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_1_uniform_vertical_flows_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_1_uniform_quotient_submersion_v1 : T_6_1_uniform_quotient_submersion_v1 := S_6_1_uniform_quotient_submersion_v1_v1 C_6_1_uniform_contraction_inverse_v1 C_6_1_uniform_vertical_flows_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

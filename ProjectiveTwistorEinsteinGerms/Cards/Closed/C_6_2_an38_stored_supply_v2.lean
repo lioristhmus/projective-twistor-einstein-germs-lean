@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an38_stored_supply_v2_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an30_chart_supply_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_glue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_moser_overlap_atlas_same
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an38_stored_supply_v2 : T_6_2_an38_stored_supply_v2 := S_6_2_an38_stored_supply_v2_v1 C_6_2_an30_chart_supply_v2 C_4_2_sky_branch C_4_2_sky_glue C_4_2_hit_estimates C_6_2_moser_overlap_atlas_same
+
+end ProjectiveTwistorEinsteinGerms.Cards

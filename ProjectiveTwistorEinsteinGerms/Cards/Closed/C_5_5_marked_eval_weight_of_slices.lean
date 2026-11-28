@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_5_marked_eval_weight_of_slices_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_spatial_radial_eval
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_5_marked_trunc_germ
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_trunc_formula
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_5_marked_eval_weight_of_slices : T_5_5_marked_eval_weight_of_slices := S_5_5_marked_eval_weight_of_slices_v1 C_c_1_spatial_radial_eval C_5_5_marked_trunc_germ C_6_jet_coeff_trunc_formula C_6_jet_trunc_ring_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

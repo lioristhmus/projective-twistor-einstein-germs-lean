@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_1_ray_contraction_hasDerivAt_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_ray_geodesic_frame_identities
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_1_ray_contraction_hasDerivAt : T_4_1_ray_contraction_hasDerivAt := S_4_1_ray_contraction_hasDerivAt_v1 C_4_1_ray_geodesic_frame_identities
+
+end ProjectiveTwistorEinsteinGerms.Cards

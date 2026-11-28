@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_jet_trunc_eq_iff_congruent_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_remainder
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_of_remainder
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_jet_trunc_eq_iff_congruent : T_6_jet_trunc_eq_iff_congruent := S_6_jet_trunc_eq_iff_congruent_v1 C_6_jet_trunc_remainder C_6_jet_trunc_of_remainder
+
+end ProjectiveTwistorEinsteinGerms.Cards

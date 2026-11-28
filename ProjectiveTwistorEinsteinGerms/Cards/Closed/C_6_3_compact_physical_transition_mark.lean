@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_compact_physical_transition_mark_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_compact_models_in_physical_buffer
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_physical_transition_from_sky_gluing
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_glue
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_compact_physical_transition_mark : T_6_3_compact_physical_transition_mark := S_6_3_compact_physical_transition_mark_v1 C_6_3_compact_models_in_physical_buffer C_6_3_physical_transition_from_sky_gluing C_4_2_sky_branch C_4_2_sky_glue
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_tr2_ode_jets_param_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_tr2_uniform_remainder
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_ode_congruent
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_taylor_coeff_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_taylor_hasSum
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_geometric_tail
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_tr2_ode_jets_param : T_6_3_tr2_ode_jets_param := S_6_3_tr2_ode_jets_param_v1 C_6_3_tr2_uniform_remainder C_6_jet_ode_congruent C_6_3_taylor_coeff_bound C_6_3_taylor_hasSum C_6_3_geometric_tail
+
+end ProjectiveTwistorEinsteinGerms.Cards

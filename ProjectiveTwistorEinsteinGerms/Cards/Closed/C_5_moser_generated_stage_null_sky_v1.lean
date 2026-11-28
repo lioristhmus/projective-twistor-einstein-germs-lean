@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_moser_generated_stage_null_sky_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_actual_stage_rows_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_whole_sky_metric_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_moser_generated_stage_null_sky_v1 : T_5_moser_generated_stage_null_sky_v1 := S_5_moser_generated_stage_null_sky_v1_v1 C_5_moser_actual_stage_rows_v1 C_5_moser_whole_sky_metric_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

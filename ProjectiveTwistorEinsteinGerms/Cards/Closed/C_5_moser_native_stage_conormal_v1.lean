@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_moser_native_stage_conormal_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_spatial_deriv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_local_moving_contact_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_moser_native_stage_conormal_v1 : T_5_moser_native_stage_conormal_v1 := S_5_moser_native_stage_conormal_v1_v1 C_5_jet_coeff_basic C_6_jet_coeff_spatial_deriv C_6_jet_trunc_ring_hom C_5_moser_local_moving_contact_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

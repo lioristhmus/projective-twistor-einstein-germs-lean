@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_native_hessian_along_rays_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_native_hessian_analytic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_native_hessian_jet
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_vec
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_native_hessian_along_rays : T_6_3_native_hessian_along_rays := S_6_3_native_hessian_along_rays_v1 C_5_3_native_hessian_analytic C_5_3_native_hessian_jet C_6_jet_multivariate_comp_vec
+
+end ProjectiveTwistorEinsteinGerms.Cards

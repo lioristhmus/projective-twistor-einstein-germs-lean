@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_poly_linear_poincare_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_pderiv_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_closed_one_exact
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_poly_linear_poincare : T_5_poly_linear_poincare := S_5_poly_linear_poincare_v1 C_5_poly_pderiv_hom C_5_poly_closed_one_exact
+
+end ProjectiveTwistorEinsteinGerms.Cards

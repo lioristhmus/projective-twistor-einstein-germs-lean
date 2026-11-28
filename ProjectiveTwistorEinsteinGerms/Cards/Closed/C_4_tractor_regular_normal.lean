@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_tractor_regular_normal_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_tractor_canonical_algebra
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_tractor_curvature
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_ricci_trace
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_tractor_regular_normal : T_4_tractor_regular_normal := S_4_tractor_regular_normal_v1 C_4_tractor_canonical_algebra C_4_tractor_curvature C_4_ricci_trace
+
+end ProjectiveTwistorEinsteinGerms.Cards

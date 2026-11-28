@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_cech_iterated_cauchy_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_fiber_cauchy
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_annulus_cauchy_integral
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_cech_iterated_cauchy : T_3_1_cech_iterated_cauchy := S_3_1_cech_iterated_cauchy_v1 C_3_1_cech_fiber_cauchy C_holo_annulus_cauchy_integral
+
+end ProjectiveTwistorEinsteinGerms.Cards

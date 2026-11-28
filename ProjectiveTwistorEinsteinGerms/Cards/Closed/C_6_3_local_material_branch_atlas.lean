@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_local_material_branch_atlas_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_glue
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_local_material_branch_atlas : T_6_3_local_material_branch_atlas := S_6_3_local_material_branch_atlas_v1 C_4_2_sky_glue
+
+end ProjectiveTwistorEinsteinGerms.Cards

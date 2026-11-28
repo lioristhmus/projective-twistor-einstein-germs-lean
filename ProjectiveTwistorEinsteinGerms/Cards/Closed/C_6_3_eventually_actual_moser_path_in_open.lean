@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_eventually_actual_moser_path_in_open_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_eventually_actual_moser_path_in_open : T_6_3_eventually_actual_moser_path_in_open := S_6_3_eventually_actual_moser_path_in_open_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

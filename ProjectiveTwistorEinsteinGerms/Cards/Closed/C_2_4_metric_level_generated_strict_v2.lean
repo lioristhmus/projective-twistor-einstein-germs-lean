@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_2_4_metric_level_generated_strict_v2_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_2_4_line223_launch_assembly_from_strict_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_fnc_transcript_supply_strict_a_v2
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_2_4_metric_level_generated_strict_v2 : T_2_4_metric_level_generated_strict_v2 := S_2_4_metric_level_generated_strict_v2_v1 C_2_4_line223_launch_assembly_from_strict_v2 C_5_fnc_transcript_supply_strict_a_v2
+
+end ProjectiveTwistorEinsteinGerms.Cards

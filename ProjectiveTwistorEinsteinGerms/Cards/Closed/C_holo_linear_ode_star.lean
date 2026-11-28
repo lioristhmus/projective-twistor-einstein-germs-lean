@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_holo_linear_ode_star_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_star_primitive
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_series_differentiable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_series_fderiv
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_holo_linear_ode_star : T_holo_linear_ode_star := S_holo_linear_ode_star_v1 C_holo_star_primitive C_holo_series_differentiable C_holo_series_fderiv
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_jet_multivariate_comp_lift_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_congruent
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_trunc_formula
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_amp_coeff_spatial_deriv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_lift
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_jet_multivariate_comp_lift : T_6_jet_multivariate_comp_lift := S_6_jet_multivariate_comp_lift_v1 C_6_jet_multivariate_comp_congruent C_6_jet_coeff_trunc_formula C_6_amp_coeff_spatial_deriv C_6_jet_trunc_lift
+
+end ProjectiveTwistorEinsteinGerms.Cards

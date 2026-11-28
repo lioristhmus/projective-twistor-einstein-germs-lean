@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_symbol_image_bwd_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_polynomial_potential
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_closed_one_exact
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_pderiv_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_schouten_eta
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_symbol_image_bwd : T_5_symbol_image_bwd := S_5_symbol_image_bwd_v1 C_c_1_polynomial_potential C_5_poly_closed_one_exact C_5_poly_pderiv_hom C_5_poly_schouten_eta
+
+end ProjectiveTwistorEinsteinGerms.Cards

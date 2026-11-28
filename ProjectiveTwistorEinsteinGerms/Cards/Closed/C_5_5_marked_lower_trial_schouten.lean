@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_5_marked_lower_trial_schouten_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_5_marked_lower_trial_schouten : T_5_5_marked_lower_trial_schouten := S_5_5_marked_lower_trial_schouten_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

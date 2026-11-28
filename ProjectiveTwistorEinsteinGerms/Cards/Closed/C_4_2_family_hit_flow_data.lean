@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_family_hit_flow_data_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_family_geodesic_flow
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_family_frame_near_identity
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_geodesic_metric_conservation
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_family_hit_flow_data : T_4_2_family_hit_flow_data := S_4_2_family_hit_flow_data_v1 C_4_2_family_geodesic_flow C_4_2_family_frame_near_identity C_4_2_geodesic_metric_conservation
+
+end ProjectiveTwistorEinsteinGerms.Cards

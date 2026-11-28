@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an23_physical_tsg_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an23_physical_frame
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_normalized_jacobi_wronskians
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_screen_tidal_symmetric
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_sky_screen_evaluation
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an23_physical_tsg : T_6_2_an23_physical_tsg := S_6_2_an23_physical_tsg_v1 C_6_2_an23_physical_frame C_5_3_normalized_jacobi_wronskians C_5_3_screen_tidal_symmetric C_5_3_sky_screen_evaluation
+
+end ProjectiveTwistorEinsteinGerms.Cards

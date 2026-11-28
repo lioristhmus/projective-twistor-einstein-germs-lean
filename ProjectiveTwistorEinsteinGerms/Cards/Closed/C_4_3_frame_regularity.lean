@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_frame_regularity_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_contDiffOn
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_partial_differentiable
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_frame_regularity : T_4_3_frame_regularity := S_4_3_frame_regularity_v1 C_holo_contDiffOn C_holo_osgood C_holo_partial_differentiable
+
+end ProjectiveTwistorEinsteinGerms.Cards

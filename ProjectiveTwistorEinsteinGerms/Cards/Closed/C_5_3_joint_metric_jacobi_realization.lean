@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_joint_metric_jacobi_realization_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_joint_parallel_screen
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_joint_physical_tidal_field
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_joint_screen_jacobi_graph
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_joint_metric_jacobi_realization : T_5_3_joint_metric_jacobi_realization := S_5_3_joint_metric_jacobi_realization_v1 C_5_3_joint_parallel_screen C_5_3_joint_physical_tidal_field C_5_3_joint_screen_jacobi_graph
+
+end ProjectiveTwistorEinsteinGerms.Cards

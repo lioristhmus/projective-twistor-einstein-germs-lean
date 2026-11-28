@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_metric_christoffel_differentiable_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_matrix_inv_differentiableAt
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_partial_differentiable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_coord_partial_fderiv
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_metric_christoffel_differentiable : T_metric_christoffel_differentiable := S_metric_christoffel_differentiable_v1 C_matrix_inv_differentiableAt C_holo_partial_differentiable C_4_coord_partial_fderiv
+
+end ProjectiveTwistorEinsteinGerms.Cards

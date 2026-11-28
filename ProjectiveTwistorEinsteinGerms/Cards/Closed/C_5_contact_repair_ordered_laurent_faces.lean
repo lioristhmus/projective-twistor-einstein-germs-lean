@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_contact_repair_ordered_laurent_faces_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_laurent_split_identity
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_contact_repair_ordered_laurent_faces : T_5_contact_repair_ordered_laurent_faces := S_5_contact_repair_ordered_laurent_faces_v1 C_p1p1_cech_laurent_split_identity
+
+end ProjectiveTwistorEinsteinGerms.Cards

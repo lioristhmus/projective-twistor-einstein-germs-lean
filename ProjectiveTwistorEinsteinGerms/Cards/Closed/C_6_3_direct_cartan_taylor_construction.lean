@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_direct_cartan_taylor_construction_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_a_4_coeff_records_determine_formal_metric
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_of_remainder
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_2_4_actual_cartan_normal_taylor
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_direct_cartan_taylor_construction : T_6_3_direct_cartan_taylor_construction := S_6_3_direct_cartan_taylor_construction_v1 C_a_4_coeff_records_determine_formal_metric C_6_jet_trunc_of_remainder C_2_4_actual_cartan_normal_taylor
+
+end ProjectiveTwistorEinsteinGerms.Cards

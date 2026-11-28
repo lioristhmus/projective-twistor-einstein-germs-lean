@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_short_restart_no_exit_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_flow_reparam
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_short_restart_no_exit : T_4_2_short_restart_no_exit := S_4_2_short_restart_no_exit_v1 C_4_2_flow_reparam
+
+end ProjectiveTwistorEinsteinGerms.Cards

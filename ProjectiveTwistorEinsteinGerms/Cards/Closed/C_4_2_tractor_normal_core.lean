@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_tractor_normal_core_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_linear
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_const_data
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_tractor_canonical_algebra
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_tractor_regular_normal
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_geodesic_flow_exists
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_tractor_normal_core : T_4_2_tractor_normal_core := S_4_2_tractor_normal_core_v1 C_4_2_tractor_linear C_4_2_tractor_const_data C_4_tractor_canonical_algebra C_4_tractor_regular_normal C_4_2_geodesic_flow_exists
+
+end ProjectiveTwistorEinsteinGerms.Cards

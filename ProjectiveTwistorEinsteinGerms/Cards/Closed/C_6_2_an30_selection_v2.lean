@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an30_selection_v2_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_local
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an30_selection_v2 : T_6_2_an30_selection_v2 := S_6_2_an30_selection_v2_v1 C_4_2_sky_branch C_4_2_sky_local
+
+end ProjectiveTwistorEinsteinGerms.Cards

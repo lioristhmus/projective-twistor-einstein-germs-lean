@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_launch_hit_group_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_launch_hit_slices_of_contact
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_launch_contact_group
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_launch_hit_group : T_6_3_launch_hit_group := S_6_3_launch_hit_group_v1 C_6_3_launch_hit_slices_of_contact C_6_3_launch_contact_group
+
+end ProjectiveTwistorEinsteinGerms.Cards

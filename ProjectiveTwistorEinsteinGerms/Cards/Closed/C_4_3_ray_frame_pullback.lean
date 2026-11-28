@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_ray_frame_pullback_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_metric_pair_theta
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_ray_frame_pullback : T_4_3_ray_frame_pullback := S_4_3_ray_frame_pullback_v1 C_4_3_metric_pair_theta
+
+end ProjectiveTwistorEinsteinGerms.Cards

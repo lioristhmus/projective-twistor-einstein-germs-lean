@@ -1,0 +1,20 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_sky_incidence_core_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_atlas_core
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hilbert_contact_core
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_legendre
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_kodaira
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_twist
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_submersion
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_kernel_abstract
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_complete_abstract
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_sky_incidence_core : T_4_2_sky_incidence_core := S_4_2_sky_incidence_core_v1 C_4_2_hit_atlas_core C_4_2_hilbert_contact_core C_4_2_sky_basic C_4_2_sky_legendre C_4_2_sky_kodaira C_4_2_sky_twist C_4_2_sky_submersion C_4_2_sky_kernel_abstract C_4_2_sky_complete_abstract
+
+end ProjectiveTwistorEinsteinGerms.Cards

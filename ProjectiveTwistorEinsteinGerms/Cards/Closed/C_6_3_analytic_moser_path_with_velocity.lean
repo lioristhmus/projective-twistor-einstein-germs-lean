@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_analytic_moser_path_with_velocity_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_actual_moser_time_field_path_composition
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_segment_lift
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_analytic_moser_path_with_velocity : T_6_3_analytic_moser_path_with_velocity := S_6_3_analytic_moser_path_with_velocity_v1 C_6_3_actual_moser_time_field_path_composition C_holo_segment_lift
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_ft10_fund_ray_clauses_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft9_ode_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft14_ray_core_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_ft10_fund_ray_clauses_v1 : T_5_ft10_fund_ray_clauses_v1 := S_5_ft10_fund_ray_clauses_v1_v1 C_5_ft9_ode_v1 C_5_ft14_ray_core_v1 C_holo_osgood C_5_jet_coeff_basic
+
+end ProjectiveTwistorEinsteinGerms.Cards

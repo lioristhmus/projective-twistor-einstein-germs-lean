@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_nine_stored_inverse_at_mark_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_2_nine_direction_analytic_recovery
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_nine_stored_inverse_at_mark : T_6_3_nine_stored_inverse_at_mark := S_6_3_nine_stored_inverse_at_mark_v1 C_5_2_nine_direction_analytic_recovery
+
+end ProjectiveTwistorEinsteinGerms.Cards

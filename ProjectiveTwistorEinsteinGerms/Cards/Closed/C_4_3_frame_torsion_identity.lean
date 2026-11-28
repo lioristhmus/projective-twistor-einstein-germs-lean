@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_frame_torsion_identity_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_curvature_commutator
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_frame_torsion_identity : T_4_3_frame_torsion_identity := S_4_3_frame_torsion_identity_v1 C_4_3_frame_curvature_commutator
+
+end ProjectiveTwistorEinsteinGerms.Cards

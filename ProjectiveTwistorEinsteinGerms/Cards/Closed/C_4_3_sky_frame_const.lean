@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_sky_frame_const_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_glue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_O00_vec
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_matrix_inv_differentiableAt
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_sky_frame_const : T_4_3_sky_frame_const := S_4_3_sky_frame_const_v1 C_4_3_sky_glue C_p1p1_section_O00_vec C_matrix_inv_differentiableAt
+
+end ProjectiveTwistorEinsteinGerms.Cards

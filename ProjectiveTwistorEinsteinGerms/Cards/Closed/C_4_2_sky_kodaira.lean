@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_sky_kodaira_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hilbert_form_holo
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hilbert_transition
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hilbert_jacobi
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_open_holo
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_null_readout
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_sky_kodaira : T_4_2_sky_kodaira := S_4_2_sky_kodaira_v1 C_4_2_sky_branch C_4_2_hilbert_form_holo C_4_2_hilbert_transition C_4_2_hilbert_jacobi C_4_2_hit_open_holo C_4_2_null_readout
+
+end ProjectiveTwistorEinsteinGerms.Cards

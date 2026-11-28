@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_1_uniform_analytic_flow_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_flow_exists
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_flow_uniqueness
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_flow_analytic
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_1_uniform_analytic_flow : T_4_1_uniform_analytic_flow := S_4_1_uniform_analytic_flow_v1 C_4_1_flow_exists C_4_1_flow_uniqueness C_4_1_flow_analytic
+
+end ProjectiveTwistorEinsteinGerms.Cards

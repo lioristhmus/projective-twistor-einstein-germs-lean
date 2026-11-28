@@ -1,0 +1,18 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_sky_twist_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_glue_speed
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_local
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_speed
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hilbert_transition
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_atlas_core
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_open_holo
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_sky_twist : T_4_2_sky_twist := S_4_2_sky_twist_v1 C_4_2_sky_glue_speed C_4_2_sky_local C_4_2_sky_branch C_4_2_hit_speed C_4_2_hilbert_transition C_4_2_hit_atlas_core C_4_2_hit_open_holo
+
+end ProjectiveTwistorEinsteinGerms.Cards

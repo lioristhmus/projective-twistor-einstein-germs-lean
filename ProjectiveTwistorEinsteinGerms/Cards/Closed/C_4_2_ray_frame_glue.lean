@@ -1,0 +1,20 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_ray_frame_glue_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch_estimates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_flow_reparam
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_atlas_core
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_bundle_core
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_transport_cocycle
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_frame_matrix
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_linear
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_ray_frame_glue : T_4_2_ray_frame_glue := S_4_2_ray_frame_glue_v1 C_4_2_sky_branch C_4_2_sky_branch_estimates C_4_2_flow_reparam C_4_2_hit_unique C_4_2_hit_atlas_core C_4_2_tractor_bundle_core C_4_2_tractor_transport_cocycle C_4_2_tractor_frame_matrix C_4_2_tractor_linear
+
+end ProjectiveTwistorEinsteinGerms.Cards

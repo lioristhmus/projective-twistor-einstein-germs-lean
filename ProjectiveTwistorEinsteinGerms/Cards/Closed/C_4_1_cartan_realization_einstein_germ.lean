@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_1_cartan_realization_einstein_germ_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_factorial_realization
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_uniform_normal_spin_domains
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_marked_isometry_uniqueness
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_1_cartan_realization_einstein_germ : T_4_1_cartan_realization_einstein_germ := S_4_1_cartan_realization_einstein_germ_v1 C_4_1_factorial_realization C_4_1_uniform_normal_spin_domains C_4_1_marked_isometry_uniqueness
+
+end ProjectiveTwistorEinsteinGerms.Cards

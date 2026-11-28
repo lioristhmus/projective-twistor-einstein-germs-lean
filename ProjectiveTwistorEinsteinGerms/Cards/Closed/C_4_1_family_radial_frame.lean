@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_1_family_radial_frame_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_christoffel_cauchy_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_linear_ode_family
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_radial_ode_frame
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_1_family_radial_frame : T_4_1_family_radial_frame := S_4_1_family_radial_frame_v1 C_4_1_christoffel_cauchy_bound C_holo_linear_ode_family C_4_1_radial_ode_frame
+
+end ProjectiveTwistorEinsteinGerms.Cards

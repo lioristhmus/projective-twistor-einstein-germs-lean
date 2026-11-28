@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_launch_cauchy_value_slices_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_congruent
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_vec
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_launch_cauchy_value_slices : T_6_3_launch_cauchy_value_slices := S_6_3_launch_cauchy_value_slices_v1 C_6_jet_multivariate_comp_congruent C_6_jet_multivariate_comp_vec
+
+end ProjectiveTwistorEinsteinGerms.Cards

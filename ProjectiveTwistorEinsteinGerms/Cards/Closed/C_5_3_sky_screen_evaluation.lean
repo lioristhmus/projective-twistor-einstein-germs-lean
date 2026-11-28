@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_sky_screen_evaluation_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_submersion
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_kernel_abstract
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_kodaira
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_legendre
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_twist
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_sky_screen_evaluation : T_5_3_sky_screen_evaluation := S_5_3_sky_screen_evaluation_v1 C_4_2_sky_submersion C_4_2_sky_kernel_abstract C_4_2_sky_kodaira C_4_2_sky_legendre C_4_2_sky_twist
+
+end ProjectiveTwistorEinsteinGerms.Cards

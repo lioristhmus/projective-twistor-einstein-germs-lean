@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_radial_spin_frame_lift_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_christoffel_cauchy_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_linear_ode_family
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_physical_radial_frame_eq_of_same_metric
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_radial_spin_frame_lift_v1 : T_6_3_radial_spin_frame_lift_v1 := S_6_3_radial_spin_frame_lift_v1_v1 C_4_1_christoffel_cauchy_bound C_holo_linear_ode_family C_4_2_physical_radial_frame_eq_of_same_metric
+
+end ProjectiveTwistorEinsteinGerms.Cards

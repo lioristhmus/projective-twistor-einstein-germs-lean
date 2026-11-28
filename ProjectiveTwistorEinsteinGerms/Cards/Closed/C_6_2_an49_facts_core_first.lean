@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an49_facts_core_first_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an49_optics_first
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an35_sky_hit
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an49_facts_core_first : T_6_2_an49_facts_core_first := S_6_2_an49_facts_core_first_v1 C_6_2_an49_optics_first C_6_2_an35_sky_hit
+
+end ProjectiveTwistorEinsteinGerms.Cards

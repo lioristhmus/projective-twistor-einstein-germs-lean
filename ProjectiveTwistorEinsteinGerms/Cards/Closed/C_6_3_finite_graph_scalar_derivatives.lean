@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_finite_graph_scalar_derivatives_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_amp_coeff_spatial_deriv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_trunc_formula
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_outer
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_finite_graph_partial_analytic
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_finite_graph_scalar_derivatives : T_6_3_finite_graph_scalar_derivatives := S_6_3_finite_graph_scalar_derivatives_v1 C_6_amp_coeff_spatial_deriv C_6_jet_coeff_trunc_formula C_6_jet_multivariate_comp_outer C_6_3_finite_graph_partial_analytic
+
+end ProjectiveTwistorEinsteinGerms.Cards

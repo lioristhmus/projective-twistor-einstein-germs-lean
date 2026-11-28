@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_9_poisson_ideal_filtration_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ideal_calculus
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_9_poisson_ideal_filtration_v1 : T_5_9_poisson_ideal_filtration_v1 := S_5_9_poisson_ideal_filtration_v1_v1 C_5_ideal_calculus
+
+end ProjectiveTwistorEinsteinGerms.Cards

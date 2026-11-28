@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_derived_dual_exp_transfer_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_derived_dual_forward_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_derived_dual_inverse_bound
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_derived_dual_exp_transfer : T_5_derived_dual_exp_transfer := S_5_derived_dual_exp_transfer_v1 C_5_derived_dual_forward_bound C_5_derived_dual_inverse_bound
+
+end ProjectiveTwistorEinsteinGerms.Cards

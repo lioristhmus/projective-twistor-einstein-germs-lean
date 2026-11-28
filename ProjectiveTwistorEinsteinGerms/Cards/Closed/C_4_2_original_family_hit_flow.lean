@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_original_family_hit_flow_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_family_exponential_joint
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_family_hit_flow_data
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_original_family_hit_flow : T_4_2_original_family_hit_flow := S_4_2_original_family_hit_flow_v1 C_4_1_family_exponential_joint C_4_2_family_hit_flow_data
+
+end ProjectiveTwistorEinsteinGerms.Cards

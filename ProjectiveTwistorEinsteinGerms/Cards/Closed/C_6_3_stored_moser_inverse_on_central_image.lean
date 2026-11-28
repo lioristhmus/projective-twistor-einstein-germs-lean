@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_stored_moser_inverse_on_central_image_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_compact_sky_analytic_inverse_2
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_stored_moser_inverse_on_central_image : T_6_3_stored_moser_inverse_on_central_image := S_6_3_stored_moser_inverse_on_central_image_v1 C_6_3_compact_sky_analytic_inverse_2
+
+end ProjectiveTwistorEinsteinGerms.Cards

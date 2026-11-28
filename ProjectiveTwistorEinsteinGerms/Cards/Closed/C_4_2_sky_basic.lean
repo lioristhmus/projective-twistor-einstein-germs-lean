@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_sky_basic_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_local
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_glue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_point_inj
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_sky_basic : T_4_2_sky_basic := S_4_2_sky_basic_v1 C_4_2_sky_local C_4_2_sky_branch C_4_2_sky_glue C_4_2_sky_point_inj
+
+end ProjectiveTwistorEinsteinGerms.Cards

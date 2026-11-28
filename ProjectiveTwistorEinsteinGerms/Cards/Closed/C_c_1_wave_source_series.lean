@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_wave_source_series_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_time_series
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_wave_term_bounds
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_time_taylor
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_iterate_bounds
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_wave_source_series : T_c_1_wave_source_series := S_c_1_wave_source_series_v1 C_c_1_time_series C_c_1_wave_term_bounds C_c_1_time_taylor C_c_1_iterate_bounds
+
+end ProjectiveTwistorEinsteinGerms.Cards

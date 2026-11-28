@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_holo_circle_integral_iteratedFDeriv_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_circle_integral_differentiable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_fderiv_cauchy_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_iteratedFDeriv_comp_affine
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_holo_circle_integral_iteratedFDeriv : T_holo_circle_integral_iteratedFDeriv := S_holo_circle_integral_iteratedFDeriv_v1 C_holo_osgood C_holo_circle_integral_differentiable C_holo_fderiv_cauchy_bound C_holo_iteratedFDeriv_comp_affine
+
+end ProjectiveTwistorEinsteinGerms.Cards

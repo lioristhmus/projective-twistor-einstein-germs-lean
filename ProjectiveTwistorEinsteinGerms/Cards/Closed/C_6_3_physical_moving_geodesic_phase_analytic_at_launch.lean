@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_physical_moving_geodesic_phase_analytic_at_launch_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_geodesic_unique
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_physical_moving_geodesic_phase_analytic_at_launch : T_6_3_physical_moving_geodesic_phase_analytic_at_launch := S_6_3_physical_moving_geodesic_phase_analytic_at_launch_v1 C_4_2_geodesic_unique
+
+end ProjectiveTwistorEinsteinGerms.Cards

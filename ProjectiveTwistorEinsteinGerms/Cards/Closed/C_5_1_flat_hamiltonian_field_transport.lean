@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_1_flat_hamiltonian_field_transport_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_contact_bracket_chart_naturality
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_contact
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_1_flat_hamiltonian_field_transport : T_5_1_flat_hamiltonian_field_transport := S_5_1_flat_hamiltonian_field_transport_v1 C_5_contact_bracket_chart_naturality C_5_flat_charts_contact
+
+end ProjectiveTwistorEinsteinGerms.Cards

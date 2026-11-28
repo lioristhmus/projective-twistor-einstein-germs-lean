@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_evaluated_graph_joint_germ_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_vec
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_evaluated_graph_joint_germ : T_6_3_evaluated_graph_joint_germ := S_6_3_evaluated_graph_joint_germ_v1 C_6_jet_multivariate_comp_vec
+
+end ProjectiveTwistorEinsteinGerms.Cards

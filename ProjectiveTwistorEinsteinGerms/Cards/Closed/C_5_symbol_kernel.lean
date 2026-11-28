@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_symbol_kernel_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_kernel_fwd
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_kernel_bwd
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_symbol_kernel : T_5_symbol_kernel := S_5_symbol_kernel_v1 C_5_symbol_kernel_fwd C_5_symbol_kernel_bwd
+
+end ProjectiveTwistorEinsteinGerms.Cards

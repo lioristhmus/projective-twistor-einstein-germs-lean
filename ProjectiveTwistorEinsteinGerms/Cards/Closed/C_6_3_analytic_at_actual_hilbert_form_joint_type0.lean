@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_analytic_at_actual_hilbert_form_joint_type0_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_hit_base_analytic_at
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_analytic_at_actual_hilbert_form_joint_type0 : T_6_3_analytic_at_actual_hilbert_form_joint_type0 := S_6_3_analytic_at_actual_hilbert_form_joint_type0_v1 C_6_3_hit_base_analytic_at
+
+end ProjectiveTwistorEinsteinGerms.Cards

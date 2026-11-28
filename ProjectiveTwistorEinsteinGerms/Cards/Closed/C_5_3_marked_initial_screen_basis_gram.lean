@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_marked_initial_screen_basis_gram_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_marked_initial_screen_basis_gram : T_5_3_marked_initial_screen_basis_gram := S_5_3_marked_initial_screen_basis_gram_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

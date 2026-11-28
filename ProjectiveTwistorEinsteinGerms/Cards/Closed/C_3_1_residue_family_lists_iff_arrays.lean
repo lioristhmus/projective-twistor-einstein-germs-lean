@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_residue_family_lists_iff_arrays_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_factorial_exp_uniform
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_encoder_supported
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_encoder_formula
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_residue_family_lists_iff_arrays : T_3_1_residue_family_lists_iff_arrays := S_3_1_residue_family_lists_iff_arrays_v1 C_3_1_residue_factorial_exp_uniform C_3_1_residue_encoder_supported C_3_1_residue_encoder_formula
+
+end ProjectiveTwistorEinsteinGerms.Cards

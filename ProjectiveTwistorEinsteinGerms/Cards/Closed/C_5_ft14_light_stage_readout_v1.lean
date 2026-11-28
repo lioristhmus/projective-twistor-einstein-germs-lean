@@ -1,0 +1,18 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_ft14_light_stage_readout_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft14_stage_ray_wire_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_trial_metric_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_partial_differentiable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_cocycle
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_ft14_light_stage_readout_v1 : T_5_ft14_light_stage_readout_v1 := S_5_ft14_light_stage_readout_v1_v1 C_5_ft14_stage_ray_wire_v1 C_5_moser_trial_metric_v1 C_holo_osgood C_holo_partial_differentiable C_5_jet_coeff_basic C_5_flat_charts_cocycle C_6_jet_trunc_ring_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

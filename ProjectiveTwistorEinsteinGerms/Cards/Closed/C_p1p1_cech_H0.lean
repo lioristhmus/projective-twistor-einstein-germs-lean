@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_p1p1_cech_H0_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_H0_glue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_polynomial
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_negative
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_p1p1_cech_H0 : T_p1p1_cech_H0 := S_p1p1_cech_H0_v1 C_p1p1_cech_H0_glue C_p1p1_section_polynomial C_p1p1_section_negative
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_constraint_data_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_poisson_series
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_dataB_tangential
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_partial_calculus
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_fderiv_cauchy_bound
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_constraint_data : T_c_1_constraint_data := S_c_1_constraint_data_v1 C_c_1_poisson_series C_c_1_dataB_tangential C_c_1_partial_calculus C_holo_fderiv_cauchy_bound
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_tractor_form_parallel_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_christoffel_levi_civita
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_coord_partial_fderiv
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_tractor_form_parallel : T_4_tractor_form_parallel := S_4_tractor_form_parallel_v1 C_4_christoffel_levi_civita C_4_coord_partial_fderiv
+
+end ProjectiveTwistorEinsteinGerms.Cards

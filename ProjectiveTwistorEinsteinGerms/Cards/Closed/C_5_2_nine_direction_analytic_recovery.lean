@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_2_nine_direction_analytic_recovery_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_2_nine_grid_right_inverse
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_2_nine_direction_analytic_recovery : T_5_2_nine_direction_analytic_recovery := S_5_2_nine_direction_analytic_recovery_v1 C_5_2_nine_grid_right_inverse
+
+end ProjectiveTwistorEinsteinGerms.Cards

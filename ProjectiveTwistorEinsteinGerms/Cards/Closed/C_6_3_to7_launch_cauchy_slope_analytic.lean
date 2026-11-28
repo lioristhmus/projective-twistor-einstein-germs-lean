@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_to7_launch_cauchy_slope_analytic_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_to5_launch_cauchy_slope_field
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_to6_launch_on_graph_analytic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_to7_launch_label_local_inverse_param
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_to7_launch_cauchy_slope_analytic : T_6_3_to7_launch_cauchy_slope_analytic := S_6_3_to7_launch_cauchy_slope_analytic_v1 C_6_3_to5_launch_cauchy_slope_field C_6_3_to6_launch_on_graph_analytic C_6_3_to7_launch_label_local_inverse_param
+
+end ProjectiveTwistorEinsteinGerms.Cards

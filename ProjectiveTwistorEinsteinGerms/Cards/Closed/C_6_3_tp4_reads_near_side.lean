@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_tp4_reads_near_side_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_to6_exists_preimage_near_type0
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_tp4_native_span_at
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_tr3_p1p1_same_conv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_native_optical_column
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_native_hessian_symmetric
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_tp4_reads_near_side : T_6_3_tp4_reads_near_side := S_6_3_tp4_reads_near_side_v1 C_6_3_to6_exists_preimage_near_type0 C_6_3_tp4_native_span_at C_6_3_tr3_p1p1_same_conv C_5_3_native_optical_column C_5_3_native_hessian_symmetric
+
+end ProjectiveTwistorEinsteinGerms.Cards

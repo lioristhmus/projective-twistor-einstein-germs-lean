@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_1_metric_family_normal_spin_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_family_exponential_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_family_radial_frame
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_1_metric_family_normal_spin : T_4_1_metric_family_normal_spin := S_4_1_metric_family_normal_spin_v1 C_4_1_family_exponential_chart C_4_1_family_radial_frame
+
+end ProjectiveTwistorEinsteinGerms.Cards

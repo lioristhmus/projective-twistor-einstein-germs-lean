@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_poly_radial_curvature_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_radial_algebra
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_poly_radial_curvature : T_5_poly_radial_curvature := S_5_poly_radial_curvature_v1 C_5_poly_radial_algebra
+
+end ProjectiveTwistorEinsteinGerms.Cards

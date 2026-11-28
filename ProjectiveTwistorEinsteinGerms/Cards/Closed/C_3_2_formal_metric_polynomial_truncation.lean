@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_2_formal_metric_polynomial_truncation_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_2_formal_metric_polynomial_truncation : T_3_2_formal_metric_polynomial_truncation := S_3_2_formal_metric_polynomial_truncation_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

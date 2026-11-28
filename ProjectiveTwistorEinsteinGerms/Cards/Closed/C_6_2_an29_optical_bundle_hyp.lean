@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an29_optical_bundle_hyp_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an20_clock1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_compose
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_flow_reparam
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_optical_fundamental_eq_on_same_potential
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an29_optical_bundle_hyp : T_6_2_an29_optical_bundle_hyp := S_6_2_an29_optical_bundle_hyp_v1 C_6_2_an20_clock1 C_4_2_hit_estimates C_4_2_hit_unique C_4_2_hit_compose C_4_2_flow_reparam C_5_3_optical_fundamental_eq_on_same_potential
+
+end ProjectiveTwistorEinsteinGerms.Cards

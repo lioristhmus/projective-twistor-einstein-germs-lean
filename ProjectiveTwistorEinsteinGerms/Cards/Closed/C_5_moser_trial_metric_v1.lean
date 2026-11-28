@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_moser_trial_metric_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_2_nine_grid_right_inverse
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_2_nine_direction_analytic_recovery
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_moser_trial_metric_v1 : T_5_moser_trial_metric_v1 := S_5_moser_trial_metric_v1_v1 C_5_2_nine_grid_right_inverse C_5_2_nine_direction_analytic_recovery
+
+end ProjectiveTwistorEinsteinGerms.Cards

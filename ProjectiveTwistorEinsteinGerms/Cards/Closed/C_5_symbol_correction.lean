@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_symbol_correction_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_exact_sequence
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_symbol_abstract_inverse
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_symbol_correction : T_5_symbol_correction := S_5_symbol_correction_v1 C_5_symbol_exact_sequence C_5_symbol_abstract_inverse
+
+end ProjectiveTwistorEinsteinGerms.Cards

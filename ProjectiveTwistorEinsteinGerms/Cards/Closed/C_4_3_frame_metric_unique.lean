@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_frame_metric_unique_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_change
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_change_metric
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_frame_metric_unique : T_4_3_frame_metric_unique := S_4_3_frame_metric_unique_v1 C_4_3_frame_change C_4_3_frame_change_metric
+
+end ProjectiveTwistorEinsteinGerms.Cards

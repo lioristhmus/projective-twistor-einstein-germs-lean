@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_residue_flat_incidence_overlap_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_overlap_description
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_domain_geometry
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_residue_flat_incidence_overlap : T_3_1_residue_flat_incidence_overlap := S_3_1_residue_flat_incidence_overlap_v1 C_3_1_cech_overlap_description C_3_1_cech_domain_geometry
+
+end ProjectiveTwistorEinsteinGerms.Cards

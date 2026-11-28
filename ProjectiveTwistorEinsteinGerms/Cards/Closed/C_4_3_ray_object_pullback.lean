@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_ray_object_pullback_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_ray_frame_pullback
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_coord_chart
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_ray_object_pullback : T_4_3_ray_object_pullback := S_4_3_ray_object_pullback_v1 C_4_3_ray_frame_pullback C_4_3_sky_coord_chart
+
+end ProjectiveTwistorEinsteinGerms.Cards

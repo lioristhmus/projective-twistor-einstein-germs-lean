@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_compact_models_in_physical_buffer_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_compact_models_in_physical_buffer : T_6_3_compact_models_in_physical_buffer := S_6_3_compact_models_in_physical_buffer_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

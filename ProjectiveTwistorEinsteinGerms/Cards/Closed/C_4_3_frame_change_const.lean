@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_frame_change_const_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_frame_const
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_matrix_inv_differentiableAt
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_frame_change_const : T_4_3_frame_change_const := S_4_3_frame_change_const_v1 C_4_3_sky_frame_const C_matrix_inv_differentiableAt
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_poisson_bounds_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_lapTan_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_I1_bound
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_poisson_bounds : T_c_1_poisson_bounds := S_c_1_poisson_bounds_v1 C_c_1_lapTan_bound C_c_1_I1_bound
+
+end ProjectiveTwistorEinsteinGerms.Cards

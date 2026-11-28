@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_moser_scalar_family_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_stage_moving_point_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_moser_scalar_residue_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_cech_overlap_transport
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_moser_scalar_family_v1 : T_5_moser_scalar_family_v1 := S_5_moser_scalar_family_v1_v1 C_5_moser_stage_moving_point_v1 C_5_moser_scalar_residue_v1 C_5_cech_overlap_transport C_6_jet_trunc_lift C_6_jet_trunc_ring_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

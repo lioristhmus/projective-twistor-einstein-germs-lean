@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_poisson_series_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_poisson_terms
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_poisson_bounds
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_series_differentiable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_series_fderiv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_partial_calculus
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_poisson_series : T_c_1_poisson_series := S_c_1_poisson_series_v2 C_c_1_poisson_terms C_c_1_poisson_bounds C_holo_series_differentiable C_holo_series_fderiv C_c_1_partial_calculus
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_residue_flat_contour_massless_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_flat_contour_derivatives
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_flat_incidence_overlap
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_domain_geometry
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_residue_flat_contour_massless : T_3_1_residue_flat_contour_massless := S_3_1_residue_flat_contour_massless_v1 C_holo_osgood C_3_1_residue_flat_contour_derivatives C_3_1_residue_flat_incidence_overlap C_3_1_cech_domain_geometry
+
+end ProjectiveTwistorEinsteinGerms.Cards

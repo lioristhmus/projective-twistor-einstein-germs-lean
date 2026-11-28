@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_marked_schouten_bianchi_v1_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_marked_schouten_bianchi_v1 : T_5_marked_schouten_bianchi_v1 := S_5_marked_schouten_bianchi_v1_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

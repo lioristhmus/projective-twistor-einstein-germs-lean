@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_joint_screen_jacobi_graph_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_linear_ode_star
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_joint_screen_jacobi_graph : T_5_3_joint_screen_jacobi_graph := S_5_3_joint_screen_jacobi_graph_v1 C_holo_linear_ode_star C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

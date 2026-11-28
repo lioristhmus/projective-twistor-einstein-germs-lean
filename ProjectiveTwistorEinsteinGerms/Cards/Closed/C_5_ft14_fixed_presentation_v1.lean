@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_ft14_fixed_presentation_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft13_repair_op_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_cocycle
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_fixed_flat_presentation
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_fixed_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_poly_pderiv_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_ft14_fixed_presentation_v1 : T_5_ft14_fixed_presentation_v1 := S_5_ft14_fixed_presentation_v1_v1 C_5_ft13_repair_op_v1 C_5_flat_charts_cocycle C_6_fixed_flat_presentation C_c_1_fixed_lift C_5_poly_pderiv_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

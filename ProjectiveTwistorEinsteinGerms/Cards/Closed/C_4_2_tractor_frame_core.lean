@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_tractor_frame_core_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_linear
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_const_data
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_frame_matrix
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_transport_parallel
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_transport_null
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_null_readout
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_tractor_frame_core : T_4_2_tractor_frame_core := S_4_2_tractor_frame_core_v1 C_4_2_tractor_linear C_4_2_tractor_const_data C_4_2_tractor_frame_matrix C_4_2_tractor_transport_parallel C_4_2_tractor_transport_null C_4_2_null_readout
+
+end ProjectiveTwistorEinsteinGerms.Cards

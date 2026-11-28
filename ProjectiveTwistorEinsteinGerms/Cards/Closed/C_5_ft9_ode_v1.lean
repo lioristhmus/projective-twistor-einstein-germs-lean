@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_ft9_ode_v1_v3
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_star_primitive
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_series_differentiable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_fderiv_cauchy_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_partial_differentiable
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_ft9_ode_v1 : T_5_ft9_ode_v1 := S_5_ft9_ode_v1_v3 C_holo_star_primitive C_holo_series_differentiable C_holo_osgood C_holo_fderiv_cauchy_bound C_holo_partial_differentiable
+
+end ProjectiveTwistorEinsteinGerms.Cards

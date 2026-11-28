@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_two_sided_inverses_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_compact_parameter_inverse
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_inverse_core_is_flat_image
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_two_sided_inverses_v1 : T_6_3_two_sided_inverses_v1 := S_6_3_two_sided_inverses_v1_v1 C_6_3_compact_parameter_inverse C_6_3_inverse_core_is_flat_image
+
+end ProjectiveTwistorEinsteinGerms.Cards

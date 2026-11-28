@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_tr2_launch_ray_inputs_core_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_tr_analytic_at_partial_fderiv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_tr_launch_ray_field_analytic_at
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_tr2_launch_ray_inputs_core : T_6_3_tr2_launch_ray_inputs_core := S_6_3_tr2_launch_ray_inputs_core_v1 C_6_3_tr_analytic_at_partial_fderiv C_6_3_tr_launch_ray_field_analytic_at
+
+end ProjectiveTwistorEinsteinGerms.Cards

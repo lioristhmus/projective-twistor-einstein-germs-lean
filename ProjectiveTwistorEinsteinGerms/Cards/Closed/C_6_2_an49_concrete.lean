@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an49_concrete_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an49_facts_core_first
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an20_clock1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an32_time_clock
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an49_concrete : T_6_2_an49_concrete := S_6_2_an49_concrete_v1 C_6_2_an49_facts_core_first C_6_2_an20_clock1 C_6_2_an32_time_clock
+
+end ProjectiveTwistorEinsteinGerms.Cards

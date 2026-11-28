@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_parallel_frame_coordinates_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_parallel_frame_coordinates : T_5_3_parallel_frame_coordinates := S_5_3_parallel_frame_coordinates_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

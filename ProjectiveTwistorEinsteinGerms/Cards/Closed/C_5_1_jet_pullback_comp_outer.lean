@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_1_jet_pullback_comp_outer_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_1_point_tangent_along_analytic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_1_point_jet_on_along_curve
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_1_point_composite_pullback_germ
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_1_jet_pullback_comp_outer : T_5_1_jet_pullback_comp_outer := S_5_1_jet_pullback_comp_outer_v1 C_5_1_point_tangent_along_analytic C_5_1_point_jet_on_along_curve C_5_1_point_composite_pullback_germ
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_hilbert_exterior_at_cut_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_christoffel_levi_civita
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hilbert_form_holo
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_hilbert_exterior_at_cut : T_5_3_hilbert_exterior_at_cut := S_5_3_hilbert_exterior_at_cut_v1 C_4_christoffel_levi_civita C_4_2_hilbert_form_holo
+
+end ProjectiveTwistorEinsteinGerms.Cards

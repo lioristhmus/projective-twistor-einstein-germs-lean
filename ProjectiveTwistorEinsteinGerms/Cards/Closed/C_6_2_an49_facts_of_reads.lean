@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an49_facts_of_reads_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an49_concrete
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an39_geom_group
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an49_density_group
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an39_ray_clock_group
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an39_conf_group
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an39_moser_local
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an49_facts_of_reads : T_6_2_an49_facts_of_reads := S_6_2_an49_facts_of_reads_v1 C_6_2_an49_concrete C_6_2_an39_geom_group C_6_2_an49_density_group C_6_2_an39_ray_clock_group C_6_2_an39_conf_group C_6_2_an39_moser_local
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_cech_coeff_kills_coboundary_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_coeff_linear
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_coeff_north_vanish
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_coeff_south_vanish
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_cech_coeff_kills_coboundary : T_3_1_cech_coeff_kills_coboundary := S_3_1_cech_coeff_kills_coboundary_v1 C_3_1_cech_coeff_linear C_3_1_cech_coeff_north_vanish C_3_1_cech_coeff_south_vanish
+
+end ProjectiveTwistorEinsteinGerms.Cards

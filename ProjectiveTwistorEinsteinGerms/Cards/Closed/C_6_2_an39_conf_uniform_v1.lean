@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_an39_conf_uniform_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an20_clock1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_an39_conf_uniform_v1 : T_6_2_an39_conf_uniform_v1 := S_6_2_an39_conf_uniform_v1_v1 C_4_2_hit_estimates C_6_2_an20_clock1
+
+end ProjectiveTwistorEinsteinGerms.Cards

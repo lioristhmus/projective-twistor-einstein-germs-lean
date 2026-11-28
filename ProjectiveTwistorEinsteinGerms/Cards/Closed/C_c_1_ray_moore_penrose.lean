@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_ray_moore_penrose_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_double_primitive
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_ray_moore_penrose : T_c_1_ray_moore_penrose := S_c_1_ray_moore_penrose_v1 C_5_double_primitive
+
+end ProjectiveTwistorEinsteinGerms.Cards

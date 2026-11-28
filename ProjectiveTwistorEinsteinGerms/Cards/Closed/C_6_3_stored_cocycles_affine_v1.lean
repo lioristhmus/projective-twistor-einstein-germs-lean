@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_stored_cocycles_affine_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_affine_transition_inverse
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_affine_transition_cocycle
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_stored_cocycles_affine_v1 : T_6_3_stored_cocycles_affine_v1 := S_6_3_stored_cocycles_affine_v1_v1 C_5_7_affine_transition_inverse C_5_7_affine_transition_cocycle
+
+end ProjectiveTwistorEinsteinGerms.Cards

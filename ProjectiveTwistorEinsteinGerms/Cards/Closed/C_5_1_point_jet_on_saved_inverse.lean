@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_1_point_jet_on_saved_inverse_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_1_jet_pullback_comp_outer
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_1_jet_pullback_eq_of_point_germ
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_1_point_jet_on_saved_inverse : T_5_1_point_jet_on_saved_inverse := S_5_1_point_jet_on_saved_inverse_v1 C_6_jet_trunc_ring_hom C_5_1_jet_pullback_comp_outer C_5_1_jet_pullback_eq_of_point_germ
+
+end ProjectiveTwistorEinsteinGerms.Cards

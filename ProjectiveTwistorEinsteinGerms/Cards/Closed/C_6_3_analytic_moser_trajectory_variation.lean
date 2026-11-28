@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_analytic_moser_trajectory_variation_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_analytic_moser_trajectory_variation : T_6_3_analytic_moser_trajectory_variation := S_6_3_analytic_moser_trajectory_variation_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

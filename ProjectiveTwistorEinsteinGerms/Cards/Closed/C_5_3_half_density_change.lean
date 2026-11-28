@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_half_density_change_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_projective_covariance
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_half_density_change : T_5_3_half_density_change := S_5_3_half_density_change_v1 C_5_3_projective_covariance
+
+end ProjectiveTwistorEinsteinGerms.Cards

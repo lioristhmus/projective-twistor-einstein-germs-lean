@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_physical_sky_overlap_buffer_near_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_rechart_hit_angle_analytic
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_physical_sky_overlap_buffer_near : T_6_3_physical_sky_overlap_buffer_near := S_6_3_physical_sky_overlap_buffer_near_v1 C_6_3_rechart_hit_angle_analytic
+
+end ProjectiveTwistorEinsteinGerms.Cards

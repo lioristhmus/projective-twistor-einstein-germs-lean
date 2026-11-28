@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_3_1_residue_flat_array_coeff_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_flat_contour_derivatives
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_polydisc_cauchy_coeff
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_cech_overlap_description
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_3_1_residue_flat_array_coeff : T_3_1_residue_flat_array_coeff := S_3_1_residue_flat_array_coeff_v1 C_3_1_residue_flat_contour_derivatives C_holo_polydisc_cauchy_coeff C_3_1_cech_overlap_description
+
+end ProjectiveTwistorEinsteinGerms.Cards

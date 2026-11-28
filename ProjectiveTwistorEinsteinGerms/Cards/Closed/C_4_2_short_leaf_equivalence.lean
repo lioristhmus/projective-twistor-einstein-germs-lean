@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_short_leaf_equivalence_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_flow_arc
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_pregeodesic_class
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_short_leaf_equivalence : T_4_2_short_leaf_equivalence := S_4_2_short_leaf_equivalence_v1 C_4_2_short_flow_arc C_4_2_short_pregeodesic_class
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_raw_metric_normal_development_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_compact_parameter_inverse
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_uniform_geodesic_flow
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_complex_geodesic_endpoint
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_raw_metric_normal_development : T_6_2_raw_metric_normal_development := S_6_2_raw_metric_normal_development_v1 C_6_2_compact_parameter_inverse C_4_1_uniform_geodesic_flow C_4_2_complex_geodesic_endpoint
+
+end ProjectiveTwistorEinsteinGerms.Cards

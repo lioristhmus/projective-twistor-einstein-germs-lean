@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_hit_atlas_core_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_inverse
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_cocycle
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_closed
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_open_holo
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_hit_atlas_core : T_4_2_hit_atlas_core := S_4_2_hit_atlas_core_v1 C_4_2_hit_inverse C_4_2_hit_cocycle C_4_2_hit_closed C_4_2_hit_open_holo
+
+end ProjectiveTwistorEinsteinGerms.Cards

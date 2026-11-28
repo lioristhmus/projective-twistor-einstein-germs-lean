@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_to7_launch_finite_sky_labels_on_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_launch_conj_sky_labels
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_atlas_core
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_to7_launch_finite_sky_labels_on : T_6_3_to7_launch_finite_sky_labels_on := S_6_3_to7_launch_finite_sky_labels_on_v1 C_6_3_launch_conj_sky_labels C_4_2_sky_basic C_4_2_hit_atlas_core
+
+end ProjectiveTwistorEinsteinGerms.Cards
