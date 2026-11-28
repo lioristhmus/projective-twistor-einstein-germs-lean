@@ -6,6 +6,8 @@ For one fixed admissible presentation and the trial rule of Proposition 5.9, Lea
 
 ## Reading the result
 
+The [proof blueprint for Theorem 6.3](BLUEPRINT.md) follows the finite and analytic constructions in the manuscript and identifies the declarations used in the Lean comparison.
+
 - The [theorem statement](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_6_3_public_candidate_v2.lean) gives the hypotheses and quantifiers. The [kernel-checked declaration](ProjectiveTwistorEinsteinGerms/Cards/Closed/C_6_3_public_candidate_v2.lean) assembles its dependencies.
 - The finite execution and its normalization are chosen before the radii and the Cartan witness. For every admissible witness the theorem supplies an analytic normalization with the stated agreement. On the finite side, jets of analytic lifts represent the finite-order outputs, with the same branch conventions on both sides. A [separate comparison theorem](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_6_3_universal_comparison_any_presentation_v1.lean) gives stored-tuple agreement for any pair of normalizations satisfying its hypotheses.
 - The [trial-stage definition](ProjectiveTwistorEinsteinGerms/Cards/Definitions/D_5_9_noncircular_trial_defs_v1.lean) identifies the optical obstruction computed from the actual trial data with the class used for the next correction.
