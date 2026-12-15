@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_1_represented_comparison_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_1_source_comparison_coherence
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_1_contact_dual_calibration_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_1_represented_comparison_v4 : T_8_1_represented_comparison_v4 := S_8_1_represented_comparison_v4_v1 C_8_1_source_comparison_coherence C_8_1_contact_dual_calibration_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

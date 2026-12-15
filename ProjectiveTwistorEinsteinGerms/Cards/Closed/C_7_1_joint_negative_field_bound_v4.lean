@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_joint_negative_field_bound_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_component_ev_bounds
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_joint_negative_field_bound_v4 : T_7_1_joint_negative_field_bound_v4 := S_7_1_joint_negative_field_bound_v4_v1 C_3_1_residue_component_ev_bounds
+
+end ProjectiveTwistorEinsteinGerms.Cards

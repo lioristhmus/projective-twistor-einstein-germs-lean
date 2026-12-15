@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_sky_normal_variation_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_normal_transitions
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_holo_map_smooth_germ
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_sky_normal_variation : T_4_2_sky_normal_variation := S_4_2_sky_normal_variation_v1 C_4_2_sky_normal_transitions C_4_2_holo_map_smooth_germ
+
+end ProjectiveTwistorEinsteinGerms.Cards

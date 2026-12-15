@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4_generated_identity_parent_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_retained_identity_diagram_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_retained_return_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_pull_relative_sky_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_finite_return_boxes_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_centered_geometry_v6
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4_generated_identity_parent_v6 : T_h_4_generated_identity_parent_v6 := S_h_4_generated_identity_parent_v6_v1 C_h_4_retained_identity_diagram_v6 C_h_4_retained_return_v6 C_h_4_pull_relative_sky_v6 C_h_4_finite_return_boxes_v6 C_h_3_centered_geometry_v6
+
+end ProjectiveTwistorEinsteinGerms.Cards

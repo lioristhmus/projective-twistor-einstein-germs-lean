@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_sky_normal_completeness_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_normal_variation
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_normal_contact_section
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_kernel_section
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_sky_normal_completeness : T_4_2_sky_normal_completeness := S_4_2_sky_normal_completeness_v1 C_4_2_sky_normal_variation C_4_2_sky_normal_contact_section C_4_2_sky_kernel_section
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_traced_normalized_ray_family_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_physical_ray_family_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_to7_launch_finite_sky_labels_on
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_analytic_at_generation_flat_model_form
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_traced_normalized_ray_family_v5 : T_6_2_traced_normalized_ray_family_v5 := S_6_2_traced_normalized_ray_family_v5_v1 C_6_2_physical_ray_family_v5 C_6_3_to7_launch_finite_sky_labels_on C_6_3_analytic_at_generation_flat_model_form
+
+end ProjectiveTwistorEinsteinGerms.Cards

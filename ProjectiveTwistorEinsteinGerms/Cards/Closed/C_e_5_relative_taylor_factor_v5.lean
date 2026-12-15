@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_e_5_relative_taylor_factor_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_5_joint_taylor_line_test_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_jet_vanishing_factor
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_e_5_relative_taylor_factor_v5 : T_e_5_relative_taylor_factor_v5 := S_e_5_relative_taylor_factor_v5_v1 C_e_5_joint_taylor_line_test_v5 C_6_2_jet_vanishing_factor C_6_jet_trunc_ring_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

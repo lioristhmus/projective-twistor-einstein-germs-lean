@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_e_2_inner_quotient_family_v1_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_e_2_inner_quotient_family_v1 : T_e_2_inner_quotient_family_v1 := S_e_2_inner_quotient_family_v1_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_mixed_normal_window_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_marked_isometry_uniqueness
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_3_general_germ_physical_hom_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_mixed_normal_window_v1 : T_9_12_mixed_normal_window_v1 := S_9_12_mixed_normal_window_v1_v1 C_4_1_marked_isometry_uniqueness C_8_3_general_germ_physical_hom_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

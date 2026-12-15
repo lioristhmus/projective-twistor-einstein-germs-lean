@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c2c_retained_endpoint_root_from_bounded_family_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_1_slit_moving_point_pullback_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c2c_retained_endpoint_root_from_bounded_family_v1 : T_h_4c2c_retained_endpoint_root_from_bounded_family_v1 := S_h_4c2c_retained_endpoint_root_from_bounded_family_v1_v1 C_h_1_slit_moving_point_pullback_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

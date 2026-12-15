@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_1_actual_tau_germ_triple_v1_point_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_1_retained_gr0_cyclic_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_1_chosen_straightening_germ_model_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_1_actual_tau_germ_triple_v1_point_v4 : T_h_1_actual_tau_germ_triple_v1_point_v4 := S_h_1_actual_tau_germ_triple_v1_point_v4_v1 C_h_1_retained_gr0_cyclic_v1 C_h_1_chosen_straightening_germ_model_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

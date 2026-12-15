@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_unmarked_metric_recovery_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_d78_metric_ricci_bridge_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_segre_frame
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_kodaira_jet
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_glue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_O00_vec
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_unmarked_metric_recovery_v1 : T_9_12_unmarked_metric_recovery_v1 := S_9_12_unmarked_metric_recovery_v1_v1 C_5_7_d78_metric_ricci_bridge_v1 C_holo_osgood C_4_3_sky_segre_frame C_4_3_kodaira_jet C_4_3_sky_glue C_p1p1_section_O00_vec
+
+end ProjectiveTwistorEinsteinGerms.Cards

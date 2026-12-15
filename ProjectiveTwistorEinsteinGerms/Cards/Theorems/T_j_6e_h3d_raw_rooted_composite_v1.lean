@@ -1,0 +1,112 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_j_6e_shared_beta_v1
+
+@[expose] public section
+
+noncomputable section
+
+set_option autoImplicit false
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+open FixedTangent PlaneWaves CoordinateFields Amplitude Metric Filter Set
+open scoped Topology BigOperators Matrix Classical
+
+/-- The original-side exact first block of the H3d pasted composite, with the
+physical arrow and its full-spin composition supplied by the same S2 witness. -/
+def T_j_6e_h3d_raw_rooted_composite_v1 : Prop :=
+  ∀ (Can : J6eCanonicalModelAssignment) (β : J6eObjectBetaAssignment Can),
+    (∀ Λ gE hgE, IsValidJ6eCanonicalModelData Λ gE (Can Λ gE hgE)) →
+    (∀ Λ {ι α : Type} [Fintype α] (O : IndependentOperatorTuple ι)
+      (root : H4OriginalRootAtEndpointV1 (α := α) O 0)
+      (hO : IsIndependentOperatorObjectV2 Λ O),
+      IsValidJ6eObjectBetaEntry Λ O root Can (β Λ O root hO)) →
+    (∀ (Λ : ℂ) {ι₃ α₃ : Type} [Fintype ι₃] [Fintype α₃]
+       (O₃ : IndependentOperatorTuple ι₃)
+       (root₃ : H4OriginalRootAtEndpointV1 (α := α₃) O₃ 0)
+       (hO₃ : IsIndependentOperatorObjectV2 Λ O₃),
+     let B₃ := β Λ O₃ root₃ hO₃
+     let M₃ := Can Λ B₃.gE B₃.hgE
+     ∃ δ₃ > 0, δ₃ ≤ B₃.data.ρ_O ∧
+       ∀ {ι₂ α₂ γ₂ γ₃ α₃' : Type} [Fintype ι₂] [Fintype α₂] [Fintype γ₂] [Fintype γ₃] [Fintype α₃']
+         (O₂ : IndependentOperatorTuple ι₂)
+         (root₂ : H4OriginalRootAtEndpointV1 (α := α₂) O₂ 0)
+         (hO₂ : IsIndependentOperatorObjectV2 Λ O₂)
+         (g : OpPhysicalComparison ι₂ ι₃)
+         (oldO₃_y3 : H4OriginalRootAtEndpointV1 (α := α₃') O₃ (g.affHom.base 0))
+         {r2g : MPt → ι₂ → H3ModQ → Prop} {r3g : MPt → ι₃ → H3ModQ → Prop}
+         (C2_g : H1SlitProjectiveCalibrationAtlasV1 (α := γ₂) (fun _ : MPt => O₂)
+           (fun _ => (0 : MPt)) r2g)
+         (C3_g : H1SlitProjectiveCalibrationAtlasV1 (α := γ₃) (fun _ : MPt => O₃)
+           (fun _ => g.affHom.base 0) r3g),
+         let B₂ := β Λ O₂ root₂ hO₂
+         let M₂ := Can Λ B₂.gE B₂.hgE
+         let y₃ : MPt := g.affHom.base 0
+         M₃.ψ_can y₃ ∈ Metric.ball (0 : Point) δ₃ →
+         j6eRootSliceAnchoredTo root₂ C2_g →
+         j6eRootSliceAnchoredTo oldO₃_y3 C3_g →
+         IsRootedOpPhysicalComparisonV1 O₂ O₃ B₃.data.ρ_O M₃.E_can M₃.φ_can M₃.ψ_can g C2_g C3_g →
+         -- Uniform δ₂ > 0 chosen from (O₃, B₃, O₂, B₂, g) BEFORE O₁, root₁, f!
+         ∃ δ₂ > 0, δ₂ ≤ B₂.data.ρ_O ∧
+           ∀ {ι₁ α₁ σ₁ σ₂ α₂' α₃'' : Type}
+             [Fintype ι₁] [Fintype α₁] [Fintype σ₁] [Fintype σ₂] [Fintype α₂'] [Fintype α₃'']
+             (O₁ : IndependentOperatorTuple ι₁)
+             (root₁ : H4OriginalRootAtEndpointV1 (α := α₁) O₁ 0)
+             (_hO₁ : IsIndependentOperatorObjectV2 Λ O₁)
+             (f : OpPhysicalComparison ι₁ ι₂)
+             (oldO₂_x2 : H4OriginalRootAtEndpointV1 (α := α₂') O₂ (f.affHom.base 0))
+             (oldO₃_x3 : H4OriginalRootAtEndpointV1 (α := α₃'') O₃ (g.affHom.base (f.affHom.base 0)))
+             {r1f : MPt → ι₁ → H3ModQ → Prop} {r2f : MPt → ι₂ → H3ModQ → Prop}
+             (C1_f : H1SlitProjectiveCalibrationAtlasV1 (α := σ₁) (fun _ : MPt => O₁)
+               (fun _ => (0 : MPt)) r1f)
+             (C2_f : H1SlitProjectiveCalibrationAtlasV1 (α := σ₂) (fun _ : MPt => O₂)
+               (fun _ => f.affHom.base 0) r2f),
+             let x₂ : MPt := f.affHom.base 0
+             let x₃ : MPt := g.affHom.base x₂
+             let C_O₂ := opToCalibratedAffine O₂
+             M₂.ψ_can x₂ ∈ Metric.ball (0 : Point) δ₂ →
+             j6eRootSliceAnchoredTo root₁ C1_f →
+             j6eRootSliceAnchoredTo oldO₂_x2 C2_f →
+             IsRootedOpPhysicalComparisonV1 O₁ O₂ B₂.data.ρ_O M₂.E_can M₂.φ_can M₂.ψ_can
+               f C1_f C2_f →
+             ∃ K_gf : FullSpinGroup.Spin,
+               IsArrowComposite M₃.hN_can B₃.data.ρ_O M₃.E_can
+                 (M₃.ψ_can y₃) g.spin (M₂.ψ_can x₂) f.spin (M₃.ψ_can x₃) K_gf ∧
+               IsCalibratedAffinePhysicalArrow (opToCalibratedAffine O₁) (opToCalibratedAffine O₃)
+                 B₃.data.ρ_O M₃.E_can M₃.φ_can M₃.ψ_can
+                 (h4CompAffHom C_O₂ f.affHom g.affHom) K_gf ∧
+               let O₂_gf_pb := h4ReindexPointV1 O₂ f.affHom.base
+               let g_gf_pb : CalibratedAffineHom ι₂ ι₃ :=
+                 { g.affHom with base := fun u => g.affHom.base (f.affHom.base u) }
+               ∃ (C2_gf_pb : H1SlitProjectiveCalibrationAtlasV1 (α := σ₂) (fun _ : MPt => O₂_gf_pb)
+                   (fun _ => (0 : MPt)) (fun _ j q => r2f x₂ j q))
+                 (k_gf_x3 : ℕ)
+                 (C3_gf_x3 : H1SlitProjectiveCalibrationAtlasV1 (α := Fin k_gf_x3) (fun _ : MPt => O₃)
+                   (fun _ => x₃) (fun _ k q => ((q 0, q 1), (1 : ℂ)) ∈ O₃.modDom x₃ k))
+                 (M_gf : h4HasSliceGluedModuleMapsV1 O₂_gf_pb O₃ g_gf_pb g.kOp g.TOp C2_gf_pb C3_gf_x3)
+                 (m_gf n_gf : ℕ)
+                 (O₁_gf : IndependentOperatorTuple (Fin m_gf))
+                 (O₃_gf : IndependentOperatorTuple (Fin n_gf))
+                 (p1_gf : Fin m_gf → ι₁) (p3_gf : Fin n_gf → ι₃) (mid_gf : Fin n_gf → ι₂)
+                 (c_gf : OpPhysicalComparison (Fin m_gf) (Fin n_gf)),
+                 let FMod_g_x3 := Classical.choose (Classical.choose_spec M_gf)
+                 -- Actual S2 composite c_gf = g ∘ f (with pinned kOp, TOp, FMod & rooted germ lift)
+                 (j6eTransportedRootAt C2_f C2_gf_pb ∧
+                  j6eRootSliceAnchoredTo oldO₃_x3 C3_gf_x3 ∧
+                  IsIndependentOperatorObjectV2 Λ O₁_gf ∧ IsIndependentOperatorObjectV2 Λ O₃_gf ∧
+                  IsOpFiniteRefinementV2 O₁ O₁_gf p1_gf ∧ IsOpFiniteRefinementV2 O₃ O₃_gf p3_gf ∧
+                  j6eIsAnchoredRefLift O₁ O₃ O₁_gf O₃_gf p1_gf p3_gf
+                    B₃.data.ρ_O M₃.E_can M₃.φ_can M₃.ψ_can (h4CompAffHom C_O₂ f.affHom g.affHom) K_gf x₃ root₁ oldO₃_x3 c_gf ∧
+                  j6eCompDomainGuard O₁ O₂ f.affHom O₂ O₃ g.affHom O₁_gf O₃_gf c_gf.affHom
+                    p1_gf mid_gf mid_gf p3_gf ∧
+                  (∀ a b, c_gf.kOp a b = g.kOp (mid_gf b) (p3_gf b) ∘ f.kOp (p1_gf a) (mid_gf b)) ∧
+                  (∀ a1 a2 b1 b2, c_gf.TOp a1 a2 b1 b2 =
+                    j6CompUnit (g.kOp (mid_gf b1) (p3_gf b1))
+                      (f.TOp (p1_gf a1) (p1_gf a2) (mid_gf b1) (mid_gf b2))
+                      (g.TOp (mid_gf b1) (mid_gf b2) (p3_gf b1) (p3_gf b2))) ∧
+                  (∀ a b, c_gf.FMod a b = FMod_g_x3 (mid_gf b) (p3_gf b) ∘ f.FMod (p1_gf a) (mid_gf b))))
+
+end ProjectiveTwistorEinsteinGerms.Cards
+
+end

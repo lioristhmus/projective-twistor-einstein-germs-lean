@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_stored_compact_contact_parents_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_7_compact_model_chart_core_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_7_stored_relative_contact_window_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_stored_compact_contact_parents_v1 : T_9_7_stored_compact_contact_parents_v1 := S_9_7_stored_compact_contact_parents_v1_v1 C_9_7_compact_model_chart_core_v1 C_9_7_stored_relative_contact_window_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_1_traced_connected_optics_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_1_traced_optical_fan_v6
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_1_traced_connected_optics_v6 : T_8_1_traced_connected_optics_v6 := S_8_1_traced_connected_optics_v6_v1 C_8_1_traced_optical_fan_v6
+
+end ProjectiveTwistorEinsteinGerms.Cards

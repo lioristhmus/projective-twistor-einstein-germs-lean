@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_2_inner_ordinary_restriction_v1_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_2_inner_ordinary_restriction_v1 : T_7_2_inner_ordinary_restriction_v1 := S_7_2_inner_ordinary_restriction_v1_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

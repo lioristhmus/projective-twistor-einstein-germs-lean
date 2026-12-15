@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_projective_factors_stay_distinct_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_segre_ruling_lines
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_projective_factors_stay_distinct : T_4_3_projective_factors_stay_distinct := S_4_3_projective_factors_stay_distinct_v1 C_4_3_segre_ruling_lines
+
+end ProjectiveTwistorEinsteinGerms.Cards

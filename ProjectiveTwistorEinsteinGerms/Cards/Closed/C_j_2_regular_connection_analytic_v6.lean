@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_2_regular_connection_analytic_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_2_regular_flag_transport_v6
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_2_regular_connection_analytic_v6 : T_j_2_regular_connection_analytic_v6 := S_j_2_regular_connection_analytic_v6_v1 C_j_2_regular_flag_transport_v6
+
+end ProjectiveTwistorEinsteinGerms.Cards

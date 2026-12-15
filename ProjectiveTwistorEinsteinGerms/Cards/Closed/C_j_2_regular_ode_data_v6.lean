@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_2_regular_ode_data_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_2_regular_connection_analytic_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_2_raywise_local_twistor_descent_and_naturality_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_flow_reparam
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_2_regular_ode_data_v6 : T_j_2_regular_ode_data_v6 := S_j_2_regular_ode_data_v6_v1 C_j_2_regular_connection_analytic_v6 C_j_2_raywise_local_twistor_descent_and_naturality_v1 C_4_2_flow_reparam
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_6e_h3a1a3_rooted_ref_lift_exists_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2c_unconditional_arrow_lift_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_6e_h3a1a3_rooted_ref_lift_exists_v1 : T_j_6e_h3a1a3_rooted_ref_lift_exists_v1 := S_j_6e_h3a1a3_rooted_ref_lift_exists_v1_v1 C_h_4c2c_unconditional_arrow_lift_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

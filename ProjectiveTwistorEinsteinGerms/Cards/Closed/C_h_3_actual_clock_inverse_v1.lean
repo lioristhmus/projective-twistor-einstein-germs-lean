@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_actual_clock_inverse_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_given_quantized_edge_family_marked_ray_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_given_actual_central_operator_inverse_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_actual_clock_inverse_v1 : T_h_3_actual_clock_inverse_v1 := S_h_3_actual_clock_inverse_v1_v1 C_h_3_given_quantized_edge_family_marked_ray_v1 C_h_3_given_actual_central_operator_inverse_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

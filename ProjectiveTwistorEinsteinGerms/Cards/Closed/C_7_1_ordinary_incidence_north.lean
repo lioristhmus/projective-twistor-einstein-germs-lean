@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_ordinary_incidence_north_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_holomorphic_scale_frame
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_framed_connection_curvature
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_ordinary_incidence_north : T_7_1_ordinary_incidence_north := S_7_1_ordinary_incidence_north_v1 C_7_1_holomorphic_scale_frame C_7_1_framed_connection_curvature C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

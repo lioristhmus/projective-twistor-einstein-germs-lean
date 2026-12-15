@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_d_7_raw_central_contact_normal_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_atlas_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_holo_map_smooth_germ
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_levi_chain
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_contact_normal_fiber
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_contact_levi_transition
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_d_7_raw_central_contact_normal : T_d_7_raw_central_contact_normal := S_d_7_raw_central_contact_normal_v1 C_4_2_ray_atlas_chart C_4_2_holo_map_smooth_germ C_4_2_sky_levi_chain C_4_2_contact_normal_fiber C_4_2_contact_levi_transition
+
+end ProjectiveTwistorEinsteinGerms.Cards

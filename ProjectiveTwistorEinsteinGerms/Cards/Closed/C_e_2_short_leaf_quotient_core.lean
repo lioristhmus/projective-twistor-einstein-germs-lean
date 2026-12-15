@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_e_2_short_leaf_quotient_core_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_2_short_leaf_atlas
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_e_2_short_leaf_quotient_core : T_e_2_short_leaf_quotient_core := S_e_2_short_leaf_quotient_core_v1 C_e_2_short_leaf_atlas
+
+end ProjectiveTwistorEinsteinGerms.Cards

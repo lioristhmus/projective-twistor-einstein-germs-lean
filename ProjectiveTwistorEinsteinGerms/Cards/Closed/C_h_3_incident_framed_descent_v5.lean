@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_incident_framed_descent_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_subordinate_triples_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_complete_marked_atlas_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_nested_standard_comparison_v5
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_incident_framed_descent_v5 : T_h_3_incident_framed_descent_v5 := S_h_3_incident_framed_descent_v5_v1 C_h_3_subordinate_triples_v5 C_h_3_complete_marked_atlas_v5 C_h_3_nested_standard_comparison_v5
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_ordinary_parameter_metric_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_three_ruling_metric_formula_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_physical_scale_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_common_parameter_germ_gluing_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_ordinary_parameter_metric_v1 : T_7_1_ordinary_parameter_metric_v1 := S_7_1_ordinary_parameter_metric_v1_v1 C_7_1_three_ruling_metric_formula_v1 C_7_1_physical_scale_unique C_4_1_common_parameter_germ_gluing_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_coincident_contact_stars_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2d_full_incidence_restriction_and_lifts_v1_projective_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_12_old_contact_quantization_v4
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_coincident_contact_stars_v4 : T_9_12_coincident_contact_stars_v4 := S_9_12_coincident_contact_stars_v4_v1 C_h_4c2d_full_incidence_restriction_and_lifts_v1_projective_v1 C_9_12_old_contact_quantization_v4
+
+end ProjectiveTwistorEinsteinGerms.Cards

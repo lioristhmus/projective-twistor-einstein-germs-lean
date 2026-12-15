@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_fixed_mark_ray_faithfulness_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_ray_comparison_point_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_near_sky_chart_union
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_ray_comparison_difference
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_vertical_ray_rigidity
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_fixed_mark_ray_faithfulness : T_4_3_fixed_mark_ray_faithfulness := S_4_3_fixed_mark_ray_faithfulness_v1 C_4_3_ray_comparison_point_unique C_4_3_near_sky_chart_union C_4_3_ray_comparison_difference C_4_3_vertical_ray_rigidity
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_d_1_artin_analytic_generated_membership_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_d_1_artin_analytic_local_representative
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_d_1_artin_analytic_local_equality
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_d_1_artin_analytic_generated_membership : T_d_1_artin_analytic_generated_membership := S_d_1_artin_analytic_generated_membership_v2 C_d_1_artin_analytic_local_representative C_d_1_artin_analytic_local_equality
+
+end ProjectiveTwistorEinsteinGerms.Cards

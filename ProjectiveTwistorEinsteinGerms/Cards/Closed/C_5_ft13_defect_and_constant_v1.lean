@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_ft13_defect_and_constant_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_coeff_trunc_formula
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_residue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_ft13_defect_and_constant_v1 : T_5_ft13_defect_and_constant_v1 := S_5_ft13_defect_and_constant_v1_v1 C_5_jet_coeff_basic C_6_jet_coeff_trunc_formula C_6_jet_trunc_lift C_6_jet_trunc_residue C_6_jet_trunc_ring_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

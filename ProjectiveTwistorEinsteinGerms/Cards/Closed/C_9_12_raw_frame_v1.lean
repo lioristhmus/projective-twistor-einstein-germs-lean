@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_raw_frame_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_12_unmarked_metric_recovery_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_d78_metric_ricci_bridge_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_segre_frame
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_kodaira_jet
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_raw_frame_v1 : T_9_12_raw_frame_v1 := S_9_12_raw_frame_v1_v1 C_9_12_unmarked_metric_recovery_v1 C_5_7_d78_metric_ricci_bridge_v1 C_4_3_sky_segre_frame C_4_3_kodaira_jet
+
+end ProjectiveTwistorEinsteinGerms.Cards

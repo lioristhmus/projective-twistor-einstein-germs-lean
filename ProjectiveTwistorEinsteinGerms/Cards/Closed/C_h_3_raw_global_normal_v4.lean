@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_raw_global_normal_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_d_7_raw_central_contact_normal
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_atlas_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_normal_local_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_levi_chain
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_holo_map_smooth_germ
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_negative
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_raw_global_normal_v4 : T_h_3_raw_global_normal_v4 := S_h_3_raw_global_normal_v4_v1 C_d_7_raw_central_contact_normal C_4_2_ray_atlas_chart C_4_2_normal_local_lift C_4_2_sky_levi_chain C_4_2_holo_map_smooth_germ C_p1p1_section_negative
+
+end ProjectiveTwistorEinsteinGerms.Cards

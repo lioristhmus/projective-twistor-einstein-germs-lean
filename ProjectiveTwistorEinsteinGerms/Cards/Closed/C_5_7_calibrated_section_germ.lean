@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_7_calibrated_section_germ_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_projective_coordinate_law
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_calibrated_section
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_7_calibrated_section_germ : T_5_7_calibrated_section_germ := S_5_7_calibrated_section_germ_v1 C_5_7_projective_coordinate_law C_5_7_calibrated_section
+
+end ProjectiveTwistorEinsteinGerms.Cards

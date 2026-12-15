@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_holomorphic_central_calibration_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_holo_root_near_one
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_holomorphic_central_calibration : T_7_1_holomorphic_central_calibration := S_7_1_holomorphic_central_calibration_v1 C_holo_osgood C_7_1_holo_root_near_one
+
+end ProjectiveTwistorEinsteinGerms.Cards

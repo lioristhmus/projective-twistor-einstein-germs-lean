@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_5_corrected_root_from_trial_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_9_to_launch_forgetful_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_analytic_six_component_comparison_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_5_corrected_root_from_trial_v1 : T_h_5_corrected_root_from_trial_v1 := S_h_5_corrected_root_from_trial_v1_v1 C_5_9_to_launch_forgetful_v1 C_6_3_analytic_six_component_comparison_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

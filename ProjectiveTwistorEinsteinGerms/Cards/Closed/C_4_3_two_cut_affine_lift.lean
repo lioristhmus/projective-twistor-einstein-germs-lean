@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_two_cut_affine_lift_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_affine_plaque_source_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_incidence_plaque_canonical_flow
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_two_incidence_cuts
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_plaque_second_hit
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_two_cut_affine_lift : T_4_3_two_cut_affine_lift := S_4_3_two_cut_affine_lift_v1 C_4_3_affine_plaque_source_lift C_4_3_incidence_plaque_canonical_flow C_4_3_two_incidence_cuts C_4_3_plaque_second_hit
+
+end ProjectiveTwistorEinsteinGerms.Cards

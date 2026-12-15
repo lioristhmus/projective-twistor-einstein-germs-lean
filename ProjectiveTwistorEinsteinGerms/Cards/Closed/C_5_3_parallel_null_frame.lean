@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_parallel_null_frame_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_transport_exists
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_transport_parallel
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_transport_null
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_linear
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_parallel_tangent_projection
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_parallel_null_frame : T_5_3_parallel_null_frame := S_5_3_parallel_null_frame_v1 C_4_2_tractor_transport_exists C_4_2_tractor_transport_parallel C_4_2_tractor_transport_null C_4_2_tractor_linear C_5_3_parallel_tangent_projection
+
+end ProjectiveTwistorEinsteinGerms.Cards

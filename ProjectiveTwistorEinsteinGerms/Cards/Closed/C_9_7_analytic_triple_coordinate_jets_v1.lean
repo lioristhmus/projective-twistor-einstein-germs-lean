@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_analytic_triple_coordinate_jets_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_7_fund_unit_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_jet_bch_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_analytic_triple_coordinate_jets_v1 : T_9_7_analytic_triple_coordinate_jets_v1 := S_9_7_analytic_triple_coordinate_jets_v1_v1 C_f_7_fund_unit_v1 C_f_1_local_model_v1 C_f_1_jet_bch_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

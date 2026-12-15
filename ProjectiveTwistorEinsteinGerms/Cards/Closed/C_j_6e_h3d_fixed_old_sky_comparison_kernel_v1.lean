@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_6e_h3d_fixed_old_sky_comparison_kernel_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2a_local_quant_and_unitary_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_6e_h3d_fixed_old_sky_comparison_kernel_v1 : T_j_6e_h3d_fixed_old_sky_comparison_kernel_v1 := S_j_6e_h3d_fixed_old_sky_comparison_kernel_v1_v1 C_h_4c2a_local_quant_and_unitary_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

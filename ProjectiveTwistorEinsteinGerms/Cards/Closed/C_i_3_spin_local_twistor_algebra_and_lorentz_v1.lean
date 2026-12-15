@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_i_3_spin_local_twistor_algebra_and_lorentz_v1_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_i_3_spin_local_twistor_algebra_and_lorentz_v1 : T_i_3_spin_local_twistor_algebra_and_lorentz_v1 := S_i_3_spin_local_twistor_algebra_and_lorentz_v1_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

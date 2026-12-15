@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_4_product_cochain_forms_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_4_fibrewise_cochain_forms_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_4_joint_chart_inverse_v5
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_4_product_cochain_forms_v5 : T_7_4_product_cochain_forms_v5 := S_7_4_product_cochain_forms_v5_v1 C_7_4_fibrewise_cochain_forms_v5 C_7_4_joint_chart_inverse_v5
+
+end ProjectiveTwistorEinsteinGerms.Cards

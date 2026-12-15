@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_6_refine_onto_canonical_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_named_canonical_hit_data
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_physical_radial_frame_eq_of_same_metric
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_geodesic_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_6_refine_onto_canonical_v6 : T_j_6_refine_onto_canonical_v6 := S_j_6_refine_onto_canonical_v6_v1 C_4_3_named_canonical_hit_data C_4_2_physical_radial_frame_eq_of_same_metric C_4_2_geodesic_unique C_4_2_hit_estimates
+
+end ProjectiveTwistorEinsteinGerms.Cards

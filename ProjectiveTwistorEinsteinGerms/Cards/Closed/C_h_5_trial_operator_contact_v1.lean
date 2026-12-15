@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_5_trial_operator_contact_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_jet_bch_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ideal_calculus
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft14_step_jet_calculus_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_5_trial_operator_contact_v1 : T_h_5_trial_operator_contact_v1 := S_h_5_trial_operator_contact_v1_v1 C_f_1_local_model_v1 C_f_1_jet_bch_v1 C_5_jet_coeff_basic C_5_ideal_calculus C_5_ft14_step_jet_calculus_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

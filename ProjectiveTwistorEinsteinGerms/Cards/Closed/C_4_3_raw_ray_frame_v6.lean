@@ -1,0 +1,18 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_raw_ray_frame_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_raw_ray_evaluation_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_raw_affine_section_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_raw_ray_connection_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_pointwise_data
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_parallel_all
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_metric_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_marked_einstein
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_raw_ray_frame_v6 : T_4_3_raw_ray_frame_v6 := S_4_3_raw_ray_frame_v6_v1 C_4_3_raw_ray_evaluation_v6 C_4_3_raw_affine_section_v6 C_4_3_raw_ray_connection_v6 C_4_3_frame_pointwise_data C_4_3_frame_parallel_all C_4_3_frame_metric_unique C_4_3_frame_marked_einstein
+
+end ProjectiveTwistorEinsteinGerms.Cards

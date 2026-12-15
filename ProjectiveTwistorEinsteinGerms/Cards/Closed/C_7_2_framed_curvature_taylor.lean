@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_2_framed_curvature_taylor_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_framed_curvature_bounded
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_ray_jet_identity
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_2_framed_curvature_taylor : T_7_2_framed_curvature_taylor := S_7_2_framed_curvature_taylor_v1 C_4_1_framed_curvature_bounded C_4_1_ray_jet_identity
+
+end ProjectiveTwistorEinsteinGerms.Cards

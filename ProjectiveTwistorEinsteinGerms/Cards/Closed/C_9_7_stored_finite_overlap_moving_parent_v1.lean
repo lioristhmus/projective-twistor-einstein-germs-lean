@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_stored_finite_overlap_moving_parent_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_actual_moser_inverse_data
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_stored_overlap_germ_of_marked_seed
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_stored_finite_overlap_moving_parent_v1 : T_9_7_stored_finite_overlap_moving_parent_v1 := S_9_7_stored_finite_overlap_moving_parent_v1_v1 C_6_3_actual_moser_inverse_data C_6_3_stored_overlap_germ_of_marked_seed
+
+end ProjectiveTwistorEinsteinGerms.Cards

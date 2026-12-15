@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_sky_arbitrary_cover_h1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_p1_cousin_global
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_p1_refined_section_zero
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_sky_arbitrary_cover_h1 : T_4_2_sky_arbitrary_cover_h1 := S_4_2_sky_arbitrary_cover_h1_v1 C_4_2_sky_p1_cousin_global C_4_2_sky_p1_refined_section_zero
+
+end ProjectiveTwistorEinsteinGerms.Cards

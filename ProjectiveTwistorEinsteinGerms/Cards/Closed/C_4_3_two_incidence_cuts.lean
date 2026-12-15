@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_two_incidence_cuts_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_source_plaque_rechart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_common_plaque_velocity
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_box_normalized_velocity
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_two_incidence_cuts : T_4_3_two_incidence_cuts := S_4_3_two_incidence_cuts_v1 C_4_3_source_plaque_rechart C_4_3_common_plaque_velocity C_4_3_box_normalized_velocity
+
+end ProjectiveTwistorEinsteinGerms.Cards

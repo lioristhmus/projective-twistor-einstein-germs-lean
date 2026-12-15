@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_2_alpha_quotient_ordinary_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_2_negative_record_zero_negative_weyl_vanishes
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_2_alpha_quotient_ordinary_core
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_2_alpha_quotient_ordinary : T_7_2_alpha_quotient_ordinary := S_7_2_alpha_quotient_ordinary_v1 C_7_2_negative_record_zero_negative_weyl_vanishes C_7_2_alpha_quotient_ordinary_core
+
+end ProjectiveTwistorEinsteinGerms.Cards

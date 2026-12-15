@@ -35,7 +35,7 @@ $$
 \le M_C\,\frac{T_*^{-(N+1)}}{1-T_*^{-1}}.
 $$
 
-Here $X_N(1)$ evaluates the degree-$N$ coefficient polynomial. On the spacetime side the theorem compares all six components of the selected section. On the ray atlas it compares the distinguished sections $I$ and $X$ and their three Gram pairings in the chosen chart frame, as well as the stored Cauchy data. For a fixed amplitude and input parameter, the section coordinates and these three pairings are constant in the chart variables. The full rank-six transition matrices, nonlinear changes of the trial atlas, and fixed finite conditioned point/spin diagrams remain outside this milestone. [Scope and build record](README.md)
+Here $X_N(1)$ evaluates the degree-$N$ coefficient polynomial. On the spacetime side the theorem compares all six components of the selected section. On the ray atlas it compares the distinguished sections $I$ and $X$ and their three Gram pairings in the chosen chart frame, as well as the stored Cauchy data. For a fixed amplitude and input parameter, the section coordinates and these three pairings are constant in the chart variables. The full rank-six transition matrices, nonlinear changes of the trial atlas, and fixed finite conditioned point/spin diagrams remain outside this milestone. [Theorem 6.3 scope and build record](THEOREM-6.3.md) | [Correspondence through Theorem 9.12](CORRESPONDENCE.md)
 
 See also the [separate finite Laurent calculation using AxiomMath/Stacks](README.md#finite-laurent-calculation-using-axiommathstacks).
 

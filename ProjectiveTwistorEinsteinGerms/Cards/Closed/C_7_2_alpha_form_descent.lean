@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_2_alpha_form_descent_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_2_alpha_integrable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_interval_integral_fderiv
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_2_alpha_form_descent : T_7_2_alpha_form_descent := S_7_2_alpha_form_descent_v1 C_7_2_alpha_integrable C_holo_interval_integral_fderiv
+
+end ProjectiveTwistorEinsteinGerms.Cards

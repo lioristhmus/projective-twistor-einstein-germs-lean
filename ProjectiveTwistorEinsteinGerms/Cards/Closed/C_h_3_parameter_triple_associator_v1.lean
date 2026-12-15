@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_parameter_triple_associator_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_5_negative_unit_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_6_tube_transport_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_8_relative_normalized_inner_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_fderiv_cauchy_bound
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_parameter_triple_associator_v1 : T_h_3_parameter_triple_associator_v1 := S_h_3_parameter_triple_associator_v1_v1 C_f_5_negative_unit_v1 C_f_6_tube_transport_v1 C_f_8_relative_normalized_inner_v1 C_f_1_local_model_v1 C_holo_fderiv_cauchy_bound
+
+end ProjectiveTwistorEinsteinGerms.Cards

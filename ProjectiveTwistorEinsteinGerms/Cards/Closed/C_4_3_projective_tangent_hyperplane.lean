@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_projective_tangent_hyperplane_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_projective_tangent_hyperplane : T_4_3_projective_tangent_hyperplane := S_4_3_projective_tangent_hyperplane_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

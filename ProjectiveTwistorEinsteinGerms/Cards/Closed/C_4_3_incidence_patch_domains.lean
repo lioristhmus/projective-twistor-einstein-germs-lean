@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_incidence_patch_domains_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_recenter_incidence_patch
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_incidence_patch_domains : T_4_3_incidence_patch_domains := S_4_3_incidence_patch_domains_v1 C_4_3_recenter_incidence_patch
+
+end ProjectiveTwistorEinsteinGerms.Cards

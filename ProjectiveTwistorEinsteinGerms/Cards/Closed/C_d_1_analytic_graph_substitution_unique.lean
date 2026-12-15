@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_d_1_analytic_graph_substitution_unique_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_d_1_analytic_graph_normal_ideal
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_d_1_analytic_graph_substitution_unique : T_d_1_analytic_graph_substitution_unique := S_d_1_analytic_graph_substitution_unique_v1 C_d_1_analytic_graph_normal_ideal
+
+end ProjectiveTwistorEinsteinGerms.Cards

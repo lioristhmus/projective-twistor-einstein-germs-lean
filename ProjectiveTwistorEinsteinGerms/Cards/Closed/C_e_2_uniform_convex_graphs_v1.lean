@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_e_2_uniform_convex_graphs_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_2_sublevel_convex_2d
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_e_2_uniform_convex_graphs_v1 : T_e_2_uniform_convex_graphs_v1 := S_e_2_uniform_convex_graphs_v1_v1 C_e_2_sublevel_convex_2d
+
+end ProjectiveTwistorEinsteinGerms.Cards

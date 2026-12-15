@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_position_transport_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_12_coordinate_to_family_transport_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2d_joint_conic_rectangle_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_position_transport_v5 : T_h_3_position_transport_v5 := S_h_3_position_transport_v5_v1 C_9_12_coordinate_to_family_transport_v1 C_h_4c2d_joint_conic_rectangle_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

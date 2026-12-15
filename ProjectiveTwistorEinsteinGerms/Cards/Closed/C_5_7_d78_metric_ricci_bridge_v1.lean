@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_7_d78_metric_ricci_bridge_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_d_7_raw_central_affine_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_kodaira_jet
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_segre_frame
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_glue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_O00_vec
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_7_d78_metric_ricci_bridge_v1 : T_5_7_d78_metric_ricci_bridge_v1 := S_5_7_d78_metric_ricci_bridge_v1_v1 C_d_7_raw_central_affine_lift C_4_3_kodaira_jet C_4_3_sky_segre_frame C_4_3_sky_glue C_p1p1_section_O00_vec C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

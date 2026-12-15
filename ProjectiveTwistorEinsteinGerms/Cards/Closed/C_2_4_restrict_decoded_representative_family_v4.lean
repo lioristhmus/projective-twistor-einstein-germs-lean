@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_2_4_restrict_decoded_representative_family_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_family
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_2_4_restrict_decoded_representative_family_v4 : T_2_4_restrict_decoded_representative_family_v4 := S_2_4_restrict_decoded_representative_family_v4_v1 C_3_1_residue_family
+
+end ProjectiveTwistorEinsteinGerms.Cards

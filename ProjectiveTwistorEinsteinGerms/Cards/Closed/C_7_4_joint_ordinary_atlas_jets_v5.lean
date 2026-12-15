@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_4_joint_ordinary_atlas_jets_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_4_joint_ordinary_atlas_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_5_finite_analytic_jets_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_4_joint_ordinary_atlas_jets_v5 : T_7_4_joint_ordinary_atlas_jets_v5 := S_7_4_joint_ordinary_atlas_jets_v5_v1 C_7_4_joint_ordinary_atlas_v5 C_h_5_finite_analytic_jets_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

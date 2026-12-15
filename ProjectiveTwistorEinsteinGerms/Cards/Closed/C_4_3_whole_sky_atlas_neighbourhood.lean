@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_whole_sky_atlas_neighbourhood_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_compact_incidence_patch_cores
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_whole_sky_atlas_neighbourhood : T_4_3_whole_sky_atlas_neighbourhood := S_4_3_whole_sky_atlas_neighbourhood_v1 C_4_3_compact_incidence_patch_cores
+
+end ProjectiveTwistorEinsteinGerms.Cards

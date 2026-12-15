@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_7_affine_canon_lift_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_d78_metric_ricci_bridge_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_affine_canon_contact_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_ray_contact_scalars
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_incidence_angular_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_compared_kodaira_chain
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_coord_chart
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_7_affine_canon_lift_v1 : T_5_7_affine_canon_lift_v1 := S_5_7_affine_canon_lift_v1_v1 C_5_7_d78_metric_ricci_bridge_v1 C_5_7_affine_canon_contact_v1 C_4_3_ray_contact_scalars C_4_3_incidence_angular_lift C_4_3_compared_kodaira_chain C_4_3_sky_coord_chart
+
+end ProjectiveTwistorEinsteinGerms.Cards

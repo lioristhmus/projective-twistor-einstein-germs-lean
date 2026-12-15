@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_native_incidence_cover_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_native_contact_quantization_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_joint_source_sectors_v5
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_native_incidence_cover_v5 : T_h_3_native_incidence_cover_v5 := S_h_3_native_incidence_cover_v5_v1 C_h_3_native_contact_quantization_v5 C_h_3_joint_source_sectors_v5
+
+end ProjectiveTwistorEinsteinGerms.Cards

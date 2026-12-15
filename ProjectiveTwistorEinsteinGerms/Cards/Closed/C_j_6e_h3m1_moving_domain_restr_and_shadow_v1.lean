@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_6e_h3m1_moving_domain_restr_and_shadow_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2c_rooted_faithfulness_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_6e_h3m1_moving_domain_restr_and_shadow_v1 : T_j_6e_h3m1_moving_domain_restr_and_shadow_v1 := S_j_6e_h3m1_moving_domain_restr_and_shadow_v1_v1 C_h_4c2c_rooted_faithfulness_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

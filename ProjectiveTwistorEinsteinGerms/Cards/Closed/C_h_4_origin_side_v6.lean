@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4_origin_side_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_origin_change_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2d_lorentz_family_mod_unitary_tools_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_5_finite_analytic_jets_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4_origin_side_v6 : T_h_4_origin_side_v6 := S_h_4_origin_side_v6_v1 C_h_4_origin_change_v6 C_h_4c2d_lorentz_family_mod_unitary_tools_v1 C_h_5_finite_analytic_jets_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

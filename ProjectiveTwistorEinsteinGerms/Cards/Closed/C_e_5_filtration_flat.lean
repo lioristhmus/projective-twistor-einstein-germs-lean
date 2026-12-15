@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_e_5_filtration_flat_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_1_complete_fiber_splitting
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_1_penrose_inverse
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_interval_integral_fderiv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_e_5_filtration_flat : T_e_5_filtration_flat := S_e_5_filtration_flat_v1 C_e_1_complete_fiber_splitting C_e_1_penrose_inverse C_holo_interval_integral_fderiv C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_1_mixed_bracket_nonclosure_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_1_bracket_local
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_1_explicit_bracket
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_1_sum_annihilated
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_1_obstruction_value
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_1_obstruction_nonzero
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_1_negative_self_bracket
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_1_mixed_bracket_nonclosure : T_9_1_mixed_bracket_nonclosure := S_9_1_mixed_bracket_nonclosure_v1 C_9_1_bracket_local C_9_1_explicit_bracket C_9_1_sum_annihilated C_9_1_obstruction_value C_9_1_obstruction_nonzero C_9_1_negative_self_bracket
+
+end ProjectiveTwistorEinsteinGerms.Cards

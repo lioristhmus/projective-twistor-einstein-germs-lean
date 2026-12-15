@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_3_registered_filtration_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_5_filtration_families
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_5_finite_parameter_reduction_v5
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_3_registered_filtration_v5 : T_7_3_registered_filtration_v5 := S_7_3_registered_filtration_v5_v1 C_e_5_filtration_families C_e_5_finite_parameter_reduction_v5
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_ordered_skies_near_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_marked_polar_second_ruling
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_projective_segre_ordered
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_segre_projective_bijection
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_segre_chart_lines
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_projective_factors_stay_distinct
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_ordered_skies_near : T_4_3_ordered_skies_near := S_4_3_ordered_skies_near_v1 C_4_3_marked_polar_second_ruling C_4_3_projective_segre_ordered C_4_3_segre_projective_bijection C_4_3_segre_chart_lines C_4_3_projective_factors_stay_distinct
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4_relative_root_descent_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_nonzero_descent_v5
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4_relative_root_descent_v6 : T_h_4_relative_root_descent_v6 := S_h_4_relative_root_descent_v6_v1 C_h_3_nonzero_descent_v5
+
+end ProjectiveTwistorEinsteinGerms.Cards

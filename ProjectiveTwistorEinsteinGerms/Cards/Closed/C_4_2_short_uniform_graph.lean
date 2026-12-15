@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_short_uniform_graph_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_free_parent
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_graph_coordinates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_graph_cauchy
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_graph_sublevel
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_hit_plaque
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_short_uniform_graph : T_4_2_short_uniform_graph := S_4_2_short_uniform_graph_v1 C_4_2_hit_estimates C_4_2_short_free_parent C_4_2_short_graph_coordinates C_4_2_short_graph_cauchy C_4_2_short_graph_sublevel C_4_2_short_hit_plaque
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_1_calibrated_projective_pencil_v5_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_1_calibrated_projective_pencil_v5 : T_8_1_calibrated_projective_pencil_v5 := S_8_1_calibrated_projective_pencil_v5_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_normal_local_lift_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_matrix_inv_differentiableAt
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_normal_local_lift : T_4_2_normal_local_lift := S_4_2_normal_local_lift_v1 C_matrix_inv_differentiableAt
+
+end ProjectiveTwistorEinsteinGerms.Cards

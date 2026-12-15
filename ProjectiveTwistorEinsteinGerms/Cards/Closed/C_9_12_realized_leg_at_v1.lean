@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_realized_leg_at_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_12_actual_leg_windows_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_12_actual_leg_transfer_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_12_pointed_return_windows_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_6e_h2a2_fixed_mark_leg_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_realized_leg_at_v1 : T_9_12_realized_leg_at_v1 := S_9_12_realized_leg_at_v1_v1 C_9_12_actual_leg_windows_v1 C_9_12_actual_leg_transfer_v1 C_9_12_pointed_return_windows_v1 C_j_6e_h2a2_fixed_mark_leg_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

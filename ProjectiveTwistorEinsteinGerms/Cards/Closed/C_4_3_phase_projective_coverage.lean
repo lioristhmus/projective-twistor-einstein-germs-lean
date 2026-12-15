@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_phase_projective_coverage_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_compact_sky_eventual
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_moving_sky_projective_frame
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_atlas_chart
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_phase_projective_coverage : T_4_3_phase_projective_coverage := S_4_3_phase_projective_coverage_v1 C_4_3_compact_sky_eventual C_4_3_moving_sky_projective_frame C_4_2_ray_atlas_chart
+
+end ProjectiveTwistorEinsteinGerms.Cards

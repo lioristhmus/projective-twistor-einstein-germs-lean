@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_nearby_enriched_ray_cover_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_nearby_sky_contact_transport_comparison
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_enriched_patch_cover
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_frame_metric_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_whole_sky_atlas_neighbourhood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_nearby_enriched_ray_cover : T_4_3_nearby_enriched_ray_cover := S_4_3_nearby_enriched_ray_cover_v1 C_4_3_nearby_sky_contact_transport_comparison C_4_3_enriched_patch_cover C_4_3_frame_metric_unique C_4_3_whole_sky_atlas_neighbourhood
+
+end ProjectiveTwistorEinsteinGerms.Cards

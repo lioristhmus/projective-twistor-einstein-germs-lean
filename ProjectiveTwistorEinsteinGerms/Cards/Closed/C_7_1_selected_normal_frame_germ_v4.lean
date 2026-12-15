@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_selected_normal_frame_germ_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_family_exponential_joint
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_family_radial_frame
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_2_curved_alpha_submersion_core_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_selected_normal_frame_germ_v4 : T_7_1_selected_normal_frame_germ_v4 := S_7_1_selected_normal_frame_germ_v4_v1 C_4_1_family_exponential_joint C_4_1_family_radial_frame C_8_2_curved_alpha_submersion_core_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

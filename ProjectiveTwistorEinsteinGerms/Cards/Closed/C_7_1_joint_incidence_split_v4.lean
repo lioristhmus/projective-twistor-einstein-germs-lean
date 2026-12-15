@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_joint_incidence_split_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_cousin_from_fibres_v4
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_joint_incidence_split_v4 : T_7_1_joint_incidence_split_v4 := S_7_1_joint_incidence_split_v4_v1 C_7_1_cousin_from_fibres_v4
+
+end ProjectiveTwistorEinsteinGerms.Cards

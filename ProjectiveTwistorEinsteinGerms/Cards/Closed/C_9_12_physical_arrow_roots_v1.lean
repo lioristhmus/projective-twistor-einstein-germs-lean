@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_physical_arrow_roots_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2c_all_designated_physical_hom_parents_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_physical_arrow_roots_v1 : T_9_12_physical_arrow_roots_v1 := S_9_12_physical_arrow_roots_v1_v1 C_h_4c2c_all_designated_physical_hom_parents_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

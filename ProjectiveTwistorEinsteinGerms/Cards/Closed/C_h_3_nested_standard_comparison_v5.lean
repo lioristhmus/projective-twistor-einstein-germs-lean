@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_nested_standard_comparison_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_refined_root_descent_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2b1_faithfulness_and_biholo_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4b2a_linear_and_sheaf_mod_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_5_finite_analytic_jets_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_nested_standard_comparison_v5 : T_h_3_nested_standard_comparison_v5 := S_h_3_nested_standard_comparison_v5_v1 C_h_3_refined_root_descent_v5 C_h_4c2b1_faithfulness_and_biholo_v1 C_h_4b2a_linear_and_sheaf_mod_v1 C_h_5_finite_analytic_jets_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_sky_contact_line_arbitrary_cover_h1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_p1_one_cousin_local
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_p1_one_refined_section_zero
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_p1_one_cousin_normalized
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_sky_contact_line_arbitrary_cover_h1 : T_4_2_sky_contact_line_arbitrary_cover_h1 := S_4_2_sky_contact_line_arbitrary_cover_h1_v1 C_4_2_sky_p1_one_cousin_local C_4_2_sky_p1_one_refined_section_zero C_4_2_sky_p1_one_cousin_normalized
+
+end ProjectiveTwistorEinsteinGerms.Cards

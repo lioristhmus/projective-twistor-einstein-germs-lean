@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_fixed_three_edge_leading_and_parent_helpers_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_shared_central_edge_constant_leading_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_fixed_three_edge_leading_and_parent_helpers_v1 : T_h_3_fixed_three_edge_leading_and_parent_helpers_v1 := S_h_3_fixed_three_edge_leading_and_parent_helpers_v1_v1 C_h_3_shared_central_edge_constant_leading_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_quantization_rechoice_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_12_gauged_edge_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_12_pointed_return_windows_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2d_joint_conic_rectangle_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_5_finite_analytic_jets_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_quantization_rechoice_v1 : T_9_12_quantization_rechoice_v1 := S_9_12_quantization_rechoice_v1_v1 C_9_12_gauged_edge_v1 C_9_12_pointed_return_windows_v1 C_h_4c2d_joint_conic_rectangle_v1 C_h_5_finite_analytic_jets_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

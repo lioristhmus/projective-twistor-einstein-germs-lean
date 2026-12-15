@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_4_fibrewise_cochain_forms_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_4_fibre_chart_forms_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_second_spin_germ_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_cousin_from_fibres_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_selected_normal_frame_germ_v4
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_4_fibrewise_cochain_forms_v5 : T_7_4_fibrewise_cochain_forms_v5 := S_7_4_fibrewise_cochain_forms_v5_v1 C_7_4_fibre_chart_forms_v5 C_7_1_second_spin_germ_v4 C_7_1_cousin_from_fibres_v4 C_7_1_selected_normal_frame_germ_v4
+
+end ProjectiveTwistorEinsteinGerms.Cards

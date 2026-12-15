@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_framed_connection_curvature_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_framed_connection_curvature : T_7_1_framed_connection_curvature := S_7_1_framed_connection_curvature_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

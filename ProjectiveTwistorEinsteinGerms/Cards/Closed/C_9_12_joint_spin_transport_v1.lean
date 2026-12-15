@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_joint_spin_transport_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_linear_ode_star
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_3_spin_transport_and_lift_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_joint_spin_transport_v1 : T_9_12_joint_spin_transport_v1 := S_9_12_joint_spin_transport_v1_v1 C_holo_linear_ode_star C_holo_osgood C_8_3_spin_transport_and_lift_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

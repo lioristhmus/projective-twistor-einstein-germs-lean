@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_incidence_quotient_contour_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_cousin_p1_coboundary_contour_zero
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_incidence_quotient_contour_v4 : T_7_1_incidence_quotient_contour_v4 := S_7_1_incidence_quotient_contour_v4_v1 C_cousin_p1_coboundary_contour_zero
+
+end ProjectiveTwistorEinsteinGerms.Cards

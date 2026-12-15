@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c2d_lorentz_hit_symmetry_and_readout_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_implicit
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_geodesic_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_segre_frame
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_4_conj_holomorphic
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c2d_lorentz_hit_symmetry_and_readout_v1 : T_h_4c2d_lorentz_hit_symmetry_and_readout_v1 := S_h_4c2d_lorentz_hit_symmetry_and_readout_v1_v1 C_4_2_hit_unique C_4_2_hit_estimates C_4_2_hit_implicit C_4_2_geodesic_unique C_4_3_sky_segre_frame C_8_4_conj_holomorphic
+
+end ProjectiveTwistorEinsteinGerms.Cards

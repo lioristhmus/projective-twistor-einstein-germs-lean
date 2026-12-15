@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_d_1_artin_chart_augmentation_kernel_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_d_1_small_extension_chart_coefficients_type_zero
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_d_1_artin_chart_augmentation_kernel : T_d_1_artin_chart_augmentation_kernel := S_d_1_artin_chart_augmentation_kernel_v1 C_d_1_small_extension_chart_coefficients_type_zero
+
+end ProjectiveTwistorEinsteinGerms.Cards

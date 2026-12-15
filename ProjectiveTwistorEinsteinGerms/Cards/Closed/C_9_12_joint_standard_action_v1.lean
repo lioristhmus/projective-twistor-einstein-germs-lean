@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_joint_standard_action_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4b2a_linear_and_sheaf_mod_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4b2b1_norm_gen_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_1_family_act_uniform_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_5_finite_analytic_jets_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_joint_standard_action_v1 : T_9_12_joint_standard_action_v1 := S_9_12_joint_standard_action_v1_v1 C_h_4b2a_linear_and_sheaf_mod_v1 C_h_4b2b1_norm_gen_v1 C_g_1_family_act_uniform_v1 C_h_5_finite_analytic_jets_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

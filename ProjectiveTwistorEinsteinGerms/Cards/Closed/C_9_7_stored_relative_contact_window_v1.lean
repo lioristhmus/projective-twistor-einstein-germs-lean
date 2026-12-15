@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_stored_relative_contact_window_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_7_stored_common_overlap_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_7_stored_uniform_zero_phase_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_cocycle
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_stored_relative_contact_window_v1 : T_9_7_stored_relative_contact_window_v1 := S_9_7_stored_relative_contact_window_v1_v1 C_9_7_stored_common_overlap_v1 C_9_7_stored_uniform_zero_phase_v1 C_5_flat_charts_cocycle
+
+end ProjectiveTwistorEinsteinGerms.Cards

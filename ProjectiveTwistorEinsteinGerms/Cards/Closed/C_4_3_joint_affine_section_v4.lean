@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_joint_affine_section_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_frame_const
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_affine_coeff_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_analytic_linear_observation_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_joint_affine_section_v4 : T_4_3_joint_affine_section_v4 := S_4_3_joint_affine_section_v4_v1 C_4_3_sky_frame_const C_4_3_affine_coeff_unique C_4_3_analytic_linear_observation_v4 C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

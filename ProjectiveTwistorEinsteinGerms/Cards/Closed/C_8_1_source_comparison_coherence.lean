@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_1_source_comparison_coherence_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_1_source_comparison_coherence : T_8_1_source_comparison_coherence := S_8_1_source_comparison_coherence_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

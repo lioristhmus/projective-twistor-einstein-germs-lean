@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_1_common_affine_torsor_from_fibre_germs_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_1_uniform_calibrated_contact_atlas_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_7_stored_central_sky_core_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_1_common_affine_torsor_from_fibre_germs_v1 : T_h_1_common_affine_torsor_from_fibre_germs_v1 := S_h_1_common_affine_torsor_from_fibre_germs_v1_v1 C_h_1_uniform_calibrated_contact_atlas_v1 C_9_7_stored_central_sky_core_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

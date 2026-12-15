@@ -1,0 +1,19 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_raw_ray_evaluation_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_open_presentation
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_matrix_extension_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_common_spin_buffer_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_coord_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_frame_const
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_glue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_O00
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_raw_ray_evaluation_v6 : T_4_3_raw_ray_evaluation_v6 := S_4_3_raw_ray_evaluation_v6_v1 C_holo_osgood C_4_2_sky_open_presentation C_4_3_sky_matrix_extension_v4 C_4_2_common_spin_buffer_v4 C_4_3_sky_coord_chart C_4_3_sky_frame_const C_4_3_sky_glue C_p1p1_section_O00
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,18 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_b_ray_object_exists_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_canonical
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_incidence_core
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_bundle_core
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_normal_core
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_frame_core
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_twist_section
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_rulings
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_b_ray_object_exists : T_4_2_b_ray_object_exists := S_4_2_b_ray_object_exists_v1 C_4_2_ray_canonical C_4_2_sky_incidence_core C_4_2_tractor_bundle_core C_4_2_tractor_normal_core C_4_2_ray_frame_core C_4_2_ray_twist_section C_4_2_ray_rulings
+
+end ProjectiveTwistorEinsteinGerms.Cards

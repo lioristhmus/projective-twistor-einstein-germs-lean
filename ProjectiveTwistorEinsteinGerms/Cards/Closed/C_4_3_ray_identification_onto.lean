@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_ray_identification_onto_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_nearby_enriched_ray_cover
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_restrict_comparison_to_patches
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_glue_ray_bundle_comparison
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_ray_identification_onto : T_4_3_ray_identification_onto := S_4_3_ray_identification_onto_v1 C_4_3_nearby_enriched_ray_cover C_4_3_restrict_comparison_to_patches C_4_3_glue_ray_bundle_comparison
+
+end ProjectiveTwistorEinsteinGerms.Cards

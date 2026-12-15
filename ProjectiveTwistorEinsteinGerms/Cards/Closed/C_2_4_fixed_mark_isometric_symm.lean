@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_2_4_fixed_mark_isometric_symm_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_record_fixed_mark_invariant
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_cartan_realization_einstein_germ
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_2_4_fixed_mark_isometric_symm : T_2_4_fixed_mark_isometric_symm := S_2_4_fixed_mark_isometric_symm_v1 C_4_1_record_fixed_mark_invariant C_4_1_cartan_realization_einstein_germ
+
+end ProjectiveTwistorEinsteinGerms.Cards

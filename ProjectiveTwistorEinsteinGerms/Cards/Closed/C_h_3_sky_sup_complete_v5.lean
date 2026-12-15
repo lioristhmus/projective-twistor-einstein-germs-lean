@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_sky_sup_complete_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_fderiv_cauchy_bound
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_sky_sup_complete_v5 : T_h_3_sky_sup_complete_v5 := S_h_3_sky_sup_complete_v5_v1 C_holo_fderiv_cauchy_bound
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_common_ray_return_at_one_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_12_selected_operator_to_family_fibre_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_2_4_generated_ray_at_one_bridge_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_common_ray_return_at_one_v1 : T_9_12_common_ray_return_at_one_v1 := S_9_12_common_ray_return_at_one_v1_v1 C_9_12_selected_operator_to_family_fibre_v1 C_2_4_generated_ray_at_one_bridge_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

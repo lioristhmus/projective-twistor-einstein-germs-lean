@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4_contact_chart_pair_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_12_darboux_inverse_edge_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_12_coordinate_to_family_transport_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2d_lorentz_family_sky_ball_and_symplect_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4_contact_chart_pair_v6 : T_h_4_contact_chart_pair_v6 := S_h_4_contact_chart_pair_v6_v1 C_9_12_darboux_inverse_edge_v1 C_9_12_coordinate_to_family_transport_v1 C_h_4c2d_lorentz_family_sky_ball_and_symplect_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

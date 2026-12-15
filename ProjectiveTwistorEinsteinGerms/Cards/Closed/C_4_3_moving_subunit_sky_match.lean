@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_moving_subunit_sky_match_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_flow_reparam
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_canonical_subunit_hit_transport
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_moving_subunit_sky_match : T_4_3_moving_subunit_sky_match := S_4_3_moving_subunit_sky_match_v1 C_4_2_flow_reparam C_4_3_canonical_subunit_hit_transport
+
+end ProjectiveTwistorEinsteinGerms.Cards

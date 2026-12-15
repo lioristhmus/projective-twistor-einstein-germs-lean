@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c2c_independent_actual_overlap_units_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2a_local_quant_and_unitary_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_7_contact_lift_liouville_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_5a_physical_triple_liouville_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c2c_independent_actual_overlap_units_v1 : T_h_4c2c_independent_actual_overlap_units_v1 := S_h_4c2c_independent_actual_overlap_units_v1_v1 C_h_4c2a_local_quant_and_unitary_v1 C_9_7_contact_lift_liouville_v1 C_g_5a_physical_triple_liouville_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

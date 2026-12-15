@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_1_angular_straightening_windows_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_1_joint_planar_sky_straightening_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_1_angular_straightening_windows_v1 : T_h_1_angular_straightening_windows_v1 := S_h_1_angular_straightening_windows_v1_v1 C_h_1_joint_planar_sky_straightening_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

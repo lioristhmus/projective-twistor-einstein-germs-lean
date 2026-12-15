@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_2_alpha_quotient_ordinary_swapped_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_2_positive_record_zero_positive_weyl_vanishes
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_2_swap_transport
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_2_alpha_quotient_ordinary_core
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_2_alpha_quotient_ordinary_swapped : T_7_2_alpha_quotient_ordinary_swapped := S_7_2_alpha_quotient_ordinary_swapped_v1 C_7_2_positive_record_zero_positive_weyl_vanishes C_7_2_swap_transport C_7_2_alpha_quotient_ordinary_core
+
+end ProjectiveTwistorEinsteinGerms.Cards

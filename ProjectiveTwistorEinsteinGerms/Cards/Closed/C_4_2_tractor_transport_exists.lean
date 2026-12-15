@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_tractor_transport_exists_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_linear
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_linear_ode_star
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_tractor_transport_exists : T_4_2_tractor_transport_exists := S_4_2_tractor_transport_exists_v1 C_4_2_tractor_linear C_holo_linear_ode_star
+
+end ProjectiveTwistorEinsteinGerms.Cards

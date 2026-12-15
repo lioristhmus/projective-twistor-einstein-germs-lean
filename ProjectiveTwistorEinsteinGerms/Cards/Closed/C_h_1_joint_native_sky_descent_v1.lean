@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_1_joint_native_sky_descent_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_1_uniform_native_sky_buffers_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_1_joint_native_sky_descent_v1 : T_h_1_joint_native_sky_descent_v1 := S_h_1_joint_native_sky_descent_v1_v1 C_h_1_uniform_native_sky_buffers_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

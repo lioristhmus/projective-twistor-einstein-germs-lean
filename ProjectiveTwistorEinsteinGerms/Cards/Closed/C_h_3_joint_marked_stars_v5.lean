@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_joint_marked_stars_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_initial_at_every_parameter_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_original_closed_stars_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_whole_sky_stars_v5
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_joint_marked_stars_v5 : T_h_3_joint_marked_stars_v5 := S_h_3_joint_marked_stars_v5_v1 C_h_3_initial_at_every_parameter_v5 C_h_3_original_closed_stars_v5 C_h_3_whole_sky_stars_v5
+
+end ProjectiveTwistorEinsteinGerms.Cards

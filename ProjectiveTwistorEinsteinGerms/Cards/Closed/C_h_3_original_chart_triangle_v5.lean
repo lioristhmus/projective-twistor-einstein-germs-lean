@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_original_chart_triangle_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_native_open_embedding_v5
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_original_chart_triangle_v5 : T_h_3_original_chart_triangle_v5 := S_h_3_original_chart_triangle_v5_v1 C_h_3_native_open_embedding_v5
+
+end ProjectiveTwistorEinsteinGerms.Cards

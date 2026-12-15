@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_affine_plaque_source_lift_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_incidence_plaque_canonical_flow
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_affine_plaque_source_lift : T_4_3_affine_plaque_source_lift := S_4_3_affine_plaque_source_lift_v1 C_4_3_incidence_plaque_canonical_flow
+
+end ProjectiveTwistorEinsteinGerms.Cards

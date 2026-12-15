@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4_angular_affine_germ_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_affine_continuation_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_atlas_same_trans
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_atlas_same_symm
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4_angular_affine_germ_v6 : T_h_4_angular_affine_germ_v6 := S_h_4_angular_affine_germ_v6_v1 C_h_4_affine_continuation_v6 C_holo_atlas_same_trans C_holo_atlas_same_symm
+
+end ProjectiveTwistorEinsteinGerms.Cards

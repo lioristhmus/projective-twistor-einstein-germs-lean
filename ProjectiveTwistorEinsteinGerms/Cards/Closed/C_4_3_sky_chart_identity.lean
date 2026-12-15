@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_sky_chart_identity_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_atlas_separation
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_sky_chart_identity : T_4_3_sky_chart_identity := S_4_3_sky_chart_identity_v1 C_4_3_atlas_separation
+
+end ProjectiveTwistorEinsteinGerms.Cards

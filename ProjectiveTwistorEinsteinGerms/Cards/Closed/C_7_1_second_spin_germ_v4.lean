@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_second_spin_germ_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_d_1_marked_density_frame_comparison
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_second_spin_germ_v4 : T_7_1_second_spin_germ_v4 := S_7_1_second_spin_germ_v4_v1 C_d_1_marked_density_frame_comparison
+
+end ProjectiveTwistorEinsteinGerms.Cards

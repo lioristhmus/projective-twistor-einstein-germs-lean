@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_fiber_velocity_inverse_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_velocity_coordinates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_kodaira_jet
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_fiber_velocity_inverse : T_4_3_fiber_velocity_inverse := S_4_3_fiber_velocity_inverse_v1 C_4_3_sky_velocity_coordinates C_4_3_kodaira_jet
+
+end ProjectiveTwistorEinsteinGerms.Cards

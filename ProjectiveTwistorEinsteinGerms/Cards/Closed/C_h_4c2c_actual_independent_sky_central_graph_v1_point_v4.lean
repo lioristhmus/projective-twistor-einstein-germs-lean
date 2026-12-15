@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c2c_actual_independent_sky_central_graph_v1_point_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_incidence_straightening_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_compact_parameter_inverse
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c2c_actual_independent_sky_central_graph_v1_point_v4 : T_h_4c2c_actual_independent_sky_central_graph_v1_point_v4 := S_h_4c2c_actual_independent_sky_central_graph_v1_point_v4_v1 C_h_3_incidence_straightening_v4 C_6_3_compact_parameter_inverse
+
+end ProjectiveTwistorEinsteinGerms.Cards

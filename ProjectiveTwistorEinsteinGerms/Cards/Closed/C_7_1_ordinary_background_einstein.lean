@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_ordinary_background_einstein_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_physical_scale_exists
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_physical_scale_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_background_einstein_weyl
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_comparison_naturality_and_root_lift
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_ordinary_background_einstein : T_7_1_ordinary_background_einstein := S_7_1_ordinary_background_einstein_v1 C_7_1_physical_scale_exists C_7_1_physical_scale_unique C_7_1_background_einstein_weyl C_7_1_comparison_naturality_and_root_lift
+
+end ProjectiveTwistorEinsteinGerms.Cards

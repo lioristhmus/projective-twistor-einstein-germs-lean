@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_hit_atlas_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_geodesic_hit_data
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_atlas_core
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_hit_atlas : T_4_2_hit_atlas := S_4_2_hit_atlas_v1 C_4_2_geodesic_hit_data C_4_2_hit_unique C_4_2_hit_atlas_core
+
+end ProjectiveTwistorEinsteinGerms.Cards

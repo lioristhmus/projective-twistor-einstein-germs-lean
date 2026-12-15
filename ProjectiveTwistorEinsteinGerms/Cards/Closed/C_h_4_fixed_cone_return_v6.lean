@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4_fixed_cone_return_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_realized_module_coordinate_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_quadric_cover_v5
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4_fixed_cone_return_v6 : T_h_4_fixed_cone_return_v6 := S_h_4_fixed_cone_return_v6_v1 C_h_3_realized_module_coordinate_v5 C_h_3_quadric_cover_v5
+
+end ProjectiveTwistorEinsteinGerms.Cards

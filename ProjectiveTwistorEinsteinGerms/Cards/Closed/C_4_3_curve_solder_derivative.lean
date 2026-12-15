@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_curve_solder_derivative_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_ray_theta_linear
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_curve_solder_derivative : T_4_3_curve_solder_derivative := S_4_3_curve_solder_derivative_v1 C_4_3_ray_theta_linear
+
+end ProjectiveTwistorEinsteinGerms.Cards

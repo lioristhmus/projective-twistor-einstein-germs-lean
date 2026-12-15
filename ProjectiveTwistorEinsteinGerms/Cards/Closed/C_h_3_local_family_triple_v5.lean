@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_local_family_triple_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4b2a_linear_and_sheaf_mod_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_3_moving_modules_and_framing_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_local_family_triple_v5 : T_h_3_local_family_triple_v5 := S_h_3_local_family_triple_v5_v1 C_h_4b2a_linear_and_sheaf_mod_v1 C_g_1_local_model_v1 C_g_3_moving_modules_and_framing_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

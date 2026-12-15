@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_normalized_jacobi_ode_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_linear_ode_star
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_normalized_jacobi_ode : T_5_3_normalized_jacobi_ode := S_5_3_normalized_jacobi_ode_v1 C_holo_linear_ode_star
+
+end ProjectiveTwistorEinsteinGerms.Cards

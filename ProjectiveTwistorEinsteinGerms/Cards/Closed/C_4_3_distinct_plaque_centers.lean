@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_distinct_plaque_centers_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_atlas_separation
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_distinct_plaque_centers : T_4_3_distinct_plaque_centers := S_4_3_distinct_plaque_centers_v1 C_4_3_atlas_separation
+
+end ProjectiveTwistorEinsteinGerms.Cards

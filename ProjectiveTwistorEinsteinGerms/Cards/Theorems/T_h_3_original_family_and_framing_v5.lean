@@ -1,0 +1,886 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_h_4c2b_prepared_h2_generators_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_h_4c2b_recenter_retained_source_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_h_1_bounded_independent_family_relative_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_h_3_single_simple_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_9_12_generated_projective_return_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_h_1_relative_contact_sky_coordinates_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_h_5_finite_analytic_jets_v1
+public import Mathlib.Topology.Algebra.Module.FiniteDimension
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_h_3_origin_algebra_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_h_4c2c_fixed_slice_designated_root_gluing_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_h_4c2c_chosen_chart_restriction_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_h_4c2c_operator_overlap_units_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_h_4c2c_fixed_roundtrip_inner_units_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_h_4_op_equivalence_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_h_3_point_operator_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_g_5_physical_op_lifts_v1
+public import Mathlib.LinearAlgebra.FiniteDimensional.Defs
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_h_4c2b_hom_original_moving_presentations_v1
+
+@[expose] public section
+noncomputable section
+set_option autoImplicit false
+set_option maxHeartbeats 4900000
+set_option maxRecDepth 8000
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+open FixedTangent PlaneWaves CoordinateFields Amplitude Filter Metric Set
+open scoped Topology BigOperators Matrix
+
+/-- Relative H.3 with one embedded classifier. In the unmarked-parameter
+construction the same derived support can be read in the original geometric
+root and the original operator algebra, before passing to a generated
+representative. The conditioned inputs in Descent are local presentations:
+the actual square identifications, operator estimates on their domains,
+and straightening charts. There is no assumption of moving module maps.
+The framed comparison is on common standard charts on the chosen cover. -/
+def T_h_3_original_family_and_framing_v5 : Prop :=
+  ∀ {P : GenerationPresentation} (src : TracedRootedClockSkySource P),
+    let pick := tracedRootedSourceSelection src
+    (∀ {k : ℕ} (a : GenerationInput k) (ha : IsGenerationInput a),
+      HasSameRootedOriginalUnit P pick a ha) →
+    HasGeneratedProjectiveReturnV4 src →
+  let Extension := fun {B ι : Type} [NormedAddCommGroup B] [NormedSpace ℂ B] [FiniteDimensional ℂ B]
+      (Ω K : Set B) (V : Set (B × MPt)) (L : B → ℂ)
+      (O : B → IndependentOperatorTuple ι) (marks : Set B) =>
+      ∃ (k : ℕ) (e : GenerationParam k ≃L[ℂ] B) (W : Set B) (r : ℝ) (g₀ : B → MetricField)
+        (a : GenerationInput k),
+        IsOpen W ∧ K ⊆ W ∧ IsCompact (closure W) ∧ closure W ⊆ Ω ∧
+        0 < r ∧ W ×ˢ ball (0 : MPt) r ⊆ V ∧
+        (∀ i j, AnalyticOnNhd ℂ (fun p : B × MPt => g₀ p.1 p.2 i j) (W ×ˢ ball 0 r)) ∧
+        (∀ b ∈ W, CalibratedAffineRecovers (opToCalibratedAffine (O b)) (g₀ b) ∧
+          IsMarkedEinsteinGerm (L b) (g₀ b)) ∧
+        IsBoundedGenerationInput a ∧ a.retained = e ⁻¹' closure W ∧
+        (∀ b, a.label (e.symm b) = L b) ∧
+        (∀ b ∈ W, generationPlus (a.input (e.symm b)) = germPlusRecord (L b) (g₀ b) ∧
+          generationMinus (a.input (e.symm b)) = germMinusRecord (L b) (g₀ b)) ∧
+        ∃ (ha : IsGenerationInput a) (u : SameSourceAnalyticRequest P a)
+          (v : SameSourceOverlapRequest u.Tc) (W' : Set (GenerationParam k))
+          (Tin d : ℝ) (N m : ℕ) (γ : Type) (fin : Fintype γ)
+          (Δ : ConditionedDiagramData k Empty Empty Empty Empty)
+          (Y : GenerationParam k → ℂ → IndependentOperatorTuple (Fin N)),
+          letI := fin
+          let a₀ := {a with base := W'}
+          let sites := (a.retained ×ˢ closedBall (0 : ℂ) 1) ×ˢ ({0} : Set MPt)
+          1 < Tin ∧ 0 < d ∧ a.retained ⊆ W' ∧ IsGenerationInput a₀ ∧
+          IsConditionedFiniteDiagram a₀ Tin Δ ∧
+          ∃ H : H1BoundedIndependentFamilyRelativeV2 (α := γ) (β := Fin m)
+              a₀ Tin 1 Δ (fun p t => t * a.label p) Y sites,
+            IsH1SeparatedAtRetainedIncidenceV1Projective H ∧
+            H.base.pointCore = sites ∧
+            H.skyParent = (W' ×ˢ ball (0 : ℂ) Tin) ×ˢ ball (0 : MPt) d ∧
+            let Z := fun b => Y (e.symm b) 1
+            (∀ b ∈ W, ∀ x ∈ ball (0 : MPt) d,
+              OpIsLocallyStandardModuleAtV2 (Z b) x ∧ h4HasOrder0SymbolLawAt (Z b) x) ∧
+            ∃ (ρ : ℝ) (g₁ : B → MetricField), 0 < ρ ∧
+              (∀ i j, AnalyticOnNhd ℂ (fun p : B × MPt => g₁ p.1 p.2 i j) (W ×ˢ ball 0 ρ)) ∧
+              (∀ b ∈ W, IsIndependentOperatorObjectV2 (L b) (Z b) ∧
+                CalibratedAffineRecovers (opToCalibratedAffine (Z b)) (g₁ b) ∧
+                IsMarkedEinsteinGerm (L b) (g₁ b) ∧
+                germPlusRecord (L b) (g₁ b) = germPlusRecord (L b) (g₀ b) ∧
+                germMinusRecord (L b) (g₁ b) = germMinusRecord (L b) (g₀ b) ∧
+                ∃ hp : e.symm b ∈ pick.domain a ha u v,
+                  HasGeneratedFibreReturnV4 (L b) (pick.operator a ha u v (e.symm b) hp) (Z b) (g₁ b)) ∧
+              ∃ (s : Finset K) (U : K → Set B) (ε η lo hi : ℝ),
+                0 < ε ∧ 0 < η ∧ η ≤ ε ∧ 0 < lo ∧ lo ≤ hi ∧
+                (K ⊆ ⋃ t ∈ s, U t) ∧ ∀ t ∈ s, IsOpen (U t) ∧ t.val ∈ U t ∧
+                  IsCompact (closure (U t)) ∧ closure (U t) ⊆ W ∧
+                  ∃ F G : B × MPt → MPt,
+                    (∀ y ∈ closure (U t) ×ˢ closedBall (0 : MPt) ε,
+                      AnalyticAt ℂ F y ∧ AnalyticAt ℂ G y ∧
+                      G (y.1,F y) = y.2 ∧ F (y.1,G y) = y.2 ∧
+                      ∀ n, h5JetEq n y Prod.snd (fun z => G (z.1,F z)) ∧
+                        h5JetEq n y Prod.snd (fun z => F (z.1,G z))) ∧
+                    (∀ (V : Set B) (s : ℝ) (F' G' : B × MPt → MPt),
+                      IsOpen V → V ⊆ W → 0 < s →
+                      (∀ b ∈ V, IsFixedMarkIsometryVia (fun x => F' (b,x)) (g₀ b) (g₁ b)) →
+                      (∀ y ∈ V ×ˢ ball (0 : MPt) s, AnalyticAt ℂ F' y ∧ AnalyticAt ℂ G' y ∧
+                        G' (y.1, F' y) = y.2 ∧ F' (y.1, G' y) = y.2) →
+                      ∀ y ∈ (U t ∩ V) ×ˢ ball (0 : MPt) (min ε s),
+                        F y = F' y ∧ G y = G' y ∧
+                        F =ᶠ[𝓝 y] F' ∧ G =ᶠ[𝓝 y] G' ∧
+                        (∀ n, h5JetEq n y F F' ∧ h5JetEq n y G G') ∧
+                        ∀ (X : Type) [NormedAddCommGroup X] [NormedSpace ℂ X] [CompleteSpace X]
+                          (read : B × MPt → X),
+                          AnalyticAt ℂ (fun q : B × MPt => read (q.1,F q)) y →
+                          ∀ n, h5JetEq n y (fun q => read (q.1,F q)) (fun q => read (q.1,F' q))) ∧
+                    (∀ b ∈ closure (U t), ∀ x ∈ ball (0 : MPt) η,
+                      let A := H.base.rootAtlas
+                      let s : H1PassivePointV1 k := ((e.symm b,1),0)
+                      let t : H1PassivePointV1 k := ((e.symm b,1),F (b,x))
+                      let Zb := Z b
+                      t ∈ H.base.pointParent ∧ OpIsLocallyStandardModuleAtV2 Zb t.2 ∧
+                      ∀ l m (q : ℂ × ℂ), ∃ (c : γ) (u : H3ModQ),
+                        let i := A.index c
+                        let Z := (A.line c).frame
+                        (s,u) ∈ H.base.rootCore c ∧
+                        (Zb.modPatch i = (Y s.1.1 s.1.2).modPatch i) ∧
+                        P1P1Same l m q (Zb.modPatch i).1 (Zb.modPatch i).2 (u 0,u 1) ∧
+                        t ∈ A.X c ∧ u ∈ A.V c ∧ ((u 0,u 1),(1 : ℂ)) ∈ Zb.modDom t.2 i ∧
+                        opModPrincipal 0 (A.standard c t (H.base.localGenerator c t)) (u 0,u 1) 1 ≠ 0 ∧
+                        lo ≤ ‖Z.line (t,u) 1‖ ∧ ‖Z.line (t,u) 1‖ ≤ hi ∧
+                        lo ≤ ‖Z.relativeSquare (t,u)‖ ∧ ‖Z.relativeSquare (t,u)‖ ≤ hi ∧
+                        lo ≤ ‖Z.baseFrame t‖ ∧ ‖Z.baseFrame t‖ ≤ hi) ∧
+                    let ξ := fun p : B × MPt => ((e.symm p.1,(1 : ℂ)),F p)
+                    (∃ S : Set (B × MPt),
+                      IsOpen S ∧ S = U t ×ˢ ball (0 : MPt) η ∧
+                      MapsTo ξ S H.skyParent ∧
+                      (∀ p ∈ S, OpIsLocallyStandardModuleAtV2 (Z p.1) (F p)) ∧
+                      AnalyticOnNhd ℂ (fun p => (Z p.1).coneFrame (F p)) S ∧
+                      ∃ R : H1SlitProjectiveCalibrationAtlasV1 (α := γ)
+                          (fun p : B × MPt => Z p.1) F (fun p i q => p ∈ S ∧ (ξ p,q) ∈ H.base.labelledCore i),
+                        R.flat = H.base.rootAtlas.flat ∘ ξ ∧
+                        ∀ c, R.index c = H.base.rootAtlas.index c ∧
+                          R.X c = S ∩ ξ ⁻¹' H.base.rootAtlas.X c ∧ R.V c = H.base.rootAtlas.V c ∧
+                          (∀ p, R.standard c p = H.base.rootAtlas.standard c (ξ p)) ∧
+                          (∀ p q, (R.line c).frame.line (p,q) = (H.base.rootAtlas.line c).frame.line (ξ p,q)) ∧
+                          (∀ p q, (R.line c).frame.relativeSquare (p,q) =
+                            (H.base.rootAtlas.line c).frame.relativeSquare (ξ p,q)) ∧
+                          (∀ p, (R.line c).frame.baseFrame p = (H.base.rootAtlas.line c).frame.baseFrame (ξ p)) ∧
+                          (∀ p ∈ R.X c, ∀ q ∈ R.V c,
+                            opModPrincipal 0 (R.standard c p (H.base.localGenerator c (ξ p))) (q 0,q 1) 1 ≠ 0) ∧
+                          h4JointModuleFamilyV1 (R.X c) (R.V c) 0
+                            (fun p => R.standard c p (H.base.localGenerator c (ξ p))) ∧
+                          AnalyticOnNhd ℂ (fun p : (B × MPt) × H3ModQ =>
+                            (Z p.1.1).skyFrame (F p.1) (R.index c) (p.2 0,p.2 1)) (R.X c ×ˢ R.V c) ∧
+                          ∀ j : Fin 5, AnalyticOnNhd ℂ (fun p : (B × MPt) × H3ModQ =>
+                            h1CoordSymbolActionReadV2 H.base c j (ξ p.1,p.2)) (R.X c ×ˢ R.V c)) ∧
+                    ∀ b ∈ closure (U t),
+                      let O1 := O b
+                      let O2 := Z b
+                      let C := opToCalibratedAffine O1
+                      let D := opToCalibratedAffine O2
+                      let Lam := L b
+                      IsFixedMarkIsometryVia (fun x => F (b,x)) (g₀ b) (g₁ b) ∧
+                      ∃ (h : CalibratedAffineHom ι (Fin N)) (g : CalibratedAffineHom (Fin N) ι)
+                        (R : H4OriginalRootAtEndpointV1 (α := γ) O2 0),
+                        h4EndpointKeepsRootAtlasV1 H.base.rootAtlas ((e.symm b, 1), 0) R ∧
+                        IsCalibratedAffineComparison C D h ∧ IsCalibratedAffineComparison D C g ∧
+                        h.base =ᶠ[𝓝 (0 : MPt)] (fun x => F (b,x)) ∧
+                        g.base =ᶠ[𝓝 (0 : MPt)] (fun x => G (b,x)) ∧
+                        (g.base ∘ h.base) =ᶠ[𝓝 (0 : MPt)] id ∧ (h.base ∘ g.base) =ᶠ[𝓝 (0 : MPt)] id ∧
+                        (
+                          let Y := h4ReindexPointV1 O2 (fun x => F (b,x))
+                          let D' := opToCalibratedAffine Y
+                          let h' := {h with base := id}
+                          let g' := {g with base := id}
+                          IsIndependentOperatorObjectV2 Lam Y ∧
+                          IsCalibratedAffineComparison C D' h' ∧ IsCalibratedAffineComparison D' C g' ∧
+                          CalibratedAffineComparisonGermEq C C (h4CompAffHom D' h' g') (idCalibratedAffineHom C) ∧
+                          CalibratedAffineComparisonGermEq D' D' (h4CompAffHom C g' h') (idCalibratedAffineHom D') ∧
+                          h4ReindexPointV1 Y (fun _ => 0) = h4ReindexPointV1 O2 (fun _ => 0) ∧
+                          (∀ x, h4ReindexPointV1 Y (fun _ => x) = h4ReindexPointV1 O2 (fun _ => F (b,x))) ∧
+                          ∀ x, Y.Q x = O2.Q (F (b,x)) ∧ Y.tau x = O2.tau (F (b,x)) ∧
+                            Y.modDom x = O2.modDom (F (b,x)) ∧ Y.modAct x = O2.modAct (F (b,x)) ∧
+                            Y.tauMod x = O2.tauMod (F (b,x)) ∧
+                            (∀ i j, Y.rootTrans i j x = O2.rootTrans i j (F (b,x)) ∧
+                              Y.rootSquareId i j x = O2.rootSquareId i j (F (b,x)) ∧
+                              Y.baseCanonFactor i j x = O2.baseCanonFactor i j (F (b,x)) ∧
+                              Y.totalCanonCocycle i j x = O2.totalCanonCocycle i j (F (b,x))) ∧
+                            Y.coneLocSys x = O2.coneLocSys (F (b,x)) ∧ Y.coneFrame x = O2.coneFrame (F (b,x)) ∧
+                            Y.skyFrame x = O2.skyFrame (F (b,x)) ∧
+                            (OpIsLocallyStandardModuleAtV2 Y x ↔ OpIsLocallyStandardModuleAtV2 O2 (F (b,x)))) ∧
+                        let rt := fun (_ : MPt) (i : Fin N) (q : H3ModQ) =>
+                          (∃ a, (id : Fin N → Fin N) a = i) ∧ ((q 0,q 1),(1 : ℂ)) ∈ O2.modDom 0 i
+                        ∃ Ct : H1SlitProjectiveCalibrationAtlasV1 (α := Fin N × γ)
+                            (fun _ : MPt => O2) (fun _ => (0 : MPt)) rt,
+                          h4RootSliceStandardAtV1 Ct ∧ (∀ s, Ct.flat s = R.atlas.flat 0) ∧
+                          (∀ i b, Ct.index (i,b) = i) ∧
+                          Ct.flat 0 ((false,false),false) f1CalibratedConePt = O2.coneFrame 0 ∧
+                          ∀ _ : b ∈ marks,
+                          ∀ {α : Type} [Fintype α] {rs : MPt → ι → H3ModQ → Prop}
+                             (Cs : H1SlitProjectiveCalibrationAtlasV1 (α := α) (fun _ => O1) (fun _ => (0 : MPt)) rs),
+                             h4RootSliceStandardAtV1 Cs →
+                             (∀ i (q : ℂ × ℂ), (q,(1 : ℂ)) ∈ O1.modDom 0 i → rs 0 i ![q.1,q.2]) →
+                             Cs.flat 0 ((false,false),false) f1CalibratedConePt = O1.coneFrame 0 →
+                           ∃ (m n : ℕ) (ref1 : Fin m → ι) (ref2 : Fin n → (Fin N))
+                             (U1 : Fin m → Set P9Pt) (U2 : Fin n → Set P9Pt)
+                             (R1 : H3OriginRefinementV4 Lam O1 ref1 U1) (R2 : H3OriginRefinementV4 Lam O2 ref2 U2)
+                             (hTo : CalibratedAffineHom (Fin m) (Fin n)) (hFrom : CalibratedAffineHom (Fin n) (Fin m))
+                             (kTo : Fin m → Fin n → F1ZSym → F1ZSym) (kFrom : Fin n → Fin m → F1ZSym → F1ZSym)
+                             (TTo : Fin m → Fin m → Fin n → Fin n → F1ZSym)
+                             (TFrom : Fin n → Fin n → Fin m → Fin m → F1ZSym),
+                             let C' := opToCalibratedAffine R1.object
+                             let D' := opToCalibratedAffine R2.object
+                             IsOpFiniteRefinementV2 O1 R1.object ref1 ∧ IsOpFiniteRefinementV2 O2 R2.object ref2 ∧
+                             h4c2cIsQuantizedOperatorArrow R1.object R2.object 1 (fun _ => 1) id id hTo 1 kTo ∧
+                             h4c2cIsQuantizedOperatorArrow R2.object R1.object 1 (fun _ => 1) id id hFrom 1 kFrom ∧
+                             h4c2cHasOperatorOverlapUnits R1.object R2.object hTo kTo TTo ∧
+                             h4c2cHasOperatorOverlapUnits R2.object R1.object hFrom kFrom TFrom ∧
+                             hTo.base = h.base ∧ hFrom.base = g.base ∧
+                             CalibratedAffinePhysicalArrowGermEq C' D' (hTo, 1)
+                               (h4CompAffHom D (h4CompAffHom C R1.fromHom h) R2.toHom, 1) ∧
+                             CalibratedAffinePhysicalArrowGermEq D' C' (hFrom, 1)
+                               (h4CompAffHom C (h4CompAffHom D R2.fromHom g) R1.toHom, 1) ∧
+                             CalibratedAffineComparisonGermEq C' C'
+                               (h4CompAffHom D' hTo hFrom) (idCalibratedAffineHom C') ∧
+                             CalibratedAffineComparisonGermEq D' D'
+                               (h4CompAffHom C' hFrom hTo) (idCalibratedAffineHom D') ∧
+                             ∃ (hTo0 : hTo.base 0 = 0) (hFrom0 : hFrom.base 0 = 0)
+                               (α' β' : Type) (fa : Fintype α') (fb : Fintype β'),
+                               letI := fa
+                               letI := fb
+                               let retain1 := fun (_ : MPt) a (q : H3ModQ) => ((q 0,q 1),(1 : ℂ)) ∈ R1.object.modDom 0 a
+                               let retain2 := fun (_ : MPt) a (q : H3ModQ) => ((q 0,q 1),(1 : ℂ)) ∈ R2.object.modDom 0 a
+                               ∃ (N1 : H1SlitProjectiveCalibrationAtlasV1 (α := α') (fun _ => R1.object) (fun _ => (0 : MPt)) retain1)
+                                 (N2 : H1SlitProjectiveCalibrationAtlasV1 (α := β') (fun _ => R2.object) (fun _ => (0 : MPt)) retain2)
+                                 (old1 : α' → α) (old2 : β' → (Fin N × γ)),
+                                 let Cto : H1SlitProjectiveCalibrationAtlasV1 (α := β') (fun _ => R2.object) (fun _ => hTo.base 0) retain2 :=
+                                   hTo0.symm ▸ N2
+                                 let Cfrom : H1SlitProjectiveCalibrationAtlasV1 (α := α') (fun _ => R1.object) (fun _ => hFrom.base 0) retain1 :=
+                                   hFrom0.symm ▸ N1
+                                 (∀ a, Cs.index (old1 a) = ref1 (N1.index a)) ∧
+                                 (∀ a, Ct.index (old2 a) = ref2 (N2.index a)) ∧
+                                 (∀ a s q, (N1.line a).frame.line (s,q) = (Cs.line (old1 a)).frame.line (0,q)) ∧
+                                 (∀ a s q, (N2.line a).frame.line (s,q) = (Ct.line (old2 a)).frame.line (0,q)) ∧
+                                 (∀ s, N1.flat s = Cs.flat 0) ∧ (∀ s, N2.flat s = Ct.flat 0) ∧
+                                 h4RootSliceStandardAtV1 N1 ∧ h4RootSliceStandardAtV1 N2 ∧
+                                 IsCalibratedAffineComparison C' D' hTo ∧ IsCalibratedAffineComparison D' C' hFrom ∧
+                                 h4HasSliceGluedModuleMapsV1 R1.object R2.object hTo kTo TTo N1 Cto ∧
+                                 h4HasSliceGluedModuleMapsV1 R2.object R1.object hFrom kFrom TFrom N2 Cfrom;
+  let Descent := fun {D ι : Type} [NormedAddCommGroup D] [NormedSpace ℂ D] [FiniteDimensional ℂ D]
+      (seed : RelativeContactSeed D ι) (Q : D × MPt → Bool → Bool → ℂ × ℂ → ι × (Fin 5 → ℂ)) =>
+    ∀ (α : Type) [Fintype α] (H : Set D)
+      (raw : D → IndependentOperatorTuple ι),
+      let O := fun b =>
+        let y := H.indicator id b
+        { raw y with
+          UY := seed.U y, OY := seed.O y, phiY := seed.phi y,
+          alphaY := seed.alpha y, cY := seed.c y, Q := fun x => Q (y,x) }
+      ∀ (R : ∀ b, H3GeometricRootV4 (O b))
+        (ref : α → ι) (X K : α → Set ((D × MPt) × H3ModQ)),
+      let same := fun b => (O b).UY = seed.U b ∧ (O b).OY = seed.O b ∧
+        (O b).phiY = seed.phi b ∧ (O b).alphaY = seed.alpha b ∧ (O b).cY = seed.c b ∧
+        (O b).Q = fun x => Q (b,x)
+      (∀ a, ∀ p ∈ X a, p.1.1 ∈ H) →
+      let square := fun a (p : (D × MPt) × H3ModQ) =>
+        (R p.1.1).squareCoord p.1.2 (ref a) (p.2 0, p.2 1)
+      let move := fun a b (μ : D × MPt) (q : H3ModQ) =>
+        let s := (O μ.1).modPatch (ref a)
+        let t := (O μ.1).modPatch (ref b)
+        let u := p1p1Coord s t (q 0, q 1)
+        (![u.1, u.2] : H3ModQ)
+      let root := fun a b (μ : D × MPt) (q : H3ModQ) =>
+        let A := O μ.1
+        let s := A.modPatch (ref a)
+        A.rootTrans (ref a) (ref b) μ.2 s.1 s.2 (q 0, q 1)
+      let edge := fun a b (p : (D × MPt) × H3ModQ) =>
+        ((p.2 0, p.2 1), (1 : ℂ)) ∈ opModDomOv (O p.1.1) p.1.2 (ref a) (ref b)
+      (∀ a, IsCompact (K a) ∧ K a ⊆ X a ∧ IsOpen (X a) ∧
+        AnalyticOnNhd ℂ (square a) (X a) ∧
+        ∀ p ∈ X a, p.1.2 ∈ (R p.1.1).base ∧
+          ((p.2 0, p.2 1), (1 : ℂ)) ∈ (O p.1.1).modDom p.1.2 (ref a)) →
+      (∀ a b, ∀ p ∈ X a, (p.1, move a b p.1 p.2) ∈ X b → edge a b p →
+        let A := O p.1.1
+        let s := A.modPatch (ref a)
+        let r₂ := A.rootSquareId (ref a) (ref b) p.1.2 s.1 s.2 (p.2 0, p.2 1)
+        AnalyticAt ℂ (fun y : (D × MPt) × H3ModQ => root a b y.1 y.2) p ∧
+        root a b p.1 p.2 ≠ 0 ∧ root a b p.1 p.2 ^ 2 = r₂ ∧
+        A.totalCanonCocycle (ref a) (ref b) p.1.2 s.1 s.2 (p.2 0, p.2 1) =
+          r₂ * A.baseCanonFactor (ref a) (ref b) p.1.2) →
+      ∃ δ : ℝ, 0 < δ ∧ ∃ S : ∀ a, Finset ↥(K a),
+      let β := Σ a, ↥(S a)
+      ∃ (Ω : β → Set (D × MPt)) (V : β → Set H3ModQ)
+        (g : β → (D × MPt) → H3ModQ → ℂ),
+        let U := fun i => Ω i ×ˢ V i
+        let χ := fun (i j : β) => move i.1 j.1
+        let value := fun (f : β → (D × MPt) → H3ModQ → ℂ) (i j : β) (μ : D × MPt) q =>
+          root i.1 j.1 μ q * f i μ q / f j μ (χ i j μ q)
+        let frame := fun (f : β → (D × MPt) → H3ModQ → ℂ) =>
+          ∀ i, AnalyticOnNhd ℂ (fun p : (D × MPt) × H3ModQ => f i p.1 p.2) (U i) ∧
+            ∀ p ∈ U i, f i p.1 p.2 ≠ 0 ∧ f i p.1 p.2 ^ 2 = square i.1 p
+        (∀ i, IsOpen (Ω i) ∧ IsOpen (V i) ∧ IsPreconnected (V i) ∧
+          i.2.val.val ∈ U i ∧ U i ⊆ X i.1) ∧
+        (∀ a, ∀ z ∈ K a, ∃ c : ↥(S a), closedBall z δ ⊆ U ⟨a,c⟩) ∧
+        frame g ∧
+        (∀ i j (W : Set ((D × MPt) × H3ModQ)), W ⊆ U i →
+          MapsTo (fun p => (p.1, χ i j p.1 p.2)) W (U j) →
+          (∀ p ∈ W, edge i.1 j.1 p) →
+          AnalyticOnNhd ℂ (fun p : (D × MPt) × H3ModQ => χ i j p.1 p.2) W →
+          AnalyticOnNhd ℂ (fun p : (D × MPt) × H3ModQ => value g i j p.1 p.2) W ∧
+          ∀ p ∈ W,
+            let μ := p.1
+            let q := p.2
+            let A := O μ.1
+            let a := ref i.1
+            let b := ref j.1
+            let s := A.modPatch a
+            value g i j μ q ≠ 0 ∧
+            value g i j μ q ^ 2 =
+              (fderiv ℂ (fun w => χ i j μ w 0) q ![1,0] * fderiv ℂ (fun w => χ i j μ w 1) q ![0,1] -
+               fderiv ℂ (fun w => χ i j μ w 0) q ![0,1] * fderiv ℂ (fun w => χ i j μ w 1) q ![1,0]) ∧
+            A.totalCanonCocycle a b μ.2 s.1 s.2 (q 0, q 1) * square i.1 p =
+              value g i j μ q ^ 2 * square j.1 (μ, χ i j μ q) * A.baseCanonFactor a b μ.2) ∧
+        (∀ f, frame f →
+          let ε := fun i (p : (D × MPt) × H3ModQ) => f i p.1 p.2 / g i p.1 p.2
+          (∀ i, AnalyticOnNhd ℂ (ε i) (U i) ∧ ∀ p ∈ U i, ε i p ^ 2 = 1) ∧
+          ∀ i j, ∀ p ∈ U i, (p.1, χ i j p.1 p.2) ∈ U j →
+            value f i j p.1 p.2 =
+              value g i j p.1 p.2 * ε i p / ε j (p.1, χ i j p.1 p.2)) ∧
+        (∀ a, ∀ p ∈ U a, same p.1.1) ∧
+        ∀ (I : Type) [Fintype I]
+          (lift lower : β → (D × MPt) → F1ZSym → F1ZSym)
+          (back : D → ι → ι → F1ZSym → F1ZSym)
+          (i k : I → β) (Ω : I → Set (D × MPt)) (Vs Vt : I → Set H3ModQ)
+          (zs ts zt tt : I → ℝ)
+          (Φ ΦInv : I → (D × MPt) → F1PhasePt → F1PhasePt)
+          (χInv : I → (D × MPt) → H3ModQ → H3ModQ) (scale : I → (D × MPt) → H3ModQ → ℂ)
+          (K : I → Set ((D × MPt) × H3ModQ)),
+          let ref := fun i : β => ref i.1
+          let send := fun a b (μ : D × MPt) P =>
+            lift a μ ((O μ.1).phiOp (ref a) (ref b) (lower b μ P))
+          let rev := fun a b (μ : D × MPt) P =>
+            lift b μ (back μ.1 (ref a) (ref b) (lower a μ P))
+          let move := fun a b (μ : D × MPt) (q : H3ModQ) =>
+            let s := (O μ.1).modPatch (ref a)
+            let t := (O μ.1).modPatch (ref b)
+            let u := p1p1Coord s t (q 0, q 1)
+            (![u.1, u.2] : H3ModQ)
+          let value := fun a b (μ : D × MPt) (q : H3ModQ) =>
+            let A := O μ.1
+            let s := A.modPatch (ref a)
+            A.rootTrans (ref a) (ref b) μ.2 s.1 s.2 (q 0, q 1) *
+              g a μ q / g b μ (move a b μ q)
+          let regular := fun (B : Set (D × MPt)) (U V : Set F1PhasePt) (m : ℤ)
+              (R φ L : (D × MPt) → F1ZSym → F1ZSym) =>
+            ∀ μ ∈ B, ∀ q ∈ V,
+            ∃ (A : Set (D × MPt)) (X Y W : Set F1PhasePt),
+              IsOpen A ∧ μ ∈ A ∧ A ⊆ B ∧ q ∈ W ∧ W ⊆ V ∧
+              (∀ Q, h2FamilyIsAnalytic m A U Q →
+                h2FamilyIsAnalytic m A X (fun p => R p (Q p))) ∧
+              (∀ Q, h2FamilyIsAnalytic m A X Q →
+                h2FamilyIsAnalytic m A Y (fun p => φ p (Q p))) ∧
+              (∀ Q, h2FamilyIsAnalytic m A Y Q →
+                h2FamilyIsAnalytic m A W (fun p => L p (Q p)))
+          let Old := fun (μ : D × MPt) =>
+            let Y := O μ.1
+            f1IsStructuredQuantization Y.UOp Y.OOp Y.O3Op Y.O4Op Y.phiOp Y.COp
+              (opClassicalSymbolMap Y.phiY Y.cY) ∧
+            (∀ i j, f1IsSheafLocalOpMap (Y.UOp j) (Y.OOp i j) (Y.phiOp i j)
+              (f1ContactSymplect (Y.phiY i j) (Y.cY i j))) ∧
+            (∀ i j k X Z,
+              IsOpen X → f1IsConic X → X ⊆ Y.UOp k →
+              IsOpen Z → f1IsConic Z → Z ⊆ Y.O3Op i j k →
+              MapsTo (f1ContactSymplect (Y.phiY i k) (Y.cY i k)) Z X →
+              ∀ m P, f1ZIsAnalytic m X P →
+                f1ZEqOn Z (Y.phiOp i j (Y.phiOp j k P))
+                  (g5Ad (Y.COp i j k) m (Y.phiOp i k P))) ∧
+            (∀ (a b c : ι) (σ : P1P1Chart) (w : ℂ × ℂ),
+              AtlasInChart Y.OY (Y.Q μ.2 σ.1 σ.2 w) a →
+              AtlasInChart Y.OY (Y.Q μ.2 σ.1 σ.2 w) b →
+              AtlasInChart Y.OY (Y.Q μ.2 σ.1 σ.2 w) c →
+              Y.rootTrans a b μ.2 σ.1 σ.2 w * Y.rootTrans b c μ.2 σ.1 σ.2 w =
+                Y.rootTrans a c μ.2 σ.1 σ.2 w) ∧
+            (∀ (a b : ι) (σ σ' : P1P1Chart) (w : ℂ × ℂ),
+              (σ.1 ≠ σ'.1 → w.1 ≠ 0) → (σ.2 ≠ σ'.2 → w.2 ≠ 0) →
+              AtlasInChart Y.OY (Y.Q μ.2 σ.1 σ.2 w) a →
+              AtlasInChart Y.OY (Y.Q μ.2 σ.1 σ.2 w) b →
+              Y.rootTrans a b μ.2 σ.1 σ.2 w =
+                Y.rootTrans a b μ.2 σ'.1 σ'.2 (p1p1Coord σ σ' w))
+          let Tile := Set (D × MPt) × Set H3ModQ × Set H3ModQ × Set H3ModQ ×
+            ℝ × ℝ × ℝ × ℝ × ℝ × ((D × MPt) → OpModSec → OpModSec) ×
+            ((D × MPt) → OpModSec → OpModSec)
+          let Good := fun (e : I) (z : (D × MPt) × H3ModQ) (c : Tile) =>
+            let Ω' := c.1
+            let V_t' := c.2.1
+            let V_s' := c.2.2.1
+            let V₀ := c.2.2.2.1
+            let rZ' := c.2.2.2.2.1
+            let rTh' := c.2.2.2.2.2.1
+            let sZ := c.2.2.2.2.2.2.1
+            let sTh := c.2.2.2.2.2.2.2.1
+            let ρ := c.2.2.2.2.2.2.2.2.1
+            let τ := c.2.2.2.2.2.2.2.2.2.1
+            let τInv := c.2.2.2.2.2.2.2.2.2.2
+            IsOpen Ω' ∧ z.1 ∈ Ω' ∧ Ω' ⊆ (Ω e) ∧
+            IsOpen V_t' ∧ IsPreconnected V_t' ∧ z.2 ∈ V_t' ∧ V_t' ⊆ (Vt e) ∧
+            IsOpen V_s' ∧ IsPreconnected V_s' ∧ (move (i e) (k e)) z.1 z.2 ∈ V_s' ∧ V_s' ⊆ (Vs e) ∧
+            0 < rZ' ∧ rZ' ≤ (zt e) ∧ 0 < rTh' ∧ rTh' ≤ (tt e) ∧
+            0 < sZ ∧ sZ ≤ (zs e) ∧ 0 < sTh ∧ sTh ≤ (ts e) ∧
+            IsOpen V₀ ∧ IsPreconnected V₀ ∧ z.2 ∈ V₀ ∧ V₀ ⊆ V_t' ∧
+            0 < ρ ∧ ρ ≤ rZ' ∧ ρ ≤ rTh' ∧
+            (∀ μ ∈ Ω',
+              Set.MapsTo ((χInv e) μ) V_s' V_t' ∧
+              (∀ q ∈ V_s', (move (i e) (k e)) μ ((χInv e) μ q) = q) ∧
+              Set.MapsTo ((ΦInv e) μ) (h3Tube V_s' sZ sTh) (h3Tube V_t' rZ' rTh') ∧
+              (∀ p ∈ h3Tube V_s' sZ sTh, (Φ e) μ ((ΦInv e) μ p) = p) ∧
+              Set.MapsTo ((move (i e) (k e)) μ) V₀ V_s' ∧
+              Set.MapsTo ((Φ e) μ) (h3Tube V₀ ρ ρ) (h3Tube V_s' sZ sTh) ∧
+              (∀ pt ∈ h1SymbolCone V_t',
+                opModPrincipal 0 (τ μ opModGen0) pt.1 pt.2 = (value (i e) (k e)) μ ![pt.1.1, pt.1.2]) ∧
+              (∀ d v, opModIsAnalytic d (h1SymbolCone V_s') v →
+                opModEqOn (h1SymbolCone V_s') (τInv μ (τ μ v)) v) ∧
+              (∀ d w, opModIsAnalytic d (h1SymbolCone V_t') w →
+                opModEqOn (h1SymbolCone V₀) (τ μ (τInv μ w)) w) ∧
+              (∀ (V1 V2 : Set H3ModQ) (rZ1 rTh1 rZ2 rTh2 : ℝ),
+                IsOpen V1 → V1 ⊆ (Vs e) → IsOpen V2 → V2 ⊆ V_t' →
+                0 < rZ1 → rZ1 ≤ (zs e) → 0 < rTh1 → rTh1 ≤ (ts e) →
+                0 < rZ2 → rZ2 ≤ rZ' → 0 < rTh2 → rTh2 ≤ rTh' →
+                Set.MapsTo ((move (i e) (k e)) μ) V2 V1 →
+                Set.MapsTo ((Φ e) μ) (h3Tube V2 rZ2 rTh2) (h3Tube V1 rZ1 rTh1) →
+                let W1 : Set ((ℂ × ℂ) × ℂ) := {pt | (![pt.1.1, pt.1.2] : H3ModQ) ∈ V1 ∧ pt.2 ≠ 0}
+                let W2 : Set ((ℂ × ℂ) × ℂ) := {pt | (![pt.1.1, pt.1.2] : H3ModQ) ∈ V2 ∧ pt.2 ≠ 0}
+                h4IsOpModSemiOn (h3Tube V1 rZ1 rTh1) W1 W2
+                  h4GermStdModAct h4GermStdModAct ((send (i e) (k e)) μ) (τ μ)) ∧
+              (∀ (V1 V2 : Set H3ModQ) (rZ1 rTh1 rZ2 rTh2 : ℝ),
+                IsOpen V1 → V1 ⊆ V_s' → IsOpen V2 → V2 ⊆ V_t' →
+                0 < rZ1 → rZ1 ≤ (zs e) → 0 < rTh1 → rTh1 ≤ (ts e) →
+                0 < rZ2 → rZ2 ≤ rZ' → 0 < rTh2 → rTh2 ≤ rTh' →
+                Set.MapsTo ((χInv e) μ) V1 V2 →
+                Set.MapsTo ((ΦInv e) μ) (h3Tube V1 rZ1 rTh1) (h3Tube V2 rZ2 rTh2) →
+                let W1 : Set ((ℂ × ℂ) × ℂ) := {pt | (![pt.1.1, pt.1.2] : H3ModQ) ∈ V1 ∧ pt.2 ≠ 0}
+                let W2 : Set ((ℂ × ℂ) × ℂ) := {pt | (![pt.1.1, pt.1.2] : H3ModQ) ∈ V2 ∧ pt.2 ≠ 0}
+                h4IsOpModSemiOn (h3Tube V2 rZ2 rTh2) W2 W1
+                  h4GermStdModAct h4GermStdModAct ((rev (i e) (k e)) μ) (τInv μ)) ∧
+              (∀ (V1 V2 : Set H3ModQ),
+                IsOpen V1 → V1 ⊆ V_s' → IsOpen V2 → V2 ⊆ V_t' →
+                Set.MapsTo ((move (i e) (k e)) μ) V2 V1 → Set.MapsTo ((χInv e) μ) V1 V2 →
+                let W1 : Set ((ℂ × ℂ) × ℂ) := {pt | (![pt.1.1, pt.1.2] : H3ModQ) ∈ V1 ∧ pt.2 ≠ 0}
+                let W2 : Set ((ℂ × ℂ) × ℂ) := {pt | (![pt.1.1, pt.1.2] : H3ModQ) ∈ V2 ∧ pt.2 ≠ 0}
+                (∀ d v, opModIsAnalytic d W1 v → opModEqOn W1 (τInv μ (τ μ v)) v) ∧
+                (∀ d w, opModIsAnalytic d W2 w → opModEqOn W2 (τ μ (τInv μ w)) w)) ∧
+              (∀ (Vk₀ Vi Vi₀ : Set H3ModQ),
+                IsOpen Vk₀ → Vk₀ ⊆ V_s' → IsOpen Vi → Vi ⊆ V_t' → Vi₀ ⊆ V_t' →
+                Set.MapsTo ((χInv e) μ) Vk₀ Vi → Set.MapsTo ((move (i e) (k e)) μ) Vi₀ Vk₀ →
+                ∀ d w, opModIsAnalytic d (h1SymbolCone Vi) w →
+                  opModEqOn (h1SymbolCone Vi₀) (τ μ (τInv μ w)) w)) ∧
+            (∀ B, IsOpen B → B ⊆ Ω' →
+              ∀ (V1 V2 : Set H3ModQ) (rZ1 rTh1 rZ2 rTh2 : ℝ),
+                IsOpen V1 → V1 ⊆ V_s' → IsOpen V2 → V2 ⊆ V_t' →
+                0 < rZ1 → rZ1 ≤ (zs e) → 0 < rTh1 → rTh1 ≤ (ts e) →
+                0 < rZ2 → rZ2 ≤ rZ' → 0 < rTh2 → rTh2 ≤ rTh' →
+                ((∀ μ ∈ B, Set.MapsTo ((move (i e) (k e)) μ) V2 V1) →
+                  (∀ μ ∈ B, Set.MapsTo ((Φ e) μ) (h3Tube V2 rZ2 rTh2) (h3Tube V1 rZ1 rTh1)) →
+                  ∀ (d : ℤ) (v : (D × MPt) → OpModSec), h4JointModuleFamilyV1 B V1 d v →
+                    h4JointModuleFamilyV1 B V2 d (fun μ => τ μ (v μ))) ∧
+                ((∀ μ ∈ B, Set.MapsTo ((χInv e) μ) V1 V2) →
+                  (∀ μ ∈ B, Set.MapsTo ((ΦInv e) μ) (h3Tube V1 rZ1 rTh1) (h3Tube V2 rZ2 rTh2)) →
+                  ∀ (d : ℤ) (w : (D × MPt) → OpModSec), h4JointModuleFamilyV1 B V2 d w →
+                    h4JointModuleFamilyV1 B V1 d (fun μ => τInv μ (w μ)))) ∧
+            (∀ (d : ℤ) (v : (D × MPt) → OpModSec), h4JointModuleFamilyV1 Ω' V_s' d v →
+              h4JointModuleFamilyV1 Ω' V₀ d (fun μ => τ μ (v μ))) ∧
+            (∀ (d : ℤ) (w : (D × MPt) → OpModSec), h4JointModuleFamilyV1 Ω' V_t' d w →
+              h4JointModuleFamilyV1 Ω' V_s' d (fun μ => τInv μ (w μ))) ∧
+            (∀ μ ∈ Ω', ∀ (A X : Set F1PhasePt) (pa pk rk : F1PhasePt → F1PhasePt),
+              let Y := O μ.1
+              let ia := ref (i e)
+              let kc := ref (k e)
+              let Ui := h3Tube V₀ ρ ρ
+              let Uk := h3Tube V_s' sZ sTh
+              IsOpen A → f1IsConic A → A ⊆ Y.OOp ia kc →
+              IsOpen X → f1IsConic X → X ⊆ Y.UOp kc →
+              MapsTo (f1ContactSymplect (Y.phiY ia kc) (Y.cY ia kc)) A X →
+              f1IsLocalOpMap A Ui (lift (i e) μ) (fun f q => f (pa q)) →
+              f1IsLocalOpMap X Uk (lift (k e) μ) (fun f q => f (pk q)) →
+              f1IsLocalOpMap Uk X (lower (k e) μ) (fun f q => f (rk q)) →
+              (∀ m Q, f1ZIsAnalytic m X Q → f1ZEqOn X (lower (k e) μ (lift (k e) μ Q)) Q) →
+              h4IsOpModSemiOn X (h1SymbolCone V_s') (h1SymbolCone V₀)
+                (fun P => h4GermStdModAct (lift (k e) μ P))
+                (fun P => h4GermStdModAct (lift (i e) μ P)) (Y.phiOp ia kc) (τ μ)) ∧
+            (∀ μ ∈ Ω', ∀ (Vi₀ Vi Vk₀ Vk : Set H3ModQ) (zi₀ ti₀ zi ti zk₀ tk₀ zk tk : ℝ)
+              (q : H3ModQ),
+              let Ui := h3Tube Vi zi ti
+              let Uk₀ := h3Tube Vk₀ zk₀ tk₀
+              let Uk := h3Tube Vk zk tk
+              let Wi₀ := h1SymbolCone Vi₀
+              let Wi := h1SymbolCone Vi
+              let Wk := h1SymbolCone Vk
+              Vi ⊆ V_t' → Vk₀ ⊆ V_s' → Vk ⊆ (Vs e) → q ∈ Vi₀ →
+              zi ≤ rZ' → ti ≤ rTh' → zk₀ ≤ sZ → tk₀ ≤ sTh →
+              zk ≤ (zs e) → tk ≤ (ts e) →
+              MapsTo ((move (i e) (k e)) μ) Vi Vk → MapsTo ((χInv e) μ) Vk₀ Vi → MapsTo ((move (i e) (k e)) μ) Vi₀ Vk₀ →
+              MapsTo ((Φ e) μ) (h3Tube Vi₀ zi₀ ti₀) Uk₀ →
+              0 < zi₀ → 0 < ti₀ → zi₀ ≤ rZ' → ti₀ ≤ rTh' →
+              IsOpen Vi₀ → Vi₀ ⊆ Vi → IsOpen Vi → IsOpen Vk₀ → IsPreconnected Vk₀ →
+              Vk₀.Nonempty → Vk₀ ⊆ Vk → IsOpen Vk →
+              0 < zi → 0 < ti → 0 < zk₀ → 0 < tk₀ → zk₀ ≤ zk → tk₀ ≤ tk →
+              MapsTo ((Φ e) μ) Ui Uk → MapsTo ((ΦInv e) μ) Uk₀ Ui →
+              (∀ F : OpModSec → OpModSec,
+                h4IsOpModSemiOn Uk Wk Wi h4GermStdModAct h4GermStdModAct ((send (i e) (k e)) μ) F →
+                opModPrincipal 0 (F opModGen0) (q 0, q 1) 1 = ((value (i e) (k e)) μ) q →
+                ∀ d v, opModIsAnalytic d Wk v → opModEqOn Wi₀ (F v) ((τ μ) v)) ∧
+              (∀ (j : β) (Vj : Set H3ModQ) (zj tj : ℝ) (Φij Φjk : F1PhasePt → F1PhasePt)
+                (τij τjk : OpModSec → OpModSec)
+                (A B X : Set F1PhasePt) (pa rb pb rc : F1PhasePt → F1PhasePt) (lam : ℂ),
+                let Y := O μ.1
+                let ia := ref (i e)
+                let jb := ref j
+                let kc := ref (k e)
+                let χij := move (i e) j μ
+                let σ := Y.modPatch ia
+                let π := Y.modPatch jb
+                let sky := Y.Q μ.2 σ.1 σ.2 (q 0, q 1)
+                let C := lift (i e) μ ((O μ.1).COp (ref (i e)) (ref j) (ref (k e)))
+                let ψij := send (i e) j μ
+                let ψjk := send j (k e) μ
+                let Jij := value (i e) j μ
+                let Jjk := value j (k e) μ
+                let Uj := h3Tube Vj zj tj
+                let Wj := h1SymbolCone Vj
+                IsOpen Vj → 0 < zj → 0 < tj →
+                MapsTo Φij Ui Uj → MapsTo Φjk Uj Uk →
+                f1IsSheafLocalOpMap Uj Ui ψij Φij → f1IsSheafLocalOpMap Uk Uj ψjk Φjk →
+                IsOpen A → f1IsConic A → A ⊆ Y.O3Op ia jb kc →
+                IsOpen B → f1IsConic B → B ⊆ Y.OOp jb kc →
+                IsOpen X → f1IsConic X → X ⊆ Y.UOp kc →
+                MapsTo (f1ContactSymplect (Y.phiY ia jb) (Y.cY ia jb)) A B →
+                MapsTo (f1ContactSymplect (Y.phiY jb kc) (Y.cY jb kc)) B X →
+                MapsTo (f1ContactSymplect (Y.phiY ia kc) (Y.cY ia kc)) A X →
+                MapsTo pa Ui A →
+                f1IsLocalOpMap A Ui (lift (i e) μ) (fun f q => f (pa q)) →
+                f1IsLocalOpMap Uj B (lower j μ) (fun f q => f (rb q)) →
+                f1IsLocalOpMap B Uj (lift j μ) (fun f q => f (pb q)) →
+                f1IsLocalOpMap Uk X (lower (k e) μ) (fun f q => f (rc q)) →
+                (∀ m Q, f1ZIsAnalytic m B Q → f1ZEqOn B ((lower j μ) ((lift j μ) Q)) Q) →
+                h4IsOpModSemiOn Uj Wj Wi h4GermStdModAct h4GermStdModAct ψij τij →
+                h4IsOpModSemiOn Uk Wk Wj h4GermStdModAct h4GermStdModAct ψjk τjk →
+                Φij (![0, q 0, q 1], ![1, 0, 0]) =
+                  (![0, χij q 0, χij q 1], ![lam, 0, 0]) →
+                opModPrincipal 0 (τij opModGen0) (q 0, q 1) 1 = Jij q →
+                opModPrincipal 0 (τjk opModGen0) (χij q 0, χij q 1) lam = Jjk (χij q) →
+                AtlasInChart Y.OY sky ia → AtlasInChart Y.OY sky jb → AtlasInChart Y.OY sky kc →
+                (σ.1 ≠ π.1 → q 0 ≠ 0) → (σ.2 ≠ π.2 → q 1 ≠ 0) →
+                g j μ (χij q) ≠ 0 →
+                g5IsNormalizedUnitary Ui C ∧
+                opModPrincipal 0 (τij (τjk opModGen0)) (q 0, q 1) 1 = ((value (i e) (k e)) μ) q ∧
+                ∀ d v, opModIsAnalytic d Wk v →
+                  opModEqOn Wi₀ (τij (τjk v)) (h4GermStdModAct C ((τ μ) v))))
+          (∀ e, IsCompact (K e) ∧ K e ⊆ Ω e ×ˢ Vt e) →
+          (∀ e, ∀ μ ∈ Ω e, Old μ) →
+          (∀ e,
+            IsOpen (Ω e) ∧
+            IsOpen (Vs e) ∧ IsPreconnected (Vs e) ∧
+            IsOpen (Vt e) ∧ IsPreconnected (Vt e) ∧
+            0 < (zs e) ∧ 0 < (ts e) ∧ 0 < (zt e) ∧ 0 < (tt e) ∧
+            AnalyticOnNhd ℂ (fun p : (D × MPt) × F1PhasePt => (Φ e) p.1 p.2)
+              ((Ω e) ×ˢ h3Tube (Vt e) (zt e) (tt e)) ∧
+            AnalyticOnNhd ℂ (fun p : (D × MPt) × F1PhasePt => (ΦInv e) p.1 p.2)
+              ((Ω e) ×ˢ h3Tube (Vs e) (zs e) (ts e)) ∧
+            AnalyticOnNhd ℂ (fun p : (D × MPt) × H3ModQ => (move (i e) (k e)) p.1 p.2) ((Ω e) ×ˢ (Vt e)) ∧
+            AnalyticOnNhd ℂ (fun p : (D × MPt) × H3ModQ => (χInv e) p.1 p.2) ((Ω e) ×ˢ (Vs e)) ∧
+            AnalyticOnNhd ℂ (fun p : (D × MPt) × H3ModQ => (scale e) p.1 p.2) ((Ω e) ×ˢ (Vt e)) ∧
+            ((Ω e) ×ˢ (Vt e)) ⊆ U (i e) ∧
+            MapsTo (fun p => (p.1, move (i e) (k e) p.1 p.2)) ((Ω e) ×ˢ (Vt e)) (U (k e)) ∧
+            (∀ p ∈ (Ω e) ×ˢ (Vt e), edge (i e).1 (k e).1 p) ∧
+            (∀ μ ∈ (Ω e), ∀ q ∈ (Vt e),
+              (move (i e) (k e)) μ q ∈ (Vs e) ∧ (χInv e) μ ((move (i e) (k e)) μ q) = q ∧ (scale e) μ q ≠ 0) ∧
+            (∀ μ ∈ (Ω e),
+              Set.MapsTo ((Φ e) μ) (h3Tube (Vt e) (zt e) (tt e)) (h3Tube (Vs e) (zs e) (ts e)) ∧
+              (∀ pt ∈ h3Tube (Vt e) (zt e) (tt e), (ΦInv e) μ ((Φ e) μ pt) = pt) ∧
+              (∀ pt ∈ h3Tube (Vt e) (zt e) (tt e), ∀ c : ℂ, c ≠ 0 →
+                (Φ e) μ (pt.1, c • pt.2) = (((Φ e) μ pt).1, c • ((Φ e) μ pt).2)) ∧
+              (∀ pt ∈ h3Tube (Vt e) (zt e) (tt e), ∀ v : F1PhasePt,
+                ∑ a : Fin 3, ((Φ e) μ pt).2 a * (fderiv ℂ ((Φ e) μ) pt v).1 a =
+                  ∑ a : Fin 3, pt.2 a * v.1 a) ∧
+              (∀ q ∈ (Vt e), ∀ t : ℂ, t ≠ 0 →
+                (Φ e) μ (![0, q 0, q 1], ![t, 0, 0]) = (![0, (move (i e) (k e)) μ q 0, (move (i e) (k e)) μ q 1], ![(scale e) μ q * t, 0, 0]))) ∧
+            (∀ μ ∈ (Ω e), f1IsSheafLocalOpMap (h3Tube (Vs e) (zs e) (ts e)) (h3Tube (Vt e) (zt e) (tt e)) ((send (i e) (k e)) μ) ((Φ e) μ)) ∧
+            (∀ μ ∈ (Ω e), f1IsSheafLocalOpMap (h3Tube (Vt e) (zt e) (tt e)) (h3Tube (Vs e) (zs e) (ts e)) ((rev (i e) (k e)) μ) ((ΦInv e) μ)) ∧
+            (∀ μ ∈ (Ω e), ∀ V1 V2, IsOpen V1 → f1IsConic V1 → V1 ⊆ h3Tube (Vs e) (zs e) (ts e) →
+              IsOpen V2 → f1IsConic V2 → V2 ⊆ h3Tube (Vt e) (zt e) (tt e) →
+              Set.MapsTo ((Φ e) μ) V2 V1 → Set.MapsTo ((ΦInv e) μ) V1 V2 →
+              (∀ m P, f1ZIsAnalytic m V1 P → f1ZEqOn V1 ((rev (i e) (k e)) μ ((send (i e) (k e)) μ P)) P) ∧
+              (∀ m Q, f1ZIsAnalytic m V2 Q → f1ZEqOn V2 ((send (i e) (k e)) μ ((rev (i e) (k e)) μ Q)) Q)) ∧
+            (∀ B, IsOpen B → B ⊆ (Ω e) → ∀ (V1 V2 : Set F1PhasePt) (m : ℤ),
+              IsOpen V1 → f1IsConic V1 → V1 ⊆ h3Tube (Vs e) (zs e) (ts e) →
+              IsOpen V2 → f1IsConic V2 → V2 ⊆ h3Tube (Vt e) (zt e) (tt e) →
+              (∀ μ ∈ B, Set.MapsTo ((Φ e) μ) V2 V1) →
+              regular B V1 V2 m (lower (k e))
+                (fun μ => (O μ.1).phiOp (ref (i e)) (ref (k e))) (lift (i e))) ∧
+            (∀ B, IsOpen B → B ⊆ (Ω e) → ∀ (V1 V2 : Set F1PhasePt) (m : ℤ),
+              IsOpen V1 → f1IsConic V1 → V1 ⊆ h3Tube (Vs e) (zs e) (ts e) →
+              IsOpen V2 → f1IsConic V2 → V2 ⊆ h3Tube (Vt e) (zt e) (tt e) →
+              (∀ μ ∈ B, Set.MapsTo ((ΦInv e) μ) V1 V2) →
+              regular B V2 V1 m (lower (i e))
+                (fun μ => back μ.1 (ref (i e)) (ref (k e))) (lift (k e)))) →
+          let left := i
+          let right := k
+          ∃ (δ : ℝ) (keep : ∀ e, Finset ↥(K e)) (atlas : ∀ e, ↥(K e) → Tile),
+            0 < δ ∧
+            (∀ e, (∀ a ∈ keep e, Good e a.1 (atlas e a)) ∧
+              (∀ z ∈ K e, ∃ a ∈ keep e, Metric.closedBall z δ ⊆
+                (atlas e a).1 ×ˢ (atlas e a).2.2.2.1)) ∧
+          ∀ {β : Type} [Fintype β]
+            (S : Set (D × MPt)) (lab : β → F1ConeCoverIdx) (Z : β → Set F1QuadricPt)
+            (V : β → Set H3ModQ) (r t : β → ℝ) (anchor : β → F1QuadricPt)
+            (g₁ g₂ : (D × MPt) → F1ConeCoverIdx → F1ConeCoverIdx → F1QuadricPt → ℂ)
+            (u v : (D × MPt) → β → F1QuadricPt → ℂ)
+            (ψ : (D × MPt) → β → F1ZSym → F1ZSym)
+            (F G : (D × MPt) → β → OpModSec → OpModSec)
+            (υ : (D × MPt) → β → β → OpModSec → OpModSec) (P : (D × MPt) → β → β → F1ZSym)
+            (X Y : (D × MPt) → β → β → F1QuadricPt → Set H3ModQ)
+            (σ : (D × MPt) → F1QuadricPt) (m : (D × MPt) → β) (x y : (D × MPt) → ℂ)
+            (edge : β → β → I) (patch : β → β → Tile),
+            let τ := fun s i j => (patch i j).2.2.2.2.2.2.2.2.2.1 s
+            let U := fun i => f1SkyConeSet ∩ Z i
+            let W := h1SymbolCone
+            let p := fun i => h1RootOpMarkV1 (lab i)
+            let read := fun i z (w : OpModSec) => opModPrincipal 0 w (p i z).1 (p i z).2
+            let a := fun s i => read i (anchor i) (F s i opModGen0) * v s i (anchor i) / u s i (anchor i)
+            let T := fun s i j w => h4GermStdModAct (P s i j) (υ s i j w)
+            let semi := fun A B z l f H =>
+              h4IsOpModSemiOn (h3Tube A z l) (W A) (W B) h4GermStdModAct h4GermStdModAct f H
+            let inv := fun A B (H K : OpModSec → OpModSec) =>
+              (∀ d w, opModIsAnalytic d (W A) w → opModEqOn (W A) (K (H w)) w) ∧
+              (∀ d w, opModIsAnalytic d (W B) w →
+                opModIsAnalytic d (W A) (K w) ∧ opModEqOn (W B) (H (K w)) w) ∧
+              (∀ d w w', opModIsAnalytic d (W B) w → opModIsAnalytic d (W B) w' →
+                opModEqOn (W B) w w' → opModEqOn (W A) (K w) (K w')) ∧
+              (∀ d c w, opModIsAnalytic d (W B) w →
+                opModEqOn (W A) (K (opModSmul c w)) (opModSmul c (K w)))
+            let glue := fun s (testMod : β → OpModSec → OpModSec) =>
+              ∀ i j, ∀ z ∈ U i ∩ U j, ∀ d w, opModIsAnalytic d (W (X s i j z)) w →
+                opModEqOn (W (Y s i j z)) (testMod i (τ s i j w)) (T s i j (testMod j w))
+            let localHom := fun s (testMod : β → OpModSec → OpModSec) =>
+              (∀ i, semi (V i) (V i) (r i) (t i) (ψ s i) (testMod i)) ∧
+              ∀ i j, ∀ z ∈ U i ∩ U j, read i z (testMod i (τ s i j opModGen0)) =
+                read i z (testMod i opModGen0) * read i z (τ s i j opModGen0)
+            let carries := fun s (testMod : β → OpModSec → OpModSec) =>
+              let i := m s
+              read i (σ s) (testMod i (opModSmul (x s / u s i (σ s)) opModGen0)) = y s / v s i (σ s)
+            let J := fun s a b z =>
+              let pt := p a z
+              value (left (edge a b)) (right (edge a b)) s ![pt.1.1,pt.1.2]
+            (∀ a b, ∀ z ∈ U a ∩ U b,
+              (∃ r ∈ keep (edge a b), patch a b = atlas (edge a b) r) ∧
+              S ⊆ (patch a b).1 ∧ p a z ∈ W (patch a b).2.1) →
+            g4IsRelConeLocalSystem S g₁ → g4IsRelConeLocalSystem S g₂ →
+            (∀ i, IsOpen (Z i) ∧ anchor i ∈ U i ∧ IsOpen (V i) ∧ IsPreconnected (V i) ∧
+              0 < r i ∧ 0 < t i ∧ ∀ z ∈ U i, z ∈ f1SkyConeSlitDom (lab i) ∧ p i z ∈ W (V i)) →
+            (∀ z ∈ f1SkyConeSet, ∃ i, z ∈ U i) →
+            AnalyticOnNhd ℂ σ S → (∀ s ∈ S, σ s ∈ U (m s)) →
+            (∀ s ∈ S, ∀ᶠ s' in 𝓝 s, lab (m s') = lab (m s)) →
+            g4IsWholeParamFrame S (fun s => lab (m s)) σ x →
+            g4IsWholeParamFrame S (fun s => lab (m s)) σ y →
+            (∀ i, AnalyticOnNhd ℂ (fun s => u s i (anchor i)) S ∧
+              AnalyticOnNhd ℂ (fun s => v s i (anchor i)) S ∧
+              h4JointModuleFamilyV1 S (V i) 0 (fun s => F s i opModGen0) ∧
+              (∀ d w, h4JointModuleFamilyV1 S (V i) d w →
+                h4JointModuleFamilyV1 S (V i) d (fun s => F s i (w s)) ∧
+                h4JointModuleFamilyV1 S (V i) d (fun s => G s i (w s)))) →
+            (∀ s ∈ S, ∀ i,
+              semi (V i) (V i) (r i) (t i) (ψ s i) (F s i) ∧ inv (V i) (V i) (F s i) (G s i) ∧
+              (∀ l Q, f1ZIsAnalytic l (h3Tube (V i) (r i) (t i)) Q →
+                f1ZIsAnalytic l (h3Tube (V i) (r i) (t i)) (ψ s i Q)) ∧
+              (∀ z ∈ U i, u s i z ≠ 0 ∧ v s i z ≠ 0 ∧ read i z (F s i opModGen0) ≠ 0 ∧
+                read i z (F s i opModGen0) * v s i z = a s i * u s i z)) →
+            (∀ s ∈ S, ∀ i j, ∀ z ∈ U i ∩ U j,
+              let A := X s i j z
+              let B := Y s i j z
+              let L := F s i ∘ τ s i j
+              let R := T s i j ∘ F s j
+              IsOpen A ∧ IsPreconnected A ∧ A ⊆ V j ∧ p j z ∈ W A ∧
+              IsOpen B ∧ B ⊆ V i ∧ p i z ∈ W B ∧
+              ∃ (b c e f : ℝ) (φ : F1ZSym → F1ZSym) (K : OpModSec → OpModSec),
+                0 < b ∧ 0 < c ∧ 0 < e ∧ 0 < f ∧
+                semi A B b c φ L ∧ semi A B b c φ R ∧ inv A B L K ∧
+                f1ZIsAnalytic 0 (h3Tube B e f) (P s i j) ∧ f1FirstUnitClass (h3Tube B e f) (P s i j) ∧
+                (∀ d w, opModIsAnalytic d (W A) w → opModIsAnalytic d (W A) (F s j w)) ∧
+                (∀ d w, opModIsAnalytic d (W A) w → opModIsAnalytic d (W B) (υ s i j w)) ∧
+                (∀ d w w', opModIsAnalytic d (W A) w → opModIsAnalytic d (W A) w' →
+                  opModEqOn (W A) w w' → opModEqOn (W B) (υ s i j w) (υ s i j w')) ∧
+                (∀ d l w, opModIsAnalytic d (W A) w →
+                  opModEqOn (W B) (υ s i j (opModSmul l w)) (opModSmul l (υ s i j w))) ∧
+                J s i j z * u s i z = g₁ s (lab i) (lab j) z * u s j z ∧
+                read i z (L opModGen0) =
+                  read i z (F s i opModGen0) * read i z (τ s i j opModGen0) ∧
+                ∀ w, opModIsAnalytic 0 (W (V j)) w → read i z (υ s i j w) * v s i z =
+                  g₂ s (lab i) (lab j) z * (read j z w * v s j z)) →
+            (∀ s ∈ S, ∀ i j, ∀ z ∈ U i ∩ U j, read i z (τ s i j opModGen0) = J s i j z) ∧
+            ∃ (b : (D × MPt) → F1ConeCoverIdx → ℂ) (k : (D × MPt) → ℂ),
+              let scale := fun s i => k s * b s (lab i) / a s i
+              let N := fun s i w => opModSmul (scale s i) (F s i w)
+              let M := fun s i w => opModSmul (scale s i)⁻¹ (G s i w)
+              g4IsRelConeLocalSystemIso S g₂ g₁ (fun s J _ => b s J) ∧
+              AnalyticOnNhd ℂ k S ∧ (∀ s ∈ S, k s ≠ 0) ∧
+              g4PreservesWholeFrame S (fun s => lab (m s)) σ y x (fun s J _ => k s * b s J) ∧
+              (∀ i, AnalyticOnNhd ℂ (fun s => a s i) S ∧ AnalyticOnNhd ℂ (fun s => scale s i) S ∧
+                (∀ d w, h4JointModuleFamilyV1 S (V i) d w →
+                  h4JointModuleFamilyV1 S (V i) d (fun s => N s i (w s)) ∧
+                  h4JointModuleFamilyV1 S (V i) d (fun s => M s i (w s)))) ∧
+              (∀ s ∈ S, (∀ i, scale s i ≠ 0 ∧
+                semi (V i) (V i) (r i) (t i) (ψ s i) (N s i) ∧
+                inv (V i) (V i) (N s i) (M s i) ∧
+                ∀ z ∈ U i, read i z (N s i opModGen0) * v s i z = k s * b s (lab i) * u s i z) ∧
+                localHom s (N s) ∧ glue s (N s) ∧ carries s (N s)) ∧
+              (∀ s ∈ S, ∀ testMod : β → OpModSec → OpModSec,
+                localHom s testMod → glue s testMod →
+                ∃! l : ℂ, ∀ i d w, opModIsAnalytic d (W (V i)) w →
+                  opModEqOn (W (V i)) (testMod i w) (opModSmul l (N s i w))) ∧
+              (∀ s ∈ S, ∀ testMod : β → OpModSec → OpModSec,
+                localHom s testMod → glue s testMod → carries s testMod →
+                ∀ i d w, opModIsAnalytic d (W (V i)) w → opModEqOn (W (V i)) (testMod i w) (N s i w)) ∧
+              (∀ testMod : (D × MPt) → β → OpModSec → OpModSec,
+                (∀ s ∈ S, localHom s (testMod s) ∧ glue s (testMod s)) →
+                (∀ i, AnalyticOnNhd ℂ (fun s => read i (anchor i) (testMod s i opModGen0)) S) →
+                ∃ l : (D × MPt) → ℂ, AnalyticOnNhd ℂ l S ∧ ∀ s ∈ S, ∀ i d w,
+                  opModIsAnalytic d (W (V i)) w → opModEqOn (W (V i)) (testMod s i w) (opModSmul (l s) (N s i w))) ∧
+              ∀ l : (D × MPt) → ℂ, (∀ s ∈ S, l s * b s (lab (m s)) * x s = y s) → EqOn l k S;
+    -- Local readout for any supplied H.2 parent, including a moving physical comparison.
+    (∀ (E : Type) [NormedAddCommGroup E] [NormedSpace ℂ E] [FiniteDimensional ℂ E]
+        {ι κ : Type} (O_s : E → IndependentOperatorTuple ι)
+        (h : E → CalibratedAffineHom ι κ) (i : ι) (j : κ)
+        (Ω : Set E) (Vs Vt : Set H3ModQ) (rZ rTh RZ RTh : ℝ)
+        (Ubig Urev : Set F1PhasePt)
+        (phase_sInv phase_t phase_tInv phase_s physicalInv : E → F1PhasePt → F1PhasePt)
+        (LsInv Lt LtInv Ls K KInv Kold KoldInv : E → F1ZSym → F1ZSym)
+        (A AInv B BInv : E → OpModSec → OpModSec)
+        (root : E → (ℂ × ℂ) × ℂ) (J : E → ℂ),
+        let Us := h3Tube Vs rZ rTh
+        let Ut := h3Tube Vt RZ RTh
+        let Ws := h1SymbolCone Vs
+        let Wt := h1SymbolCone Vt
+        let Φ := fun μ p => phase_sInv μ (opCompPhaseMap (O_s μ) (h μ) i j (phase_t μ p))
+        let ΦInv := fun μ p => phase_tInv μ (physicalInv μ (phase_s μ p))
+        let k := fun μ P => Lt μ (K μ (LsInv μ P))
+        let kInv := fun μ P => Ls μ (KInv μ (LtInv μ P))
+        let φ := fun μ P => Lt μ (Kold μ (LsInv μ P))
+        let φInv := fun μ P => Ls μ (KoldInv μ (LtInv μ P))
+        IsOpen Ω → IsOpen Vs → IsPreconnected Vs → Vs.Nonempty → IsOpen Vt →
+        0 < rZ → 0 < rTh → 0 < RZ → 0 < RTh →
+        Urev ⊆ Us → Urev ⊆ f1ConicSector → Ut ⊆ Ubig →
+        h4H2FamilyLiftOnV1 Ω Urev Ut Φ k →
+        h4H2FamilyLiftOnV1 Ω Ubig Urev ΦInv kInv →
+        (∀ μ ∈ Ω, f1IsSheafLocalOpMap Ubig Urev (kInv μ) (ΦInv μ)) →
+        (∀ μ ∈ Ω, f1IsSheafLocalOpMap Us Ubig (φ μ) (Φ μ)) →
+        (∀ μ ∈ Ω, ContinuousOn (Φ μ) Ubig ∧
+          (∀ p ∈ Ubig, ∀ c : ℂ, c ≠ 0 →
+            Φ μ (p.1, c • p.2) = ((Φ μ p).1, c • (Φ μ p).2)) ∧
+          Set.MapsTo (Φ μ) Ubig Us ∧ Set.MapsTo (Φ μ) Ut Urev ∧
+          Set.MapsTo (ΦInv μ) Urev Ubig ∧ (∀ p ∈ Urev, Φ μ (ΦInv μ p) = p)) →
+        (∀ μ ∈ Ω, ∀ m Q, f1ZIsAnalytic m Ubig Q → f1ZEqOn Ut (k μ (kInv μ Q)) Q) →
+        (∀ l : Fin 3, h2FamilyIsAnalytic 0 Ω Ubig (fun μ => φ μ (f1ZCoordY l))) →
+        (∀ μ ∈ Ω, ∀ m Q, f1ZIsAnalytic m Ut Q → f1ZIsAnalytic m Us (φInv μ Q) ∧
+          f1ZEqOn Ut (φ μ (φInv μ Q)) Q) →
+        (∀ μ ∈ Ω, h4IsOpModSemiOn Us Ws Wt h4GermStdModAct h4GermStdModAct (k μ) (A μ) ∧
+          h4IsOpModSemiOn Us Ws Wt h4GermStdModAct h4GermStdModAct (φ μ) (B μ) ∧
+          (∀ d w, opModIsAnalytic d Wt w → opModIsAnalytic d Ws (AInv μ w) ∧
+            opModEqOn Wt (A μ (AInv μ w)) w) ∧
+          (∀ d v, opModIsAnalytic d Ws v → opModEqOn Ws (BInv μ (B μ v)) v) ∧
+          (∀ d w, opModIsAnalytic d Wt w → opModIsAnalytic d Ws (BInv μ w) ∧
+            opModEqOn Wt (B μ (BInv μ w)) w) ∧
+          (∀ d w w', opModIsAnalytic d Wt w → opModIsAnalytic d Wt w' →
+            opModEqOn Wt w w' → opModEqOn Ws (BInv μ w) (BInv μ w')) ∧
+          (∀ d (c : ℂ) w, opModIsAnalytic d Wt w →
+            opModEqOn Ws (BInv μ (opModSmul c w)) (opModSmul c (BInv μ w))) ∧
+          root μ ∈ Wt ∧ J μ ≠ 0 ∧
+          opModPrincipal 0 (A μ opModGen0) (root μ).1 (root μ).2 = J μ ∧
+          opModPrincipal 0 (B μ opModGen0) (root μ).1 (root μ).2 = J μ) →
+        h4JointModuleFamilyV1 Ω Vt 0 (fun μ => A μ opModGen0) →
+        (∀ (d : ℤ) (w : E → OpModSec), h4JointModuleFamilyV1 Ω Vt d w →
+          h4JointModuleFamilyV1 Ω Vs d (fun μ => AInv μ (w μ))) →
+        ∃ P : E → F1ZSym,
+          h2FamilyIsAnalytic 0 Ω Ut P ∧
+          h2FamilyIsAnalytic 0 Ω Ut (fun μ => f1ZAdjoint 0 (P μ)) ∧
+          (∀ μ ∈ Ω, f1FirstUnitClass Ut (P μ) ∧
+            f1ZEqOn Ut (f1ZProd 0 0 (f1ZAdjoint 0 (P μ)) (P μ)) f1ZOne ∧
+            f1ZEqOn Ut (f1ZProd 0 0 (P μ) (f1ZAdjoint 0 (P μ))) f1ZOne) ∧
+          (∀ (d : ℤ) (v : E → OpModSec), h4JointModuleFamilyV1 Ω Vs d v →
+            let u := fun μ => B μ (v μ)
+            let w := fun μ => h4GermStdModAct (P μ) (A μ (v μ))
+            h4JointModuleFamilyV1 Ω Vt d u ∧ h4JointModuleFamilyV1 Ω Vt d w ∧
+            (∀ μ ∈ Ω, opModEqOn Wt (u μ) (w μ)) ∧
+            (∀ r n, ∀ y ∈ Ω ×ˢ h3ConeDom Vt, h5JetEq n y
+              (fun x : E × H3ModPt => opModToH3Form d (u x.1) r x.2.1 x.2.2)
+              (fun x => opModToH3Form d (w x.1) r x.2.1 x.2.2)) ∧
+            ∀ D : E → OpModSec → OpModSec,
+              (∀ μ ∈ Ω, h4IsOpModSemiOn Us Ws Wt h4GermStdModAct h4GermStdModAct (φ μ) (D μ) ∧
+                opModPrincipal 0 (D μ opModGen0) (root μ).1 (root μ).2 = J μ) →
+              h4JointModuleFamilyV1 Ω Vt d (fun μ => D μ (v μ)) ∧
+              (∀ μ ∈ Ω, ∀ d' z, opModIsAnalytic d' Ws z → opModEqOn Wt (D μ z) (B μ z)) ∧
+              ∀ r n, ∀ y ∈ Ω ×ˢ h3ConeDom Vt, h5JetEq n y
+                (fun x : E × H3ModPt => opModToH3Form d (D x.1 (v x.1)) r x.2.1 x.2.2)
+                (fun x => opModToH3Form d (u x.1) r x.2.1 x.2.2)) ∧
+          ∀ (d : ℤ) (w : E → OpModSec), h4JointModuleFamilyV1 Ω Vt d w →
+            let u := fun μ => BInv μ (w μ)
+            let z := fun μ => AInv μ (h4GermStdModAct (f1ZAdjoint 0 (P μ)) (w μ))
+            h4JointModuleFamilyV1 Ω Vs d u ∧ h4JointModuleFamilyV1 Ω Vs d z ∧
+            (∀ μ ∈ Ω, opModEqOn Ws (u μ) (z μ)) ∧
+            ∀ r n, ∀ y ∈ Ω ×ˢ h3ConeDom Vs, h5JetEq n y
+              (fun x : E × H3ModPt => opModToH3Form d (u x.1) r x.2.1 x.2.2)
+              (fun x => opModToH3Form d (z x.1) r x.2.1 x.2.2)) ∧
+    (∀ {B ι : Type} [NormedAddCommGroup B] [NormedSpace ℂ B] [FiniteDimensional ℂ B]
+      (Ω K : Set B) (V : Set (B × MPt)) (L : B → ℂ)
+      (O : B → IndependentOperatorTuple ι) (Qh : H1SkyHomogeneousPtV1 B → ι × (Fin 5 → ℂ)),
+      H1RelativeContactSkyCoordinatesV1 Ω V (fun b => opToCalibratedAffine (O b)) Qh →
+      K.Nonempty → IsCompact K → (∀ b ∈ K, (b,(0 : MPt)) ∈ V) →
+      (∀ b ∈ Ω, IsCalibratedAffineObject (L b) (opToCalibratedAffine (O b))) →
+      ∀ marks : Set B, (∀ b ∈ Ω, b ∈ marks → H3OriginAlgebraV4 (L b) (O b)) →
+      Extension Ω K V L O marks) ∧
+    (∀ {B ι : Type} [NormedAddCommGroup B] [NormedSpace ℂ B] [FiniteDimensional ℂ B]
+      (s : RelativeContactSeed B ι) (A : H3InitialSimpleV4 s.central), A.Valid →
+      ∃ Q : B × MPt → Bool → Bool → ℂ × ℂ → ι × (Fin 5 → ℂ),
+        HasH3RelativeGeometryV4 s Q ∧
+        (∀ {R : Type} [NormedAddCommGroup R] [NormedSpace ℂ R]
+           (ρ : R → B) (F : R → Bool → Bool → ℂ × ℂ → ι × (Fin 5 → ℂ)),
+           AnalyticAt ℂ ρ 0 → ρ 0 = 0 →
+           (∀ a b z, AtlasSame (s.O 0) (s.phi 0) (F 0 a b z) (s.sky a b z)) →
+           (∀ᶠ r in 𝓝 0, IsSkyChartCompatible (s.O (ρ r)) (s.phi (ρ r)) (F r)) →
+           (∀ a b z i, AtlasInChart (s.O 0) (s.sky a b z) i →
+             (∀ᶠ p in 𝓝 ((0 : R),z), AtlasInChart (s.O (ρ p.1)) (F p.1 a b p.2) i) ∧
+             AnalyticAt ℂ (fun p : R × (ℂ × ℂ) =>
+               atlasCoord (s.phi (ρ p.1)) (F p.1 a b p.2) i) (0,z)) →
+           let image := fun (x : R → MPt) (r : R) =>
+             (∀ a b z, ∃ c d w, AtlasSame (s.O (ρ r)) (s.phi (ρ r))
+               (F r a b z) (Q (ρ r,x r) c d w)) ∧
+             (∀ a b z, ∃ c d w, AtlasSame (s.O (ρ r)) (s.phi (ρ r))
+               (Q (ρ r,x r) a b z) (F r c d w))
+           ∃ x : R → MPt, AnalyticAt ℂ x 0 ∧ x 0 = 0 ∧ (∀ᶠ r in 𝓝 0, image x r) ∧
+             ∀ y : R → MPt, ContinuousAt y 0 → y 0 = 0 →
+               (∀ᶠ r in 𝓝 0, image y r) → y =ᶠ[𝓝 0] x) ∧
+        Descent s Q ∧
+        ∀ (Ω : Set B) (L : B → ℂ) (C : B → CalibratedAffineTuple ι)
+          (τ : ι → ι → MPt → Bool → Bool → ℂ × ℂ → ℂ)
+          (c : ι → ι → MPt → ℂ),
+        IsOpen Ω → 0 ∈ Ω → Ω ⊆ s.V →
+        (∀ b ∈ Ω, (C b).U = s.U b ∧ (C b).O = s.O b ∧ (C b).phi = s.phi b ∧
+          (C b).alpha = s.alpha b ∧ (C b).c = s.c b ∧ (C b).Q = fun x => Q (b,x)) →
+        (∀ b ∈ Ω, IsCalibratedAffineObject (L b) (C b)) →
+        (∀ i j, AnalyticOnNhd ℂ (fun p : B × (Fin 5 → ℂ) => (C p.1).a i j p.2)
+          {p | p.1 ∈ Ω ∧ p.2 ∈ s.O p.1 i j}) →
+        (∀ i j, τ i j 0 = A.rootTrans i j) → (∀ i j, c i j 0 = A.baseCanonFactor i j) →
+        let J := A.along (fun x => Q (0,x)) τ c
+        let O₀ := { J with tau := (C 0).tau }
+        opToCalibratedAffine O₀ = C 0 →
+        h4ReindexPointV1 J (fun _ => 0) = A.central ∧ H3OriginAlgebraV4 (L 0) O₀ ∧
+        (∃ O : B → IndependentOperatorTuple ι,
+          O 0 = O₀ ∧ (∀ b, opToCalibratedAffine (O b) = C b)) ∧
+        ∃ (K : Set B) (V : Set (B × MPt)) (Qh : H1SkyHomogeneousPtV1 B → ι × (Fin 5 → ℂ)),
+          K ∈ 𝓝 0 ∧ IsCompact K ∧ (∀ b ∈ K, (b,(0 : MPt)) ∈ V) ∧
+          H1RelativeContactSkyCoordinatesV1 Ω V C Qh ∧
+          ∀ O : B → IndependentOperatorTuple ι,
+            O 0 = O₀ → (∀ b, opToCalibratedAffine (O b) = C b) →
+            H3OriginAlgebraV4 (L 0) (O 0) ∧
+            Extension Ω K V L O ({0} : Set B)) ∧
+    ∀ {B ι : Type} [NormedAddCommGroup B] [NormedSpace ℂ B] [FiniteDimensional ℂ B]
+      (s : RelativeContactSeed B ι) (Q : B × MPt → Bool → Bool → ℂ × ℂ → ι × (Fin 5 → ℂ)),
+      HasH3RelativeGeometryV4 s Q →
+      ∀ (Ω : Set B) (L : B → ℂ) (S : B → RawCentralContactSeed ι)
+        (A : ∀ b, H3InitialSimpleV4 (S b))
+        (τ : B → ι → ι → MPt → Bool → Bool → ℂ × ℂ → ℂ)
+        (c : B → ι → ι → MPt → ℂ) (lift : B → MPt → Bool → Bool → ℂ × ℂ → ι → ℂ),
+      IsOpen Ω → 0 ∈ Ω → Ω ⊆ s.V →
+      (∀ b ∈ Ω, (S b).U = s.U b ∧ (S b).O = s.O b ∧ (S b).phi = s.phi b ∧
+        (S b).alpha = s.alpha b ∧ (S b).c = s.c b ∧ Q (b,0) = (S b).sky) →
+      (∀ b ∈ Ω, (A b).Valid ∧
+        (∀ i j, τ b i j 0 = (A b).rootTrans i j) ∧
+        (∀ i j, c b i j 0 = (A b).baseCanonFactor i j)) →
+      (∀ i j, AnalyticOnNhd ℂ (fun p : B × (Fin 5 → ℂ) => (A p.1).u1Shift i j p.2)
+        {p | p.1 ∈ Ω ∧ p.2 ∈ s.O p.1 i j}) →
+      let J := fun b => (A b).along (fun x => Q (b,x)) (τ b) (c b)
+      let O := fun b => { J b with tau := lift b }
+      (∀ b ∈ Ω, IsCalibratedAffineObject (L b) (opToCalibratedAffine (O b))) →
+      (∀ b ∈ Ω, h4ReindexPointV1 (J b) (fun _ => 0) = (A b).central ∧
+        OpIsLocallyStandardModuleAtV2 (O b) 0 ∧
+        H3OriginAlgebraV4 (L b) (O b) ∧
+        (H3RootDataV4 (O b) → IsH3PointAlgebroidV4 (L b) (O b) ∧ HasH3PointTransportV4 (O b))) ∧
+      ∃ (K : Set B) (V : Set (B × MPt)) (Qh : H1SkyHomogeneousPtV1 B → ι × (Fin 5 → ℂ)),
+        K ∈ 𝓝 0 ∧ IsCompact K ∧ (∀ b ∈ K, (b,(0 : MPt)) ∈ V) ∧
+        H1RelativeContactSkyCoordinatesV1 Ω V (fun b => opToCalibratedAffine (O b)) Qh ∧
+        Extension Ω K V L O univ
+
+end ProjectiveTwistorEinsteinGerms.Cards
+end

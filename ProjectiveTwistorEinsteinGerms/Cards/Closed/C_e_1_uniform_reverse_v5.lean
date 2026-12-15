@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_e_1_uniform_reverse_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_5_filtration_families
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_5_inverse_defect_jets_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_5_finite_analytic_jets_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_e_1_uniform_reverse_v5 : T_e_1_uniform_reverse_v5 := S_e_1_uniform_reverse_v5_v1 C_e_5_filtration_families C_e_5_inverse_defect_jets_v5 C_h_5_finite_analytic_jets_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

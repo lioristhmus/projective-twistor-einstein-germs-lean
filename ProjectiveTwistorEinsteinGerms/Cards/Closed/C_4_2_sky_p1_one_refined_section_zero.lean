@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_sky_p1_one_refined_section_zero_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_entire_polynomial_growth
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_sky_p1_one_refined_section_zero : T_4_2_sky_p1_one_refined_section_zero := S_4_2_sky_p1_one_refined_section_zero_v1 C_holo_entire_polynomial_growth
+
+end ProjectiveTwistorEinsteinGerms.Cards

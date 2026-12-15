@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_moving_root_match_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_1_slit_moving_point_pullback_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2c_moving_retained_incidence_root_atlas_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_moving_root_match_v1 : T_9_12_moving_root_match_v1 := S_9_12_moving_root_match_v1_v1 C_h_1_slit_moving_point_pullback_v1 C_h_4c2c_moving_retained_incidence_root_atlas_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

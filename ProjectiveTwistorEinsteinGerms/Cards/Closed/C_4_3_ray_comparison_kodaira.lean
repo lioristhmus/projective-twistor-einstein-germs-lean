@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_ray_comparison_kodaira_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_incidence_angular_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_compared_kodaira_chain
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_coord_chart
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_ray_comparison_kodaira : T_4_3_ray_comparison_kodaira := S_4_3_ray_comparison_kodaira_v1 C_4_3_incidence_angular_lift C_4_3_compared_kodaira_chain C_4_3_sky_coord_chart
+
+end ProjectiveTwistorEinsteinGerms.Cards

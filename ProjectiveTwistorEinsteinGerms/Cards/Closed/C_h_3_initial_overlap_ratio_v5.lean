@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_initial_overlap_ratio_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_realized_inverse_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_1_actual_overlap_tau_root_ratio_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_initial_overlap_ratio_v5 : T_h_3_initial_overlap_ratio_v5 := S_h_3_initial_overlap_ratio_v5_v1 C_h_3_realized_inverse_v5 C_h_1_actual_overlap_tau_root_ratio_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

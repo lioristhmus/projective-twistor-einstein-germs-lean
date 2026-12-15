@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4_native_finite_cells_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_native_square_on_stars_v6
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4_native_finite_cells_v6 : T_h_4_native_finite_cells_v6 := S_h_4_native_finite_cells_v6_v1 C_h_4_native_square_on_stars_v6
+
+end ProjectiveTwistorEinsteinGerms.Cards

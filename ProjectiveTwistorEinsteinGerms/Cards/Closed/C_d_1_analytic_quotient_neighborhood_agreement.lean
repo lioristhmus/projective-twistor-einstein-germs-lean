@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_d_1_analytic_quotient_neighborhood_agreement_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_d_1_artin_analytic_ideal_membership_opens
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_d_1_analytic_quotient_neighborhood_agreement : T_d_1_analytic_quotient_neighborhood_agreement := S_d_1_analytic_quotient_neighborhood_agreement_v1 C_d_1_artin_analytic_ideal_membership_opens
+
+end ProjectiveTwistorEinsteinGerms.Cards

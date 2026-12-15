@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_phase_patch_sky_seed_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_moving_incidence_flight
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_phase_subunit_sky_match
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_phase_patch_sky_seed : T_4_3_phase_patch_sky_seed := S_4_3_phase_patch_sky_seed_v2 C_4_3_moving_incidence_flight C_4_3_phase_subunit_sky_match
+
+end ProjectiveTwistorEinsteinGerms.Cards

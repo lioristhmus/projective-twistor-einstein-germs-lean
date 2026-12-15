@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_fixed_source_transfer_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_10_counit_on_refined_finite_run_v6
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_fixed_source_transfer_v6 : T_9_12_fixed_source_transfer_v6 := S_9_12_fixed_source_transfer_v6_v1 C_9_10_counit_on_refined_finite_run_v6
+
+end ProjectiveTwistorEinsteinGerms.Cards

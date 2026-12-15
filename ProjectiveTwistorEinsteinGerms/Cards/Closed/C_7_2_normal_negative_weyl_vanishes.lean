@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_2_normal_negative_weyl_vanishes_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_2_framed_curvature_taylor
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_2_jet_negative_weyl_vanishes
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_2_normal_negative_weyl_vanishes : T_7_2_normal_negative_weyl_vanishes := S_7_2_normal_negative_weyl_vanishes_v1 C_7_2_framed_curvature_taylor C_7_2_jet_negative_weyl_vanishes
+
+end ProjectiveTwistorEinsteinGerms.Cards

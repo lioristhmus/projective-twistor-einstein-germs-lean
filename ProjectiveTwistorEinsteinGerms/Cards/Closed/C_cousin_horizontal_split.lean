@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_cousin_horizontal_split_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_cousin_vertical_split
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_cousin_horizontal_split : T_cousin_horizontal_split := S_cousin_horizontal_split_v1 C_cousin_vertical_split
+
+end ProjectiveTwistorEinsteinGerms.Cards

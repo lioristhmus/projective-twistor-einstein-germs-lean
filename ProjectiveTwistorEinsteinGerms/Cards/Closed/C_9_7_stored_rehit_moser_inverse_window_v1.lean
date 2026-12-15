@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_stored_rehit_moser_inverse_window_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_compact_parameter_inverse
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_stored_rehit_moser_inverse_window_v1 : T_9_7_stored_rehit_moser_inverse_window_v1 := S_9_7_stored_rehit_moser_inverse_window_v1_v1 C_6_2_compact_parameter_inverse
+
+end ProjectiveTwistorEinsteinGerms.Cards

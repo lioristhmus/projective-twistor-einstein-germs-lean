@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_straightened_moving_cover_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_7_prescribed_sky_straightening_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4b1_darboux_refinement_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c1a_cal_restrict_and_comp_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_straightened_moving_cover_v1 : T_9_7_straightened_moving_cover_v1 := S_9_7_straightened_moving_cover_v1_v1 C_9_7_prescribed_sky_straightening_v1 C_h_4b1_darboux_refinement_v2 C_h_4c1a_cal_restrict_and_comp_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

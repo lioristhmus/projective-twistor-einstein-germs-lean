@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_1_same_packet_admission_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_12_generated_same_packet_quantization_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_1_given_quantized_cover_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_1_prescribed_cover_admission_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_1_same_packet_admission_v1 : T_h_1_same_packet_admission_v1 := S_h_1_same_packet_admission_v1_v1 C_9_12_generated_same_packet_quantization_v1 C_h_1_given_quantized_cover_v1 C_h_1_prescribed_cover_admission_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

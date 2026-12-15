@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_2_short_leaf_e2_bridge_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_2_alpha_integrable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_1_penrose_inverse
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_2_3_ordinary_comparable_equiv
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_2_short_leaf_e2_bridge : T_7_2_short_leaf_e2_bridge := S_7_2_short_leaf_e2_bridge_v1 C_7_2_alpha_integrable C_e_1_penrose_inverse C_2_3_ordinary_comparable_equiv
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_d_1_artin_analytic_local_representative_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_d_1_artin_analytic_local_representative : T_d_1_artin_analytic_local_representative := S_d_1_artin_analytic_local_representative_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

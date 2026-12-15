@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_1_joint_affine_coefficients_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_d_1_marked_density_frame_comparison
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_1_joint_affine_coefficients_v4 : T_8_1_joint_affine_coefficients_v4 := S_8_1_joint_affine_coefficients_v4_v1 C_holo_osgood C_d_1_marked_density_frame_comparison
+
+end ProjectiveTwistorEinsteinGerms.Cards

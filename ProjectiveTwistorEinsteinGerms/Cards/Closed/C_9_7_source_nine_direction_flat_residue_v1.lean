@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_source_nine_direction_flat_residue_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_residue
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_source_nine_direction_flat_residue_v1 : T_9_7_source_nine_direction_flat_residue_v1 := S_9_7_source_nine_direction_flat_residue_v1_v1 C_6_jet_trunc_residue
+
+end ProjectiveTwistorEinsteinGerms.Cards

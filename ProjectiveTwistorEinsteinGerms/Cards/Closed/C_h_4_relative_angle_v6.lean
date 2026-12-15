@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4_relative_angle_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_relative_segre_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4_relative_angle_v6 : T_h_4_relative_angle_v6 := S_h_4_relative_angle_v6_v1 C_h_4_relative_segre_v6 C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

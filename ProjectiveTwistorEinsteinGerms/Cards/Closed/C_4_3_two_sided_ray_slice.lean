@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_two_sided_ray_slice_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_hit_slice_coordinates
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_two_sided_ray_slice : T_4_3_two_sided_ray_slice := S_4_3_two_sided_ray_slice_v1 C_4_3_hit_slice_coordinates
+
+end ProjectiveTwistorEinsteinGerms.Cards

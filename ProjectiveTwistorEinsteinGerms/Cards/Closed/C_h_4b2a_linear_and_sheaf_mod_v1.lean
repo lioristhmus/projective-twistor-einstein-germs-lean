@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4b2a_linear_and_sheaf_mod_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_and_finite_descent_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_8_relative_normalized_inner_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_3_moving_modules_and_framing_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4b2a_linear_and_sheaf_mod_v1 : T_h_4b2a_linear_and_sheaf_mod_v1 := S_h_4b2a_linear_and_sheaf_mod_v1_v1 C_f_1_local_model_and_finite_descent_v1 C_f_8_relative_normalized_inner_v1 C_g_1_local_model_v1 C_g_3_moving_modules_and_framing_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

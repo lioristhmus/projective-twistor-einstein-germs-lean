@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_cousin_p1_laurent_split_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_annulus_cauchy_integral
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_circle_integral_differentiable
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_cousin_p1_laurent_split : T_cousin_p1_laurent_split := S_cousin_p1_laurent_split_v1 C_holo_annulus_cauchy_integral C_holo_circle_integral_differentiable
+
+end ProjectiveTwistorEinsteinGerms.Cards

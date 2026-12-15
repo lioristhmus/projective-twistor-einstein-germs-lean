@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_e_2_integrable_uniform_fields_v5_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_e_2_integrable_uniform_fields_v5 : T_e_2_integrable_uniform_fields_v5 := S_e_2_integrable_uniform_fields_v5_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

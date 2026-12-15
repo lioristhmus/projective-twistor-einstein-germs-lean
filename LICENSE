@@ -5,11 +5,13 @@ The author's contributions to this repository use the following licenses.
 Lean source code and the Lake build configuration are licensed under the
 Apache License, Version 2.0. See LICENSE-APACHE-2.0.
 
-The README, BLUEPRINT.md, third-party documentation, release metadata and
+The README, BLUEPRINT.md, THEOREM-6.3.md, CORRESPONDENCE.md,
+third-party documentation, release metadata and
 checksums are licensed under Creative Commons Attribution 4.0 International
 (CC BY 4.0).
 See LICENSE-CC-BY-4.0.md.
 
 Third-party material retains its original license and attribution.
-THIRD-PARTY.md identifies the bundled mathlib adaptation. The external
-packages listed in lake-manifest.json are not redistributed here.
+THIRD-PARTY.md identifies the bundled mathlib and AxiomMath/Stacks
+adaptations. External packages listed in lake-manifest.json are not
+redistributed here.

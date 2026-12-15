@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_2_regular_selected_descent_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_2_selected_schouten_admission_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_2_regular_flagged_bundle_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_2_regular_selected_ray_test_v6
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_2_regular_selected_descent_v6 : T_j_2_regular_selected_descent_v6 := S_j_2_regular_selected_descent_v6_v1 C_j_2_selected_schouten_admission_v6 C_j_2_regular_flagged_bundle_v6 C_j_2_regular_selected_ray_test_v6
+
+end ProjectiveTwistorEinsteinGerms.Cards

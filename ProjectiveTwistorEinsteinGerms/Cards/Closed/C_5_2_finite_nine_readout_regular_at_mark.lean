@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_2_finite_nine_readout_regular_at_mark_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_2_nine_grid_right_inverse
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_2_finite_nine_readout_regular_at_mark : T_5_2_finite_nine_readout_regular_at_mark := S_5_2_finite_nine_readout_regular_at_mark_v1 C_5_2_nine_grid_right_inverse
+
+end ProjectiveTwistorEinsteinGerms.Cards

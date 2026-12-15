@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_g_2_integer_module_evolution_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_2b_inter_engine_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_g_2_integer_module_evolution_v1 : T_g_2_integer_module_evolution_v1 := S_g_2_integer_module_evolution_v1_v1 C_g_2b_inter_engine_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

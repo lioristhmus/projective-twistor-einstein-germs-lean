@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_d_1_flat_module_coefficient_kernel_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_d_1_flat_module_coefficient_kernel : T_d_1_flat_module_coefficient_kernel := S_d_1_flat_module_coefficient_kernel_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

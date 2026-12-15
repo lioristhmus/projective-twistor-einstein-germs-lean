@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_joint_hit_and_tractor_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_null_readout
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_frame_matrix
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_joint_hit_and_tractor_v5 : T_4_2_joint_hit_and_tractor_v5 := S_4_2_joint_hit_and_tractor_v5_v1 C_4_2_hit_unique C_4_2_hit_estimates C_4_2_null_readout C_4_2_tractor_frame_matrix
+
+end ProjectiveTwistorEinsteinGerms.Cards

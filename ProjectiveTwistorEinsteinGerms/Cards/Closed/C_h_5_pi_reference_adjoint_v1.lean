@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_5_pi_reference_adjoint_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_5_pi_adjoint_mixed_chain_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_5_adjoint_mixed_powers_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_5_pi_adjoint_expansion_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_5_pi_reference_adjoint_v1 : T_h_5_pi_reference_adjoint_v1 := S_h_5_pi_reference_adjoint_v1_v1 C_h_5_pi_adjoint_mixed_chain_v1 C_h_5_adjoint_mixed_powers_v1 C_h_5_pi_adjoint_expansion_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

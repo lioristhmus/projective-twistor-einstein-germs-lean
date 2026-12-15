@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_frame_near_identity_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_family_radial_frame
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_frame_near_identity : T_4_2_frame_near_identity := S_4_2_frame_near_identity_v1 C_4_1_family_radial_frame
+
+end ProjectiveTwistorEinsteinGerms.Cards

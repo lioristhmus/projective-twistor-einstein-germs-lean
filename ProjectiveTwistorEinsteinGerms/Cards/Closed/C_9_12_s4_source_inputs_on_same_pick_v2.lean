@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_s4_source_inputs_on_same_pick_v2_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_s4_source_inputs_on_same_pick_v2 : T_9_12_s4_source_inputs_on_same_pick_v2 := S_9_12_s4_source_inputs_on_same_pick_v2_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

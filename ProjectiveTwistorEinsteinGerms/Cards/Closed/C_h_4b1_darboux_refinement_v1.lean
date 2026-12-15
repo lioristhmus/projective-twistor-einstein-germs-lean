@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4b1_darboux_refinement_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4a_closed_star_and_contracts_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_1_uniform_complex_flow_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_flow_uniqueness
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_kodaira_line_section
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_O11
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4b1_darboux_refinement_v1 : T_h_4b1_darboux_refinement_v1 := S_h_4b1_darboux_refinement_v1_v1 C_h_4a_closed_star_and_contracts_v1 C_6_1_uniform_complex_flow_v1 C_4_1_flow_uniqueness C_holo_osgood C_4_3_kodaira_line_section C_p1p1_section_O11
+
+end ProjectiveTwistorEinsteinGerms.Cards

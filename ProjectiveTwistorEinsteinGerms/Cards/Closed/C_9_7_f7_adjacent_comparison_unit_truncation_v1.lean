@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_f7_adjacent_comparison_unit_truncation_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_jet_bch_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_f7_adjacent_comparison_unit_truncation_v1 : T_9_7_f7_adjacent_comparison_unit_truncation_v1 := S_9_7_f7_adjacent_comparison_unit_truncation_v1_v1 C_f_1_local_model_v1 C_f_1_jet_bch_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

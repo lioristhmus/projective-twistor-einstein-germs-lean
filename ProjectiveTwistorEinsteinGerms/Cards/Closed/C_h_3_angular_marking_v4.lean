@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_angular_marking_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_polynomial
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_angular_marking_v4 : T_h_3_angular_marking_v4 := S_h_3_angular_marking_v4_v1 C_p1p1_section_polynomial
+
+end ProjectiveTwistorEinsteinGerms.Cards

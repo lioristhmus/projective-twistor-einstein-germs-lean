@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_1_root_square_log_descent_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_negative
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_1_root_square_log_descent_v1 : T_h_1_root_square_log_descent_v1 := S_h_1_root_square_log_descent_v1_v1 C_p1p1_section_negative
+
+end ProjectiveTwistorEinsteinGerms.Cards

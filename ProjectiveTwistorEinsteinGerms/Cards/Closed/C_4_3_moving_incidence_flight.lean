@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_moving_incidence_flight_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_incidence_plaque_canonical_flow
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_plaque_transverse_time
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_moving_incidence_flight : T_4_3_moving_incidence_flight := S_4_3_moving_incidence_flight_v1 C_4_3_incidence_plaque_canonical_flow C_4_3_plaque_transverse_time
+
+end ProjectiveTwistorEinsteinGerms.Cards

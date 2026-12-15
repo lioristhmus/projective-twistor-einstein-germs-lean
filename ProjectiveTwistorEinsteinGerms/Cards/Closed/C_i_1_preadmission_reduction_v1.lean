@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_i_1_preadmission_reduction_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_affine_transition_matrix
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_affine_transition_cocycle
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_projective_coordinate_law
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_calibrated_section_germ
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_i_1_preadmission_reduction_v1 : T_i_1_preadmission_reduction_v1 := S_i_1_preadmission_reduction_v1_v1 C_5_7_affine_transition_matrix C_5_7_affine_transition_cocycle C_5_7_projective_coordinate_law C_5_7_calibrated_section_germ
+
+end ProjectiveTwistorEinsteinGerms.Cards

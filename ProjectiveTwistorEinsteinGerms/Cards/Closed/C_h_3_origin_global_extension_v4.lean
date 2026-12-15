@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_origin_global_extension_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c1_direct_rooted_quantizer_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_origin_covered_comparison_v4
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_origin_global_extension_v4 : T_h_3_origin_global_extension_v4 := S_h_3_origin_global_extension_v4_v1 C_h_4c1_direct_rooted_quantizer_v1 C_h_3_origin_covered_comparison_v4
+
+end ProjectiveTwistorEinsteinGerms.Cards

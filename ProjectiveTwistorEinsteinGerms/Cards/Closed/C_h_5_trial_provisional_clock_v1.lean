@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_5_trial_provisional_clock_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_fundamental_determinant
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_residue
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_5_trial_provisional_clock_v1 : T_h_5_trial_provisional_clock_v1 := S_h_5_trial_provisional_clock_v1_v1 C_5_3_fundamental_determinant C_6_jet_trunc_residue
+
+end ProjectiveTwistorEinsteinGerms.Cards

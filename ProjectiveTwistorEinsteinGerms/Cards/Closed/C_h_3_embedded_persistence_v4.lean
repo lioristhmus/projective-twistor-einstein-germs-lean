@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_embedded_persistence_v4_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_atlas_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_atlas_separation
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_embedded_persistence_v4 : T_h_3_embedded_persistence_v4 := S_h_3_embedded_persistence_v4_v2 C_4_2_ray_atlas_chart C_4_3_atlas_separation C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

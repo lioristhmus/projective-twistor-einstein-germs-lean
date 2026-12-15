@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_prescribed_frame_old_edge_map_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_7_prescribed_frame_old_edge_unit_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_jet_bch_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_jet_coeff_basic
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_prescribed_frame_old_edge_map_v1 : T_9_7_prescribed_frame_old_edge_map_v1 := S_9_7_prescribed_frame_old_edge_map_v1_v1 C_9_7_prescribed_frame_old_edge_unit_v1 C_f_1_local_model_v1 C_f_1_jet_bch_v1 C_5_jet_coeff_basic
+
+end ProjectiveTwistorEinsteinGerms.Cards

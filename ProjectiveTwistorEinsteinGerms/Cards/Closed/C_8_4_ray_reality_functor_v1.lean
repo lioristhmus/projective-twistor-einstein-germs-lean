@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_4_ray_reality_functor_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_4_ray_reality_functor_v1 : T_8_4_ray_reality_functor_v1 := S_8_4_ray_reality_functor_v1_v1 C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

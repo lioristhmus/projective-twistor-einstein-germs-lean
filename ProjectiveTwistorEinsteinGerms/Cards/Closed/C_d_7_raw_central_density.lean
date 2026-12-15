@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_d_7_raw_central_density_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_atlas_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_bilinear_section
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_O11
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_O00
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_d_7_raw_central_density : T_d_7_raw_central_density := S_d_7_raw_central_density_v1 C_4_2_ray_atlas_chart C_p1p1_bilinear_section C_p1p1_section_O11 C_p1p1_section_O00
+
+end ProjectiveTwistorEinsteinGerms.Cards

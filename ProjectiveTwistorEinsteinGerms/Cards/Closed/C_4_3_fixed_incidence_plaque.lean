@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_fixed_incidence_plaque_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_box_normalized_velocity
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_qfiber_null_pregeodesic
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_fixed_incidence_plaque : T_4_3_fixed_incidence_plaque := S_4_3_fixed_incidence_plaque_v1 C_4_3_box_normalized_velocity C_4_3_qfiber_null_pregeodesic
+
+end ProjectiveTwistorEinsteinGerms.Cards

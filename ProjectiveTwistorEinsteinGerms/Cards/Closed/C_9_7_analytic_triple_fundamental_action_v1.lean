@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_analytic_triple_fundamental_action_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_7_finite_amplitude_local_symbol_monoid_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_jet_bch_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_analytic_triple_fundamental_action_v1 : T_9_7_analytic_triple_fundamental_action_v1 := S_9_7_analytic_triple_fundamental_action_v1_v1 C_9_7_finite_amplitude_local_symbol_monoid_v1 C_f_1_jet_bch_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

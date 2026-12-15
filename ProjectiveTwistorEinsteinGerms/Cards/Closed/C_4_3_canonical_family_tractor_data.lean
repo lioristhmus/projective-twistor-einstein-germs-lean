@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_canonical_family_tractor_data_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_normalized_spinor_scale
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_buffered_hit_rescale
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_canonical_family_tractor_data : T_4_3_canonical_family_tractor_data := S_4_3_canonical_family_tractor_data_v1 C_4_3_normalized_spinor_scale C_4_3_buffered_hit_rescale
+
+end ProjectiveTwistorEinsteinGerms.Cards

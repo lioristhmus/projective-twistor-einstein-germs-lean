@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_compact_labels_avoid_atlas_point_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_atlas_same_symm
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_atlas_same_trans
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_compact_labels_avoid_atlas_point : T_4_2_compact_labels_avoid_atlas_point := S_4_2_compact_labels_avoid_atlas_point_v1 C_holo_atlas_same_symm C_holo_atlas_same_trans
+
+end ProjectiveTwistorEinsteinGerms.Cards

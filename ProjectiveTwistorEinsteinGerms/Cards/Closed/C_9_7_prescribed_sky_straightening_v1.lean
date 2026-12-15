@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_prescribed_sky_straightening_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_2_contact_factor_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4a_sheaf_contact_quant_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4b1_darboux_refinement_v2
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_prescribed_sky_straightening_v1 : T_9_7_prescribed_sky_straightening_v1 := S_9_7_prescribed_sky_straightening_v1_v1 C_h_2_contact_factor_v1 C_h_4a_sheaf_contact_quant_v1 C_h_4b1_darboux_refinement_v2
+
+end ProjectiveTwistorEinsteinGerms.Cards

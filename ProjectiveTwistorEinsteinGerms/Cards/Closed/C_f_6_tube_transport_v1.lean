@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_f_6_tube_transport_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_4_weyl_gevrey_bounds_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_4_transport_ops_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_interval_integral_fderiv
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_f_6_tube_transport_v1 : T_f_6_tube_transport_v1 := S_f_6_tube_transport_v1_v1 C_f_1_local_model_v1 C_f_4_weyl_gevrey_bounds_v1 C_f_4_transport_ops_v1 C_holo_osgood C_holo_interval_integral_fderiv
+
+end ProjectiveTwistorEinsteinGerms.Cards

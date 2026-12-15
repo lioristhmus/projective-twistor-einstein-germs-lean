@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_holomorphic_normal_frame_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_entire_polynomial_growth
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_holomorphic_normal_frame : T_7_1_holomorphic_normal_frame := S_7_1_holomorphic_normal_frame_v1 C_holo_osgood C_holo_entire_polynomial_growth
+
+end ProjectiveTwistorEinsteinGerms.Cards

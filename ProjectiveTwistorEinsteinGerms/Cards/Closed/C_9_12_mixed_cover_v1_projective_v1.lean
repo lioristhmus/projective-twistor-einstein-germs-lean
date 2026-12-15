@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_mixed_cover_v1_projective_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_12_mixed_mark_v1_projective_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_12_mixed_affine_parent_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_12_mixed_action_v1_projective_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_mixed_cover_v1_projective_v1 : T_9_12_mixed_cover_v1_projective_v1 := S_9_12_mixed_cover_v1_projective_v1_v1 C_9_12_mixed_mark_v1_projective_v1 C_9_12_mixed_affine_parent_v1 C_9_12_mixed_action_v1_projective_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

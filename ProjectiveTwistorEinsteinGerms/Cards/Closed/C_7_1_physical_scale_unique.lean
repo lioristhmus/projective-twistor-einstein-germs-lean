@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_physical_scale_unique_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_holomorphic_scale_frame
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_p1_line_mobius
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_physical_scale_unique : T_7_1_physical_scale_unique := S_7_1_physical_scale_unique_v1 C_holo_osgood C_7_1_holomorphic_scale_frame C_7_1_p1_line_mobius
+
+end ProjectiveTwistorEinsteinGerms.Cards

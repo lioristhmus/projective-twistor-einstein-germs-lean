@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c2c_independent_sky_closed_star_phase_parents_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c1b_op_refinement_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c2c_independent_sky_closed_star_phase_parents_v1 : T_h_4c2c_independent_sky_closed_star_phase_parents_v1 := S_h_4c2c_independent_sky_closed_star_phase_parents_v1_v1 C_h_4c1b_op_refinement_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

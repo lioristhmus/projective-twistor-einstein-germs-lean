@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_3_linearized_weyl_family_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_3_neg_massless_free_records
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_3_linearized_weyl_family_v1 : T_7_3_linearized_weyl_family_v1 := S_7_3_linearized_weyl_family_v1_v1 C_7_3_neg_massless_free_records
+
+end ProjectiveTwistorEinsteinGerms.Cards

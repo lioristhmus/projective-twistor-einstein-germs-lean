@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_cousin_vertical_split_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_cousin_rect_cauchy
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_cousin_segment_cauchy_differentiable
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_cousin_vertical_split : T_cousin_vertical_split := S_cousin_vertical_split_v1 C_cousin_rect_cauchy C_cousin_segment_cauchy_differentiable
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_1_generated_family_slit_action_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_1_family_prescribed_root_sheaf_lift_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_1_generated_family_slit_action_v1 : T_h_1_generated_family_slit_action_v1 := S_h_1_generated_family_slit_action_v1_v1 C_h_1_family_prescribed_root_sheaf_lift_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

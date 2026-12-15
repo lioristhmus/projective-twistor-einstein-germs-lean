@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_compact_sky_eventual_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_compact_incidence_patch_cores
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_compact_sky_eventual : T_4_3_compact_sky_eventual := S_4_3_compact_sky_eventual_v1 C_4_3_compact_incidence_patch_cores
+
+end ProjectiveTwistorEinsteinGerms.Cards

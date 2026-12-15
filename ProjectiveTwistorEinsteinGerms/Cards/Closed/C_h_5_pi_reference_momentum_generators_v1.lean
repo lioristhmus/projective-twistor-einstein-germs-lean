@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_5_pi_reference_momentum_generators_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_5_pi_reference_momentum01_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_5_pi_reference_momentum2_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_5_pi_reference_momentum_generators_v1 : T_h_5_pi_reference_momentum_generators_v1 := S_h_5_pi_reference_momentum_generators_v1_v1 C_h_5_pi_reference_momentum01_v1 C_h_5_pi_reference_momentum2_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

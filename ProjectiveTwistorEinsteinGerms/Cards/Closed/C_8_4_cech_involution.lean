@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_4_cech_involution_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_4_conj_holomorphic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_4_record_reality_equiv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_exists_normal_isometric
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_correspondence
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_2_4_metric_level
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_4_cech_involution : T_8_4_cech_involution := S_8_4_cech_involution_v1 C_8_4_conj_holomorphic C_8_4_record_reality_equiv C_4_1_exists_normal_isometric C_3_1_residue_correspondence C_2_4_metric_level
+
+end ProjectiveTwistorEinsteinGerms.Cards

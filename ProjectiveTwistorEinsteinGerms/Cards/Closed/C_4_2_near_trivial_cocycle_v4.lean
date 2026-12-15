@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_near_trivial_cocycle_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_sky_sup_complete_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_norming_analytic_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_passive_chart_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_bounded_trivial_coboundary_v4
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_near_trivial_cocycle_v4 : T_4_2_near_trivial_cocycle_v4 := S_4_2_near_trivial_cocycle_v4_v1 C_h_3_sky_sup_complete_v5 C_h_3_norming_analytic_v4 C_h_3_passive_chart_v4 C_4_2_bounded_trivial_coboundary_v4
+
+end ProjectiveTwistorEinsteinGerms.Cards

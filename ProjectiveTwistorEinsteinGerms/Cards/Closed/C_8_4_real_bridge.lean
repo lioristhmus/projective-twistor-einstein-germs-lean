@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_4_real_bridge_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_4_real_complexify_basic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_4_conj_holomorphic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_flow_uniqueness
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_4_real_bridge : T_8_4_real_bridge := S_8_4_real_bridge_v1 C_8_4_real_complexify_basic C_8_4_conj_holomorphic C_4_1_flow_uniqueness
+
+end ProjectiveTwistorEinsteinGerms.Cards

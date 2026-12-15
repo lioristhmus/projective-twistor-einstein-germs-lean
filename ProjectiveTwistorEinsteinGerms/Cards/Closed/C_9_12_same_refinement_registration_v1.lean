@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_same_refinement_registration_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_ray_comparison_induced_isometry
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_2_4_fixed_mark_isometric_iff_via
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_record_fixed_mark_invariant
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_same_refinement_registration_v1 : T_9_12_same_refinement_registration_v1 := S_9_12_same_refinement_registration_v1_v1 C_4_3_ray_comparison_induced_isometry C_2_4_fixed_mark_isometric_iff_via C_4_1_record_fixed_mark_invariant
+
+end ProjectiveTwistorEinsteinGerms.Cards

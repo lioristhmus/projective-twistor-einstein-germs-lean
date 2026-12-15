@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_compact_incidence_patch_cores_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_compact_incidence_patch_cores : T_4_3_compact_incidence_patch_cores := S_4_3_compact_incidence_patch_cores_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

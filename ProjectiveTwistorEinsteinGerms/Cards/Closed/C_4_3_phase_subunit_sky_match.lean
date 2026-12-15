@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_phase_subunit_sky_match_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_local_cross_hit
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_joint_flow_velocity
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_hit_slice_coordinates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_moving_subunit_sky_match
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_phase_subunit_sky_match : T_4_3_phase_subunit_sky_match := S_4_3_phase_subunit_sky_match_v1 C_4_3_local_cross_hit C_4_3_joint_flow_velocity C_4_3_hit_slice_coordinates C_4_3_moving_subunit_sky_match
+
+end ProjectiveTwistorEinsteinGerms.Cards

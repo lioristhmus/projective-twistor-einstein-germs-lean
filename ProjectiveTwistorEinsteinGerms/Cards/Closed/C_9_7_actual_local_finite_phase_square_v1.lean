@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_actual_local_finite_phase_square_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_7_finite_contact_phase_square_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft14_step_jet_calculus_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_flat_charts_cocycle
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_actual_local_finite_phase_square_v1 : T_9_7_actual_local_finite_phase_square_v1 := S_9_7_actual_local_finite_phase_square_v1_v1 C_9_7_finite_contact_phase_square_v1 C_5_ft14_step_jet_calculus_v1 C_5_flat_charts_cocycle
+
+end ProjectiveTwistorEinsteinGerms.Cards

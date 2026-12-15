@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_contact_levi_transition_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_levi_chain
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_holo_map_smooth_germ
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_contact_levi_transition : T_4_2_contact_levi_transition := S_4_2_contact_levi_transition_v1 C_4_2_sky_levi_chain C_4_2_holo_map_smooth_germ
+
+end ProjectiveTwistorEinsteinGerms.Cards

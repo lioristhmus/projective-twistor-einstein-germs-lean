@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c2c_exact_fixed_sky_closed_star_cover_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4a_closed_star_and_contracts_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c2c_exact_fixed_sky_closed_star_cover_v1 : T_h_4c2c_exact_fixed_sky_closed_star_cover_v1 := S_h_4c2c_exact_fixed_sky_closed_star_cover_v1_v1 C_h_4a_closed_star_and_contracts_v1 C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_stored_sheaf_triples_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4a_closed_star_and_contracts_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_7_sheaf_comparison_by_parent_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_stored_sheaf_triples_v1 : T_9_7_stored_sheaf_triples_v1 := S_9_7_stored_sheaf_triples_v1_v1 C_h_4a_closed_star_and_contracts_v1 C_9_7_sheaf_comparison_by_parent_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

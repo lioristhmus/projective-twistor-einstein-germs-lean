@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_mixed_clock_split_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_p1_cousin_global
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_p1_refined_section_zero
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_mixed_clock_split_v1 : T_9_12_mixed_clock_split_v1 := S_9_12_mixed_clock_split_v1_v1 C_4_2_sky_p1_cousin_global C_4_2_sky_p1_refined_section_zero C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

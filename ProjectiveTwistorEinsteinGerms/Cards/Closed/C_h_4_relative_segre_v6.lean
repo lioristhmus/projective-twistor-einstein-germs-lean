@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4_relative_segre_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_1_relative_sky_polarization_application_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_segre_frame
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_analytic_linear_observation_v4
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4_relative_segre_v6 : T_h_4_relative_segre_v6 := S_h_4_relative_segre_v6_v1 C_h_1_relative_sky_polarization_application_v1 C_4_3_sky_segre_frame C_4_3_analytic_linear_observation_v4
+
+end ProjectiveTwistorEinsteinGerms.Cards

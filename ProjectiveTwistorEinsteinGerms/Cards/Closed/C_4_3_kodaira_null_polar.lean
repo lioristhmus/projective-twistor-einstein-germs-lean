@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_kodaira_null_polar_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_projective_tangent_hyperplane
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_kodaira_null_polar : T_4_3_kodaira_null_polar := S_4_3_kodaira_null_polar_v1 C_4_3_projective_tangent_hyperplane
+
+end ProjectiveTwistorEinsteinGerms.Cards

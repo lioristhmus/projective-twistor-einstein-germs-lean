@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_raw_ray_connection_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_raw_ray_coeff_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_coord_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_qfiber_span
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_analytic_linear_observation_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_raw_ray_connection_v6 : T_4_3_raw_ray_connection_v6 := S_4_3_raw_ray_connection_v6_v1 C_4_3_raw_ray_coeff_v6 C_4_3_sky_coord_chart C_4_3_qfiber_span C_4_3_analytic_linear_observation_v4 C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

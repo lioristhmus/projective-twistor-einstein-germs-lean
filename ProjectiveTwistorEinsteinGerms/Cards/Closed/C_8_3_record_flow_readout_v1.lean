@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_3_record_flow_readout_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_3_spin_transport_and_lift_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_3_record_flow_convergence
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_2_4_adapted_coordinates_change
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_3_record_flow_readout_v1 : T_8_3_record_flow_readout_v1 := S_8_3_record_flow_readout_v1_v1 C_8_3_spin_transport_and_lift_v1 C_3_3_record_flow_convergence C_2_4_adapted_coordinates_change
+
+end ProjectiveTwistorEinsteinGerms.Cards

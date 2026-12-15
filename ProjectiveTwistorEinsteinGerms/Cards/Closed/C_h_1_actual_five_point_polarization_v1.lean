@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_1_actual_five_point_polarization_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_segre_frame
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_1_actual_affine_lift_family_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_1_actual_five_point_polarization_v1 : T_h_1_actual_five_point_polarization_v1 := S_h_1_actual_five_point_polarization_v1_v1 C_4_3_sky_segre_frame C_h_1_actual_affine_lift_family_v1 C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

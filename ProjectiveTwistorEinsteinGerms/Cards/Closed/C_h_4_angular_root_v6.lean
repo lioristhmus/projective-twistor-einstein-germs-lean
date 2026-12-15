@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4_angular_root_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_holo_root_near_one
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4_angular_root_v6 : T_h_4_angular_root_v6 := S_h_4_angular_root_v6_v1 C_7_1_holo_root_near_one
+
+end ProjectiveTwistorEinsteinGerms.Cards

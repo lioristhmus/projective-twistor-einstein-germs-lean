@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_f_5_negative_unit_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_star_primitive
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_f_5_negative_unit_v1 : T_f_5_negative_unit_v1 := S_f_5_negative_unit_v1_v1 C_f_1_local_model_v1 C_holo_star_primitive C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

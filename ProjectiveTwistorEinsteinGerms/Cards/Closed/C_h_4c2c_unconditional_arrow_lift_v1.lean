@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c2c_unconditional_arrow_lift_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2c_moving_full_spin_original_root_lift_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2c_rooted_comparison_assembly_and_id_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c2c_unconditional_arrow_lift_v1 : T_h_4c2c_unconditional_arrow_lift_v1 := S_h_4c2c_unconditional_arrow_lift_v1_v1 C_h_4c2c_moving_full_spin_original_root_lift_v1 C_h_4c2c_rooted_comparison_assembly_and_id_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c2d_lorentz_family_cover_to_ref_jop_v1_projective_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2d_lorentz_family_paired_restriction_bridge_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c2d_lorentz_family_cover_to_ref_jop_v1_projective_v1 : T_h_4c2d_lorentz_family_cover_to_ref_jop_v1_projective_v1 := S_h_4c2d_lorentz_family_cover_to_ref_jop_v1_projective_v1_v1 C_h_4c2d_lorentz_family_paired_restriction_bridge_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

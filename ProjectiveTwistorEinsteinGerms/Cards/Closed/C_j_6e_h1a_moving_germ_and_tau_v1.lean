@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_6e_h1a_moving_germ_and_tau_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4b1_darboux_refinement_v2
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_6e_h1a_moving_germ_and_tau_v1 : T_j_6e_h1a_moving_germ_and_tau_v1 := S_j_6e_h1a_moving_germ_and_tau_v1_v1 C_h_4b1_darboux_refinement_v2
+
+end ProjectiveTwistorEinsteinGerms.Cards

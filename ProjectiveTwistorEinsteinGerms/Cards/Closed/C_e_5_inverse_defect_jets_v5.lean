@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_e_5_inverse_defect_jets_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_5_joint_taylor_line_test_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_5_relative_taylor_factor_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_5_filtration_families
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_eq_iff_congruent
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_5_passive_interpolation_v5
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_e_5_inverse_defect_jets_v5 : T_e_5_inverse_defect_jets_v5 := S_e_5_inverse_defect_jets_v5_v1 C_e_5_joint_taylor_line_test_v5 C_e_5_relative_taylor_factor_v5 C_e_5_filtration_families C_6_jet_trunc_eq_iff_congruent C_e_5_passive_interpolation_v5
+
+end ProjectiveTwistorEinsteinGerms.Cards

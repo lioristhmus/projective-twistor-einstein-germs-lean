@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4_native_vector_readout_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_action_principal_v6
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4_native_vector_readout_v6 : T_h_4_native_vector_readout_v6 := S_h_4_native_vector_readout_v6_v1 C_h_4_action_principal_v6
+
+end ProjectiveTwistorEinsteinGerms.Cards

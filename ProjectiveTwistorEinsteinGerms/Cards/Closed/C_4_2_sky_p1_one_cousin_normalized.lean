@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_sky_p1_one_cousin_normalized_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_p1_one_cousin_local
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_p1_one_refined_section_zero
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_sky_p1_one_cousin_normalized : T_4_2_sky_p1_one_cousin_normalized := S_4_2_sky_p1_one_cousin_normalized_v1 C_4_2_sky_p1_one_cousin_local C_4_2_sky_p1_one_refined_section_zero
+
+end ProjectiveTwistorEinsteinGerms.Cards

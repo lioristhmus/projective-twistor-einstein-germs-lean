@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_6e_h3c_two_actual_beta_squares_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_6e_h3c_actual_beta_square_in_chart_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_6e_h3c_original_target_radii_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_6e_h3c_two_actual_beta_squares_v1 : T_j_6e_h3c_two_actual_beta_squares_v1 := S_j_6e_h3c_two_actual_beta_squares_v1_v1 C_j_6e_h3c_actual_beta_square_in_chart_v1 C_j_6e_h3c_original_target_radii_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

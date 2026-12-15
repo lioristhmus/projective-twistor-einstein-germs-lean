@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_physical_scale_exists_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_holomorphic_scale_frame
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_physical_scale_exists : T_7_1_physical_scale_exists := S_7_1_physical_scale_exists_v1 C_7_1_holomorphic_scale_frame
+
+end ProjectiveTwistorEinsteinGerms.Cards

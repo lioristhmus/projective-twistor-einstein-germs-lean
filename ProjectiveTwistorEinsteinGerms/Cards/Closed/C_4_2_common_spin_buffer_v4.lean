@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_common_spin_buffer_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_open_presentation
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_spin_sky_compact_homeomorph
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_common_spin_buffer_v4 : T_4_2_common_spin_buffer_v4 := S_4_2_common_spin_buffer_v4_v1 C_4_2_sky_open_presentation C_4_2_spin_sky_compact_homeomorph
+
+end ProjectiveTwistorEinsteinGerms.Cards

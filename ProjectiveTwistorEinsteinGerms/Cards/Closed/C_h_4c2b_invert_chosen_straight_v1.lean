@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c2b_invert_chosen_straight_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_and_finite_descent_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4a_closed_star_and_contracts_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2a_local_quant_and_unitary_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c2b_invert_chosen_straight_v1 : T_h_4c2b_invert_chosen_straight_v1 := S_h_4c2b_invert_chosen_straight_v1_v1 C_f_1_local_model_and_finite_descent_v1 C_h_4a_closed_star_and_contracts_v1 C_h_4c2a_local_quant_and_unitary_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

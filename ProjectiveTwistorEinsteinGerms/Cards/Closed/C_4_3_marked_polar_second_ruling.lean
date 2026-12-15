@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_marked_polar_second_ruling_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_segre_ruling_lines
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_metric_polar_covector
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_marked_polar_second_ruling : T_4_3_marked_polar_second_ruling := S_4_3_marked_polar_second_ruling_v1 C_4_3_segre_ruling_lines C_4_3_metric_polar_covector
+
+end ProjectiveTwistorEinsteinGerms.Cards

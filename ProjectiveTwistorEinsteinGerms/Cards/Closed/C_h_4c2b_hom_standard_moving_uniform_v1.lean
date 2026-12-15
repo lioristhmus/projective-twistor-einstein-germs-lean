@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c2b_hom_standard_moving_uniform_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4b2a_linear_and_sheaf_mod_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4b2b1_norm_gen_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_1_family_act_uniform_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c2b_hom_standard_moving_uniform_v1 : T_h_4c2b_hom_standard_moving_uniform_v1 := S_h_4c2b_hom_standard_moving_uniform_v1_v1 C_g_1_local_model_v1 C_h_4b2a_linear_and_sheaf_mod_v1 C_h_4b2b1_norm_gen_v1 C_g_1_family_act_uniform_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

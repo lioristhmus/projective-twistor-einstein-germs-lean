@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_3_same_finite_registration_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_3_finite_bianchi_step_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_3_bounded_input_registration_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_5_filtration_families
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_3_same_finite_registration_v6 : T_7_3_same_finite_registration_v6 := S_7_3_same_finite_registration_v6_v1 C_7_3_finite_bianchi_step_v6 C_7_3_bounded_input_registration_v5 C_e_5_filtration_families
+
+end ProjectiveTwistorEinsteinGerms.Cards

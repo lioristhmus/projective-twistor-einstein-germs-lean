@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_single_sky_module_extension_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_relative_classifier_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_relative_support_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_fixed_shared_normalized_three_edges_v2_point_v4
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_single_sky_module_extension_v4 : T_h_3_single_sky_module_extension_v4 := S_h_3_single_sky_module_extension_v4_v1 C_h_3_relative_classifier_v4 C_h_3_relative_support_v4 C_h_3_fixed_shared_normalized_three_edges_v2_point_v4
+
+end ProjectiveTwistorEinsteinGerms.Cards

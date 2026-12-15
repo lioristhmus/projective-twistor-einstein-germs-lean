@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_3_contact_local_optical_obstruction_v1_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_3_contact_local_optical_obstruction_v1 : T_9_3_contact_local_optical_obstruction_v1 := S_9_3_contact_local_optical_obstruction_v1_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

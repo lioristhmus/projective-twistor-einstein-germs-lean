@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_given_sky_graphs_tangent_generator_v1_point_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_given_sky_graphs_tangent_generator_v1_point_v4 : T_h_3_given_sky_graphs_tangent_generator_v1_point_v4 := S_h_3_given_sky_graphs_tangent_generator_v1_point_v4_v1 C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

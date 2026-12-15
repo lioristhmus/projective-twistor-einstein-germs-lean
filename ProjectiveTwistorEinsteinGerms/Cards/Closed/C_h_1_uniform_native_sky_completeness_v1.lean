@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_1_uniform_native_sky_completeness_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_O11
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_1_uniform_native_sky_completeness_v1 : T_h_1_uniform_native_sky_completeness_v1 := S_h_1_uniform_native_sky_completeness_v1_v1 C_p1p1_section_O11
+
+end ProjectiveTwistorEinsteinGerms.Cards

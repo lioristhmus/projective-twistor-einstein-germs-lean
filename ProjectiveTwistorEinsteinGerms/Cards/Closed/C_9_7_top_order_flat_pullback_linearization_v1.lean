@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_top_order_flat_pullback_linearization_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft13_defect_and_constant_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_top_order_flat_pullback_linearization_v1 : T_9_7_top_order_flat_pullback_linearization_v1 := S_9_7_top_order_flat_pullback_linearization_v1_v1 C_5_ft13_defect_and_constant_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

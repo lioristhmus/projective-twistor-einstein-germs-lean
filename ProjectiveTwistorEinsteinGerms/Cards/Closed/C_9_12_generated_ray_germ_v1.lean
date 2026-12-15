@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_generated_ray_germ_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_generated_ray_germ_v1 : T_9_12_generated_ray_germ_v1 := S_9_12_generated_ray_germ_v1_v1 C_4_2_hit_estimates
+
+end ProjectiveTwistorEinsteinGerms.Cards

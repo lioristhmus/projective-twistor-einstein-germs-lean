@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_2_fixed_quotient_descent_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_2_alpha_form_descent
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_2_universal_calibration
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_entire_polynomial_growth
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_2_fixed_quotient_descent_v1 : T_7_2_fixed_quotient_descent_v1 := S_7_2_fixed_quotient_descent_v1_v1 C_7_2_alpha_form_descent C_7_2_universal_calibration C_holo_entire_polynomial_growth
+
+end ProjectiveTwistorEinsteinGerms.Cards

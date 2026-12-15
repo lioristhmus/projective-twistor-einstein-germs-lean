@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_4_ordinary_cochain_family_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_4_ordinary_normal_cochain_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_4_product_cochain_identity_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_4_joint_incidence_quotient_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_ordinary_background_einstein
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_4_ordinary_cochain_family_v4 : T_7_4_ordinary_cochain_family_v4 := S_7_4_ordinary_cochain_family_v4_v1 C_7_4_ordinary_normal_cochain_v4 C_7_4_product_cochain_identity_v4 C_7_4_joint_incidence_quotient_v4 C_7_1_ordinary_background_einstein
+
+end ProjectiveTwistorEinsteinGerms.Cards

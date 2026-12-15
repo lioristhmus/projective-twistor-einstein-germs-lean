@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_ray_comparison_point_unique_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_ray_comparison_kodaira
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_projective_kodaira_injective
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_kodaira_line_section
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_ray_comparison_point_unique : T_4_3_ray_comparison_point_unique := S_4_3_ray_comparison_point_unique_v1 C_4_3_ray_comparison_kodaira C_4_3_projective_kodaira_injective C_4_3_kodaira_line_section
+
+end ProjectiveTwistorEinsteinGerms.Cards

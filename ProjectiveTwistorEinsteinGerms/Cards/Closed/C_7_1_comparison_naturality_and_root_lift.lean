@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_comparison_naturality_and_root_lift_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_physical_scale_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_p1_line_mobius
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_holo_root_near_one
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_comparison_naturality_and_root_lift : T_7_1_comparison_naturality_and_root_lift := S_7_1_comparison_naturality_and_root_lift_v1 C_holo_osgood C_7_1_physical_scale_unique C_7_1_p1_line_mobius C_7_1_holo_root_near_one
+
+end ProjectiveTwistorEinsteinGerms.Cards

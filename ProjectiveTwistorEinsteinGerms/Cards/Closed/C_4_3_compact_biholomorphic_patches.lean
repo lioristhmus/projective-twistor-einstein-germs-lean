@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_compact_biholomorphic_patches_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_plaque_image_domains
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_compact_biholomorphic_patches : T_4_3_compact_biholomorphic_patches := S_4_3_compact_biholomorphic_patches_v1 C_4_3_plaque_image_domains
+
+end ProjectiveTwistorEinsteinGerms.Cards

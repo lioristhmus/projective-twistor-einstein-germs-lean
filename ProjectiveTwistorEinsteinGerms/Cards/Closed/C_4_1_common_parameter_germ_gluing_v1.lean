@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_1_common_parameter_germ_gluing_v1_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_1_common_parameter_germ_gluing_v1 : T_4_1_common_parameter_germ_gluing_v1 := S_4_1_common_parameter_germ_gluing_v1_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

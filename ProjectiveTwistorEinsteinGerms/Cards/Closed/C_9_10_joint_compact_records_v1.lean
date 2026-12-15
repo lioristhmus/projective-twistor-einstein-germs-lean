@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_10_joint_compact_records_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_5_trial_raw_record_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_component_ev_bounds
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_family
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_10_joint_compact_records_v1 : T_9_10_joint_compact_records_v1 := S_9_10_joint_compact_records_v1_v1 C_c_5_trial_raw_record_bound C_3_1_residue_component_ev_bounds C_3_1_residue_family
+
+end ProjectiveTwistorEinsteinGerms.Cards

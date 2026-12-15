@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_d_1_artin_analytic_ideal_membership_opens_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_d_1_artin_analytic_generated_membership
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_d_1_artin_analytic_ideal_membership_opens : T_d_1_artin_analytic_ideal_membership_opens := S_d_1_artin_analytic_ideal_membership_opens_v1 C_d_1_artin_analytic_generated_membership
+
+end ProjectiveTwistorEinsteinGerms.Cards

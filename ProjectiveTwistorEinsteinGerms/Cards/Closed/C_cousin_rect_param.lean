@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_cousin_rect_param_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_cousin_vertical_split
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_cousin_horizontal_split
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_cousin_difference
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_cousin_glue
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_cousin_rect_param : T_cousin_rect_param := S_cousin_rect_param_v1 C_cousin_vertical_split C_cousin_horizontal_split C_cousin_difference C_cousin_glue
+
+end ProjectiveTwistorEinsteinGerms.Cards

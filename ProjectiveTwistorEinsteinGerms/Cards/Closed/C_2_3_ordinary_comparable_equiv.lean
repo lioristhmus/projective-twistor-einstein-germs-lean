@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_2_3_ordinary_comparable_equiv_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_2_3_ordinary_comparable_equiv : T_2_3_ordinary_comparable_equiv := S_2_3_ordinary_comparable_equiv_v1 C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

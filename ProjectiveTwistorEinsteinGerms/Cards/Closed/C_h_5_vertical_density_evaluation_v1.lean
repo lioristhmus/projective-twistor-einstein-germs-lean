@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_5_vertical_density_evaluation_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_d78_metric_ricci_bridge_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_kodaira_line_section
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_glue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_O00
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_5_vertical_density_evaluation_v1 : T_h_5_vertical_density_evaluation_v1 := S_h_5_vertical_density_evaluation_v1_v1 C_5_7_d78_metric_ricci_bridge_v1 C_4_3_kodaira_line_section C_4_3_sky_glue C_p1p1_section_O00 C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

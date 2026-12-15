@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_parallel_sky_frame_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_initial_sky_null_frame
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_parallel_null_frame
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_parallel_sky_frame : T_5_3_parallel_sky_frame := S_5_3_parallel_sky_frame_v1 C_5_3_initial_sky_null_frame C_5_3_parallel_null_frame
+
+end ProjectiveTwistorEinsteinGerms.Cards

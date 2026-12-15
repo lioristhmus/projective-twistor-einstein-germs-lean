@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_6e_h4e1_eta_chart_retag_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_2_4_metric_level
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_marked_isometry_uniqueness
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_3_general_germ_physical_hom_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_6e_h4e1_eta_chart_retag_v1 : T_j_6e_h4e1_eta_chart_retag_v1 := S_j_6e_h4e1_eta_chart_retag_v1_v1 C_2_4_metric_level C_4_1_marked_isometry_uniqueness C_8_3_general_germ_physical_hom_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

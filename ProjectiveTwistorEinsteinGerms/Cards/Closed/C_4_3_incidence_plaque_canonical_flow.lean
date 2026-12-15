@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_incidence_plaque_canonical_flow_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_fixed_incidence_plaque
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_family_flow_in_plaque
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_family_flow_component
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_incidence_plaque_canonical_flow : T_4_3_incidence_plaque_canonical_flow := S_4_3_incidence_plaque_canonical_flow_v1 C_4_3_fixed_incidence_plaque C_4_3_family_flow_in_plaque C_4_3_family_flow_component
+
+end ProjectiveTwistorEinsteinGerms.Cards

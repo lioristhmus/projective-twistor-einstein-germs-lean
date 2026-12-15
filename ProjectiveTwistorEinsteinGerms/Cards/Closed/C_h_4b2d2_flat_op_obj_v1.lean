@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4b2d2_flat_op_obj_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4b2d1_flat_cal_aff_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4b2a_linear_and_sheaf_mod_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4b2c_flat_ops_and_flattener_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4b2d2_flat_op_obj_v1 : T_h_4b2d2_flat_op_obj_v1 := S_h_4b2d2_flat_op_obj_v1_v1 C_h_4b2d1_flat_cal_aff_v1 C_h_4b2a_linear_and_sheaf_mod_v1 C_h_4b2c_flat_ops_and_flattener_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

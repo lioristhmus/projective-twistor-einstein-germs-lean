@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_sky_normal_contact_section_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_normal_transitions
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_atlas_sky_normal
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_sky_normal_contact_section : T_4_2_sky_normal_contact_section := S_4_2_sky_normal_contact_section_v1 C_4_2_sky_normal_transitions C_4_2_atlas_sky_normal
+
+end ProjectiveTwistorEinsteinGerms.Cards

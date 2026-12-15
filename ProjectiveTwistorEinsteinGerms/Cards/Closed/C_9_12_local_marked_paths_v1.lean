@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_local_marked_paths_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_3_spin_transport_and_lift_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_6e_designated_path_naturality_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_local_marked_paths_v1 : T_9_12_local_marked_paths_v1 := S_9_12_local_marked_paths_v1_v1 C_8_3_spin_transport_and_lift_v1 C_j_6e_designated_path_naturality_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

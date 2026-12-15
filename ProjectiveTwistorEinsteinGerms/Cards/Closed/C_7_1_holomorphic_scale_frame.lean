@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_holomorphic_scale_frame_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_entire_polynomial_growth
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_holo_root_near_one
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_holomorphic_normal_frame
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_holomorphic_central_calibration
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_holomorphic_scale_frame : T_7_1_holomorphic_scale_frame := S_7_1_holomorphic_scale_frame_v1 C_holo_osgood C_holo_entire_polynomial_growth C_7_1_holo_root_near_one C_7_1_holomorphic_normal_frame C_7_1_holomorphic_central_calibration
+
+end ProjectiveTwistorEinsteinGerms.Cards

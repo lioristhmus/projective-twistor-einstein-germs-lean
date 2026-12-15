@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_5_fixed_source_projection_obstruction_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_1_explicit_bracket
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_5_fixed_source_projection_obstruction_v1 : T_9_5_fixed_source_projection_obstruction_v1 := S_9_5_fixed_source_projection_obstruction_v1_v1 C_9_1_explicit_bracket
+
+end ProjectiveTwistorEinsteinGerms.Cards

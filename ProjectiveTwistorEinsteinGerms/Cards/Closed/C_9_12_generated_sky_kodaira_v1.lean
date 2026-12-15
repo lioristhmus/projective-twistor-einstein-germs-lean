@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_generated_sky_kodaira_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_coord_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_kodaira
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_twist
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_generated_sky_kodaira_v1 : T_9_12_generated_sky_kodaira_v1 := S_9_12_generated_sky_kodaira_v1_v1 C_4_3_sky_coord_chart C_4_2_sky_kodaira C_4_2_sky_twist
+
+end ProjectiveTwistorEinsteinGerms.Cards

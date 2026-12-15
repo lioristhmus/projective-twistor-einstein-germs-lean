@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_spin_curvature_algebra_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_2_framed_curvature_taylor
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_spin_curvature_algebra : T_7_1_spin_curvature_algebra := S_7_1_spin_curvature_algebra_v1 C_7_2_framed_curvature_taylor
+
+end ProjectiveTwistorEinsteinGerms.Cards

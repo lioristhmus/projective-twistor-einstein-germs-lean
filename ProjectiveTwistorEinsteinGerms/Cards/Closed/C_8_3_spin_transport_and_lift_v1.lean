@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_3_spin_transport_and_lift_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_linear_ode_family
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_flow_uniqueness
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_2_4_spin_lift_kernel
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_3_spin_transport_and_lift_v1 : T_8_3_spin_transport_and_lift_v1 := S_8_3_spin_transport_and_lift_v1_v1 C_holo_linear_ode_family C_4_1_flow_uniqueness C_2_4_spin_lift_kernel
+
+end ProjectiveTwistorEinsteinGerms.Cards

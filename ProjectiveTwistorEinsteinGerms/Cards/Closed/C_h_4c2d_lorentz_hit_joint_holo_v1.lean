@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c2d_lorentz_hit_joint_holo_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_incidence_angular_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_compared_kodaira_chain
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_coord_chart
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c2d_lorentz_hit_joint_holo_v1 : T_h_4c2d_lorentz_hit_joint_holo_v1 := S_h_4c2d_lorentz_hit_joint_holo_v1_v1 C_4_2_hit_unique C_4_3_incidence_angular_lift C_4_3_compared_kodaira_chain C_4_3_sky_coord_chart
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_fixed_family_patch_compatibility_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_incidence_cut_overlap
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_incidence_patch_center
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_distinct_plaque_centers
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_fixed_family_patch_compatibility : T_4_3_fixed_family_patch_compatibility := S_4_3_fixed_family_patch_compatibility_v2 C_4_3_incidence_cut_overlap C_4_3_incidence_patch_center C_4_3_distinct_plaque_centers
+
+end ProjectiveTwistorEinsteinGerms.Cards

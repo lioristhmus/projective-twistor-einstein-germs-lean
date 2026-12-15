@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_e_2_initialized_alpha_family_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_2_uniform_alpha_family_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_2_joint_commuting_flow_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_2_alpha_integrable
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_e_2_initialized_alpha_family_v1 : T_e_2_initialized_alpha_family_v1 := S_e_2_initialized_alpha_family_v1_v1 C_e_2_uniform_alpha_family_v1 C_e_2_joint_commuting_flow_v1 C_7_2_alpha_integrable
+
+end ProjectiveTwistorEinsteinGerms.Cards

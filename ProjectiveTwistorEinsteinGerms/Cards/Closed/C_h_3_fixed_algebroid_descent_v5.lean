@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_fixed_algebroid_descent_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_algebroid_atlas_analytic_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4b2a_linear_and_sheaf_mod_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_flattened_associator_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_one_parent_descent_v5
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_fixed_algebroid_descent_v5 : T_h_3_fixed_algebroid_descent_v5 := S_h_3_fixed_algebroid_descent_v5_v1 C_h_3_algebroid_atlas_analytic_v5 C_h_4b2a_linear_and_sheaf_mod_v1 C_h_3_flattened_associator_v5 C_h_3_one_parent_descent_v5
+
+end ProjectiveTwistorEinsteinGerms.Cards

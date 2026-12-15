@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_bounded_trivial_coboundary_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_contact_line_arbitrary_cover_h1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_partial_differentiable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_spin_sky_compact_homeomorph
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_O00_vec
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_bounded_trivial_coboundary_v4 : T_4_2_bounded_trivial_coboundary_v4 := S_4_2_bounded_trivial_coboundary_v4_v1 C_4_2_sky_contact_line_arbitrary_cover_h1 C_holo_partial_differentiable C_4_2_spin_sky_compact_homeomorph C_p1p1_section_O00_vec
+
+end ProjectiveTwistorEinsteinGerms.Cards

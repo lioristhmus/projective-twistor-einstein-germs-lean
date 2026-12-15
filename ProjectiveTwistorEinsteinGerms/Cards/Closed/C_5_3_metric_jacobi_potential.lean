@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_metric_jacobi_potential_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_jacobi_graph_curvature
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_metric_screen_ricci
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_metric_jacobi_potential : T_5_3_metric_jacobi_potential := S_5_3_metric_jacobi_potential_v1 C_5_3_jacobi_graph_curvature C_5_3_metric_screen_ricci
+
+end ProjectiveTwistorEinsteinGerms.Cards

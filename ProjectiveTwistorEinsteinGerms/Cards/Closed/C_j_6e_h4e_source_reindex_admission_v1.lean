@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_6e_h4e_source_reindex_admission_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2c_moving_recenter_and_spin_core_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_6e_h3c1a_ref_pullback_and_leg_nbhd_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_6e_h4e_source_reindex_admission_v1 : T_j_6e_h4e_source_reindex_admission_v1 := S_j_6e_h4e_source_reindex_admission_v1_v1 C_h_4c2c_moving_recenter_and_spin_core_v1 C_j_6e_h3c1a_ref_pullback_and_leg_nbhd_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

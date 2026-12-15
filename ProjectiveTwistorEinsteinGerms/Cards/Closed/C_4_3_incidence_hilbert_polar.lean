@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_incidence_hilbert_polar_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_fiber_velocity_inverse
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_metric_polar_covector
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_kodaira_null_polar
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_kodaira_jet
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_incidence_hilbert_polar : T_4_3_incidence_hilbert_polar := S_4_3_incidence_hilbert_polar_v1 C_4_3_fiber_velocity_inverse C_4_3_metric_polar_covector C_4_3_kodaira_null_polar C_4_3_kodaira_jet
+
+end ProjectiveTwistorEinsteinGerms.Cards

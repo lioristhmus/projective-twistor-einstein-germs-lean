@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_d_1_small_extension_chart_coefficients_type_zero_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_d_1_small_extension_chart_coefficients_type_zero : T_d_1_small_extension_chart_coefficients_type_zero := S_d_1_small_extension_chart_coefficients_type_zero_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

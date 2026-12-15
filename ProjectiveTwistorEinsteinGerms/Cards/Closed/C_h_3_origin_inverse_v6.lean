@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_origin_inverse_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4b2a_linear_and_sheaf_mod_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2d_lorentz_family_universal_darboux_gluing_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4a_closed_star_and_contracts_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_origin_inverse_v6 : T_h_3_origin_inverse_v6 := S_h_3_origin_inverse_v6_v1 C_f_1_local_model_v1 C_h_4b2a_linear_and_sheaf_mod_v1 C_h_4c2d_lorentz_family_universal_darboux_gluing_v1 C_h_4a_closed_star_and_contracts_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

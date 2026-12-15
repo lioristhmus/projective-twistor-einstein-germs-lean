@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_6_theta_selected_bundle_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_6_fixed_theta_sky_windows_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_6_admitted_regular_transport_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_atlas_core
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_6_theta_selected_bundle_v6 : T_j_6_theta_selected_bundle_v6 := S_j_6_theta_selected_bundle_v6_v1 C_j_6_fixed_theta_sky_windows_v6 C_j_6_admitted_regular_transport_v6 C_4_2_hit_atlas_core
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_1_normal_spin_transport_and_defect_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_4_normal_tractor_prolongation_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft13_linearized_curvature_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_1_normal_spin_transport_and_defect_v1 : T_j_1_normal_spin_transport_and_defect_v1 := S_j_1_normal_spin_transport_and_defect_v1_v1 C_5_4_normal_tractor_prolongation_v1 C_5_ft13_linearized_curvature_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

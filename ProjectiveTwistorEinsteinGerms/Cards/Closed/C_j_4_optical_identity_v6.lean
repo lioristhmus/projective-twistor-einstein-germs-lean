@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_4_optical_identity_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_4_optical_point_pencil_and_affine_slice_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_jet_trunc_congr_germ
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_4_optical_identity_v6 : T_j_4_optical_identity_v6 := S_j_4_optical_identity_v6_v1 C_j_4_optical_point_pencil_and_affine_slice_v1 C_6_jet_trunc_ring_hom C_6_3_jet_trunc_congr_germ
+
+end ProjectiveTwistorEinsteinGerms.Cards

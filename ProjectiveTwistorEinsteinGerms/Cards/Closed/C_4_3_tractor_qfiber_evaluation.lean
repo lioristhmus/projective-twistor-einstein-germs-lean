@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_tractor_qfiber_evaluation_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_tractor_split_connection
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_fiber_curve_transport
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_fiber_frame_velocity
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_linear
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_tractor_qfiber_evaluation : T_4_3_tractor_qfiber_evaluation := S_4_3_tractor_qfiber_evaluation_v1 C_4_3_tractor_split_connection C_4_3_fiber_curve_transport C_4_3_fiber_frame_velocity C_4_2_tractor_linear
+
+end ProjectiveTwistorEinsteinGerms.Cards

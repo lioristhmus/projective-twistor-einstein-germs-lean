@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_sky_p1_one_cousin_local_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_cousin_p1_two_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_cousin_p1_zero_class
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_laurent_split_identity
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_cech_laurent_split_holo
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_sky_p1_one_cousin_local : T_4_2_sky_p1_one_cousin_local := S_4_2_sky_p1_one_cousin_local_v1 C_cousin_p1_two_chart C_cousin_p1_zero_class C_p1p1_cech_laurent_split_identity C_p1p1_cech_laurent_split_holo
+
+end ProjectiveTwistorEinsteinGerms.Cards

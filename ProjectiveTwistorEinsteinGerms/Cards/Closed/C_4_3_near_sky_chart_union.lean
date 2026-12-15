@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_near_sky_chart_union_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_incidence_transverse_chart
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_near_sky_chart_union : T_4_3_near_sky_chart_union := S_4_3_near_sky_chart_union_v1 C_4_3_incidence_transverse_chart
+
+end ProjectiveTwistorEinsteinGerms.Cards

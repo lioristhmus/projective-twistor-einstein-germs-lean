@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_projective_segre_ordered_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_segre_ruling_lines
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_ordered_ruling_grid
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_segre_cone_automorphism
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_segre_projective_bijection
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_projective_segre_ordered : T_4_3_projective_segre_ordered := S_4_3_projective_segre_ordered_v1 C_4_3_segre_ruling_lines C_4_3_ordered_ruling_grid C_4_3_segre_cone_automorphism C_4_3_segre_projective_bijection
+
+end ProjectiveTwistorEinsteinGerms.Cards

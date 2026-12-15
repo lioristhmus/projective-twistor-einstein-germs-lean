@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_fiber_curve_transport_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_coord_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_fiber_frame_velocity
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_affine_curve_velocity
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_fiber_curve_transport : T_4_3_fiber_curve_transport := S_4_3_fiber_curve_transport_v1 C_4_3_sky_coord_chart C_4_3_fiber_frame_velocity C_4_3_affine_curve_velocity
+
+end ProjectiveTwistorEinsteinGerms.Cards

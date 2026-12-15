@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_1_shared_optical_pencils_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_1_shared_ray_pencils_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_1_incident_clock_transport_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_1_joint_optical_columns_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_d_1_marked_density_frame_comparison
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_1_shared_optical_pencils_v6 : T_8_1_shared_optical_pencils_v6 := S_8_1_shared_optical_pencils_v6_v1 C_8_1_shared_ray_pencils_v5 C_8_1_incident_clock_transport_v6 C_8_1_joint_optical_columns_v6 C_d_1_marked_density_frame_comparison
+
+end ProjectiveTwistorEinsteinGerms.Cards

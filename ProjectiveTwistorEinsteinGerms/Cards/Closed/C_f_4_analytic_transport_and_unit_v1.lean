@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_f_4_analytic_transport_and_unit_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_4_weyl_gevrey_bounds_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_4_transport_ops_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_4_transport_inv_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_5_negative_unit_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_6_tube_transport_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_f_4_analytic_transport_and_unit_v1 : T_f_4_analytic_transport_and_unit_v1 := S_f_4_analytic_transport_and_unit_v1_v1 C_f_4_weyl_gevrey_bounds_v1 C_f_4_transport_ops_v1 C_f_4_transport_inv_v1 C_f_5_negative_unit_v1 C_f_6_tube_transport_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_projective_kodaira_injective_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_segre_frame
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_projective_kodaira_injective : T_4_3_projective_kodaira_injective := S_4_3_projective_kodaira_injective_v1 C_4_3_sky_segre_frame
+
+end ProjectiveTwistorEinsteinGerms.Cards

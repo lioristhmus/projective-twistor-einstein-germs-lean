@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_levi_signed_cech_primitive_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_arbitrary_cover_h1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_levi_signed_cech_primitive : T_4_2_levi_signed_cech_primitive := S_4_2_levi_signed_cech_primitive_v1 C_4_2_sky_arbitrary_cover_h1
+
+end ProjectiveTwistorEinsteinGerms.Cards

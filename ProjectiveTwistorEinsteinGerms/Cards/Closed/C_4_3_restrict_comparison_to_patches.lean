@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_restrict_comparison_to_patches_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_atlas_chart
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_restrict_comparison_to_patches : T_4_3_restrict_comparison_to_patches := S_4_3_restrict_comparison_to_patches_v1 C_4_2_ray_atlas_chart
+
+end ProjectiveTwistorEinsteinGerms.Cards

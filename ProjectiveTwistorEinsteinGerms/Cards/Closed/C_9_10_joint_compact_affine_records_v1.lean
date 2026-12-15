@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_10_joint_compact_affine_records_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_10_joint_compact_metric_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_10_joint_compact_records_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_d78_schwarzian_ricci_einstein_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_10_joint_compact_affine_records_v1 : T_9_10_joint_compact_affine_records_v1 := S_9_10_joint_compact_affine_records_v1_v1 C_9_10_joint_compact_metric_v1 C_9_10_joint_compact_records_v1 C_5_7_d78_schwarzian_ricci_einstein_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

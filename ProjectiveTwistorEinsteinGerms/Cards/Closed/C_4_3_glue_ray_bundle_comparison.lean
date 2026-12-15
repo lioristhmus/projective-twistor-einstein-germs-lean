@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_glue_ray_bundle_comparison_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_ray_fiber_map_algebra
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_atlas_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_matrix_inv_differentiableAt
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_glue_ray_bundle_comparison : T_4_3_glue_ray_bundle_comparison := S_4_3_glue_ray_bundle_comparison_v1 C_4_3_ray_fiber_map_algebra C_4_2_ray_atlas_chart C_matrix_inv_differentiableAt
+
+end ProjectiveTwistorEinsteinGerms.Cards

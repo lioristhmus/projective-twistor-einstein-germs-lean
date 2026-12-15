@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_c_1_actual_fixed_lift_scalar_cocycle_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_ray_moore_penrose
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_local_primitive
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_cech_read_at_overlap
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_cech_guarded_read_at_overlap
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_c_1_scalar_lift_cocycle_of_cut_read
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_c_1_actual_fixed_lift_scalar_cocycle : T_c_1_actual_fixed_lift_scalar_cocycle := S_c_1_actual_fixed_lift_scalar_cocycle_v1.{0} C_c_1_ray_moore_penrose C_c_1_local_primitive C_c_1_cech_read_at_overlap C_c_1_cech_guarded_read_at_overlap C_c_1_scalar_lift_cocycle_of_cut_read
+
+end ProjectiveTwistorEinsteinGerms.Cards

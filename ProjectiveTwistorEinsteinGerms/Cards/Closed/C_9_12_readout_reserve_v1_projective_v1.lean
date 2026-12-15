@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_readout_reserve_v1_projective_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_open_presentation
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_tr3_p1p1_same_conv
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_readout_reserve_v1_projective_v1 : T_9_12_readout_reserve_v1_projective_v1 := S_9_12_readout_reserve_v1_projective_v1_v1 C_4_2_sky_open_presentation C_6_3_tr3_p1p1_same_conv
+
+end ProjectiveTwistorEinsteinGerms.Cards

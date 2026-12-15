@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_sky_projective_continuation_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_atlas_angular_composition
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_chart_identity
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_segre_projective_bijection
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_null_readout
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_sky_projective_continuation : T_4_3_sky_projective_continuation := S_4_3_sky_projective_continuation_v1 C_4_3_atlas_angular_composition C_4_3_sky_chart_identity C_4_3_segre_projective_bijection C_4_2_null_readout
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_1_joint_calibrated_affine_clock_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_joint_solder_evaluation_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_segre_frame
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_1_joint_calibrated_affine_clock_v4 : T_8_1_joint_calibrated_affine_clock_v4 := S_8_1_joint_calibrated_affine_clock_v4_v1 C_4_3_joint_solder_evaluation_v4 C_4_3_sky_segre_frame C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

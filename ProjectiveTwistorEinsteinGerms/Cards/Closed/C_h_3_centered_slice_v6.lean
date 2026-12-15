@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_centered_slice_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_relative_sup_family_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_sky_sup_complete_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_ten_germ_determination_v4
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_centered_slice_v6 : T_h_3_centered_slice_v6 := S_h_3_centered_slice_v6_v1 C_h_3_relative_sup_family_v4 C_h_3_sky_sup_complete_v5 C_holo_osgood C_h_3_ten_germ_determination_v4
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_5_refined_vertical_incidence_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_atlas_same_symm
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_atlas_chart
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_5_refined_vertical_incidence_v1 : T_h_5_refined_vertical_incidence_v1 := S_h_5_refined_vertical_incidence_v1_v1 C_holo_atlas_same_symm C_4_2_ray_atlas_chart
+
+end ProjectiveTwistorEinsteinGerms.Cards

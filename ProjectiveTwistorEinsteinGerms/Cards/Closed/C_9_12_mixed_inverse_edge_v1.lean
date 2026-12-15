@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_mixed_inverse_edge_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_compact_parameter_inverse
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_12_darboux_inverse_edge_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_mixed_inverse_edge_v1 : T_9_12_mixed_inverse_edge_v1 := S_9_12_mixed_inverse_edge_v1_v1 C_6_2_compact_parameter_inverse C_9_12_darboux_inverse_edge_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

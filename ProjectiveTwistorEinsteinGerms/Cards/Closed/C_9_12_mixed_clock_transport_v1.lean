@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_mixed_clock_transport_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_atlas_same_symm
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_atlas_same_trans
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_mixed_clock_transport_v1 : T_9_12_mixed_clock_transport_v1 := S_9_12_mixed_clock_transport_v1_v1 C_holo_atlas_same_symm C_holo_atlas_same_trans
+
+end ProjectiveTwistorEinsteinGerms.Cards

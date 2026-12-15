@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_2_curved_alpha_submersion_core_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_ray_geodesic_frame_identities
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_linear_ode_family
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_2_curved_alpha_submersion_core_v1 : T_8_2_curved_alpha_submersion_core_v1 := S_8_2_curved_alpha_submersion_core_v1_v1 C_4_1_ray_geodesic_frame_identities C_holo_linear_ode_family
+
+end ProjectiveTwistorEinsteinGerms.Cards

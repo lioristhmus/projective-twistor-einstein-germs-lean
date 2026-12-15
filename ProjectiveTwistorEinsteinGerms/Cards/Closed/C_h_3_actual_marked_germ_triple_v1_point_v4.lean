@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_actual_marked_germ_triple_v1_point_v4_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2b_invert_chosen_straight_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_1_actual_tau_germ_triple_v1_point_v4
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_actual_marked_germ_triple_v1_point_v4 : T_h_3_actual_marked_germ_triple_v1_point_v4 := S_h_3_actual_marked_germ_triple_v1_point_v4_v2 C_h_4c2b_invert_chosen_straight_v1 C_h_1_actual_tau_germ_triple_v1_point_v4
+
+end ProjectiveTwistorEinsteinGerms.Cards

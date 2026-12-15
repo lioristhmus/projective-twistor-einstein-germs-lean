@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_buffered_hit_rescale_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_flow_reparam
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_buffered_hit_rescale : T_4_3_buffered_hit_rescale := S_4_3_buffered_hit_rescale_v1 C_4_2_flow_reparam
+
+end ProjectiveTwistorEinsteinGerms.Cards

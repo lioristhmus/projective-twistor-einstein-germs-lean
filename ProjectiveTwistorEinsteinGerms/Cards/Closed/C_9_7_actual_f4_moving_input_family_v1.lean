@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_actual_f4_moving_input_family_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_4_analytic_transport_and_unit_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_6_tube_transport_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_actual_f4_moving_input_family_v1 : T_9_7_actual_f4_moving_input_family_v1 := S_9_7_actual_f4_moving_input_family_v1_v1 C_f_4_analytic_transport_and_unit_v1 C_f_6_tube_transport_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

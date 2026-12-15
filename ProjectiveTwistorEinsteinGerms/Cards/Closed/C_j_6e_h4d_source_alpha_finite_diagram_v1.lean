@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_6e_h4d_source_alpha_finite_diagram_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_6e_h4c_source_alpha_moving_nat_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_6e_h4e4_cross_chart_alpha_arrows_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_6e_h4d_source_alpha_finite_diagram_v1 : T_j_6e_h4d_source_alpha_finite_diagram_v1 := S_j_6e_h4d_source_alpha_finite_diagram_v1_v1 C_j_6e_h4c_source_alpha_moving_nat_v1 C_j_6e_h4e4_cross_chart_alpha_arrows_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

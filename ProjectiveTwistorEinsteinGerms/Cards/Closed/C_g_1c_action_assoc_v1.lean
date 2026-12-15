@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_g_1c_action_assoc_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_1a_weyl_and_action_basics_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_1b_elem_assoc_and_pres_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_g_1c_action_assoc_v1 : T_g_1c_action_assoc_v1 := S_g_1c_action_assoc_v1_v1 C_f_1_local_model_v1 C_g_1a_weyl_and_action_basics_v1 C_g_1b_elem_assoc_and_pres_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

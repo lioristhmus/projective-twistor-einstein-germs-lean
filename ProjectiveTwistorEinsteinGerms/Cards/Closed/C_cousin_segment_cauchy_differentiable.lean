@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_cousin_segment_cauchy_differentiable_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_interval_integral_fderiv
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_cousin_segment_cauchy_differentiable : T_cousin_segment_cauchy_differentiable := S_cousin_segment_cauchy_differentiable_v1 C_holo_interval_integral_fderiv
+
+end ProjectiveTwistorEinsteinGerms.Cards

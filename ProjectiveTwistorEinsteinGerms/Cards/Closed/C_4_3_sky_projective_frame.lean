@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_sky_projective_frame_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_segre_frame
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_metric_polar_covector
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_sky_projective_frame : T_4_3_sky_projective_frame := S_4_3_sky_projective_frame_v1 C_4_3_sky_segre_frame C_4_3_metric_polar_covector
+
+end ProjectiveTwistorEinsteinGerms.Cards

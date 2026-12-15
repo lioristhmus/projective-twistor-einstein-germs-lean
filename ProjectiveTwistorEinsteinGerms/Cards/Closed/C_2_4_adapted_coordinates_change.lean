@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_2_4_adapted_coordinates_change_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_2_4_adapted_coordinates_change : T_2_4_adapted_coordinates_change := S_2_4_adapted_coordinates_change_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

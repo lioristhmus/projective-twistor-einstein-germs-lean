@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c2c_moving_physical_chart_saturation_v1_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_affine_recognition_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c2c_moving_physical_chart_saturation_v1 : T_h_4c2c_moving_physical_chart_saturation_v1 := S_h_4c2c_moving_physical_chart_saturation_v1_v2 C_5_7_affine_recognition_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

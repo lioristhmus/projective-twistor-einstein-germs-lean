@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c2c_fixed_sky_module_patch_parent_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_compact_labels_avoid_atlas_point
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_atlas_same_symm
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_atlas_same_trans
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c2c_fixed_sky_module_patch_parent_v1 : T_h_4c2c_fixed_sky_module_patch_parent_v1 := S_h_4c2c_fixed_sky_module_patch_parent_v1_v1 C_4_2_compact_labels_avoid_atlas_point C_holo_atlas_same_symm C_holo_atlas_same_trans
+
+end ProjectiveTwistorEinsteinGerms.Cards

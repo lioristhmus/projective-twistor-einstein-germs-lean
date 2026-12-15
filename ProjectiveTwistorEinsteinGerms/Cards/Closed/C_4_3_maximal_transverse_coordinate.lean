@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_maximal_transverse_coordinate_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_maximal_transverse_coordinate : T_4_3_maximal_transverse_coordinate := S_4_3_maximal_transverse_coordinate_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

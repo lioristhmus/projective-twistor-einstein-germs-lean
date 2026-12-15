@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_5_an49_stored_affine_at_clock_frame_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_an20_clock1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_speed
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_physical_tractor_affine_at_hit
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_const_data
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_5_an49_stored_affine_at_clock_frame_v1 : T_h_5_an49_stored_affine_at_clock_frame_v1 := S_h_5_an49_stored_affine_at_clock_frame_v1_v1 C_6_2_an20_clock1 C_4_2_hit_estimates C_4_2_hit_speed C_4_2_physical_tractor_affine_at_hit C_4_2_tractor_const_data
+
+end ProjectiveTwistorEinsteinGerms.Cards

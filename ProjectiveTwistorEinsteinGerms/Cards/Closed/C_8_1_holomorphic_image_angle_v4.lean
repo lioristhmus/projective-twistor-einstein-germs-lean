@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_1_holomorphic_image_angle_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_1_joint_kodaira_inverse_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_1_holomorphic_image_angle_v4 : T_8_1_holomorphic_image_angle_v4 := S_8_1_holomorphic_image_angle_v4_v1 C_8_1_joint_kodaira_inverse_v4 C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

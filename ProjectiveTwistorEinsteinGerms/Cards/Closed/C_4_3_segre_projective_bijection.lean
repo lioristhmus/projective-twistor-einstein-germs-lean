@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_segre_projective_bijection_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_segre_cone_automorphism
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_segre_chart_lines
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_segre_projective_bijection : T_4_3_segre_projective_bijection := S_4_3_segre_projective_bijection_v1 C_4_3_segre_cone_automorphism C_4_3_segre_chart_lines
+
+end ProjectiveTwistorEinsteinGerms.Cards

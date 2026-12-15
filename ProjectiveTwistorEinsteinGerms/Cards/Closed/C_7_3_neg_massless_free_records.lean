@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_3_neg_massless_free_records_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_2_framed_curvature_taylor
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_component_ev_bounds
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_3_1_residue_correspondence
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_3_neg_massless_free_records : T_7_3_neg_massless_free_records := S_7_3_neg_massless_free_records_v1 C_7_2_framed_curvature_taylor C_3_1_residue_component_ev_bounds C_3_1_residue_correspondence
+
+end ProjectiveTwistorEinsteinGerms.Cards

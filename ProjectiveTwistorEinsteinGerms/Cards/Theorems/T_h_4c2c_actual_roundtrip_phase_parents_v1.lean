@@ -1,0 +1,47 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Definitions.D_h_4c2c_actual_roundtrip_phase_parents_v1
+
+@[expose] public section
+
+noncomputable section
+
+set_option autoImplicit false
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+open FixedTangent PlaneWaves CoordinateFields Filter Set
+open scoped Topology Matrix
+
+/-- The actual opposite phase pullbacks are inverse on matched open conic
+parents in the chosen intermediate chart. The matched parents contain every
+admissible phase point whose same chartwise image lies in the return side. -/
+def T_h_4c2c_actual_roundtrip_phase_parents_v1 : Prop :=
+  ∀ {ι κ : Type} {Lam : ℂ} (O1 : IndependentOperatorTuple ι) (O2 : IndependentOperatorTuple κ)
+    (h : CalibratedAffineHom ι κ) (g : CalibratedAffineHom κ ι),
+    let C := opToCalibratedAffine O1
+    let D := opToCalibratedAffine O2
+    IsIndependentOperatorObjectV2 Lam O1 → IsIndependentOperatorObjectV2 Lam O2 →
+    IsCalibratedAffineComparison C D h → IsCalibratedAffineComparison D C g →
+    CalibratedAffineComparisonGermEq C C (h4CompAffHom D h g) (idCalibratedAffineHom C) →
+    CalibratedAffineComparisonGermEq D D (h4CompAffHom C g h) (idCalibratedAffineHom D) →
+    ∃ (W : ι → Set P9Pt) (Z : κ → Set P9Pt),
+      IsAtlasNbhd C.U C.O C.phi W {p | ∃ a b z, p = C.Q 0 a b z} ∧
+      IsAtlasNbhd D.U D.O D.phi Z {p | ∃ a b z, p = D.Q 0 a b z} ∧
+      ∀ i j, ∃ V_s V_t : Set F1PhasePt,
+        let A := h4RoundtripPhaseSideV1 O1 O2 h g W i j
+        let B := h4RoundtripPhaseSideV1 O2 O1 g h Z j i
+        let Φ := opCompPhaseMap O1 h i j
+        let Ψ := opCompPhaseMap O2 g j i
+        V_s = A ∩ Ψ ⁻¹' B ∧ V_t = B ∩ Φ ⁻¹' A ∧
+        IsOpen V_s ∧ f1IsConic V_s ∧ V_s ⊆ opCompDtgt O2 O1 g j i ∧
+        IsOpen V_t ∧ f1IsConic V_t ∧ V_t ⊆ opCompDtgt O1 O2 h i j ∧
+        ContinuousOn Ψ V_s ∧ ContinuousOn Φ V_t ∧
+        (∀ p ∈ V_s, ∀ c : ℂ, c ≠ 0 → Ψ (p.1,c • p.2) = ((Ψ p).1,c • (Ψ p).2)) ∧
+        (∀ p ∈ V_t, ∀ c : ℂ, c ≠ 0 → Φ (p.1,c • p.2) = ((Φ p).1,c • (Φ p).2)) ∧
+        Set.MapsTo Ψ V_s V_t ∧ Set.MapsTo Φ V_t V_s ∧
+        (∀ q ∈ V_s, Φ (Ψ q) = q) ∧ (∀ q ∈ V_t, Ψ (Φ q) = q)
+
+end ProjectiveTwistorEinsteinGerms.Cards
+
+end

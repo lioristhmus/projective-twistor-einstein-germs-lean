@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_4_common_quotient_primitive_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_2_quotient_contour_rigidity
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_1_penrose_inverse
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_4_common_quotient_primitive_v4 : T_7_4_common_quotient_primitive_v4 := S_7_4_common_quotient_primitive_v4_v1 C_7_2_quotient_contour_rigidity C_e_1_penrose_inverse
+
+end ProjectiveTwistorEinsteinGerms.Cards

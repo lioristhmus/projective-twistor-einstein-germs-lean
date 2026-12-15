@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_incidence_straightening_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_1_uniform_complex_flow_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_flow_uniqueness
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_incidence_straightening_v4 : T_h_3_incidence_straightening_v4 := S_h_3_incidence_straightening_v4_v1 C_6_1_uniform_complex_flow_v1 C_4_1_flow_uniqueness C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

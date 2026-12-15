@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_6_same_hit_germ_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_6_refine_onto_canonical_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_whole_sky_atlas_neighbourhood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_glue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_central_sky_branch_value
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_compatible_core_neighbourhoods
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_6_same_hit_germ_v6 : T_j_6_same_hit_germ_v6 := S_j_6_same_hit_germ_v6_v1 C_j_6_refine_onto_canonical_v6 C_4_3_whole_sky_atlas_neighbourhood C_4_2_sky_glue C_4_2_central_sky_branch_value C_4_3_compatible_core_neighbourhoods
+
+end ProjectiveTwistorEinsteinGerms.Cards

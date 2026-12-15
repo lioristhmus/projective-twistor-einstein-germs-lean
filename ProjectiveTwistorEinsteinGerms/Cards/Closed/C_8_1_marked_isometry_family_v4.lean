@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_1_marked_isometry_family_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_family_exponential_joint
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_a_4_formal_marked_normal_uniqueness
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_record_fixed_mark_invariant
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_1_marked_isometry_family_v4 : T_8_1_marked_isometry_family_v4 := S_8_1_marked_isometry_family_v4_v1 C_4_1_family_exponential_joint C_a_4_formal_marked_normal_uniqueness C_4_1_record_fixed_mark_invariant
+
+end ProjectiveTwistorEinsteinGerms.Cards

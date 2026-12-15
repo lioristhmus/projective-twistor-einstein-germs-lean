@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_stored_zero_point_reference_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_7_cartan_zero_flat_flow_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_7_stored_zero_moser_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_fixed_flat_presentation
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_1_flat_transition_analytic_at
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_stored_zero_point_reference_v1 : T_9_7_stored_zero_point_reference_v1 := S_9_7_stored_zero_point_reference_v1_v1 C_9_7_cartan_zero_flat_flow_v1 C_9_7_stored_zero_moser_v1 C_6_fixed_flat_presentation C_5_1_flat_transition_analytic_at
+
+end ProjectiveTwistorEinsteinGerms.Cards

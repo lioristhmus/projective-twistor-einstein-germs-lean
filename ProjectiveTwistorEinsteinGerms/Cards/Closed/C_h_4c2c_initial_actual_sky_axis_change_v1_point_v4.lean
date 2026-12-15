@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c2c_initial_actual_sky_axis_change_v1_point_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2b_invert_chosen_straight_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c2c_initial_actual_sky_axis_change_v1_point_v4 : T_h_4c2c_initial_actual_sky_axis_change_v1_point_v4 := S_h_4c2c_initial_actual_sky_axis_change_v1_point_v4_v1 C_h_4c2b_invert_chosen_straight_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

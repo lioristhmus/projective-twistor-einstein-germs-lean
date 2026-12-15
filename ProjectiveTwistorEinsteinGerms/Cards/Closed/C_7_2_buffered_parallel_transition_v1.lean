@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_2_buffered_parallel_transition_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_2_short_leaf_e2_bridge
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_1_penrose_inverse
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_2_buffered_parallel_transition_v1 : T_7_2_buffered_parallel_transition_v1 := S_7_2_buffered_parallel_transition_v1_v1 C_7_2_short_leaf_e2_bridge C_e_1_penrose_inverse
+
+end ProjectiveTwistorEinsteinGerms.Cards

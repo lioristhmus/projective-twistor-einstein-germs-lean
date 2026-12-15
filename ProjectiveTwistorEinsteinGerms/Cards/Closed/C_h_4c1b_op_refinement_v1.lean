@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c1b_op_refinement_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4b1_darboux_refinement_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c1a_cal_restrict_and_comp_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c1b_op_refinement_v1 : T_h_4c1b_op_refinement_v1 := S_h_4c1b_op_refinement_v1_v1 C_h_4b1_darboux_refinement_v1 C_h_4c1a_cal_restrict_and_comp_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

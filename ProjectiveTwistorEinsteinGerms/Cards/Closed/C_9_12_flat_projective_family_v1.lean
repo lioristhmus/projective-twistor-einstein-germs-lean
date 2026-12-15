@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_flat_projective_family_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_10_relative_family_records_sheaf_counit_v1_projective_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_marked_isometry_uniqueness
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_2_4_fixed_mark_isometric_trans
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_flat_projective_family_v1 : T_9_12_flat_projective_family_v1 := S_9_12_flat_projective_family_v1_v1 C_9_10_relative_family_records_sheaf_counit_v1_projective_v1 C_4_1_marked_isometry_uniqueness C_2_4_fixed_mark_isometric_trans
+
+end ProjectiveTwistorEinsteinGerms.Cards

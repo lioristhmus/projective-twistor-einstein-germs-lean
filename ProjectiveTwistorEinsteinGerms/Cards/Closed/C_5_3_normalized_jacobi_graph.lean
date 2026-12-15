@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_normalized_jacobi_graph_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_normalized_jacobi_wronskians
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_jacobi_graph_curvature
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_normalized_jacobi_graph : T_5_3_normalized_jacobi_graph := S_5_3_normalized_jacobi_graph_v1 C_5_3_normalized_jacobi_wronskians C_5_3_jacobi_graph_curvature
+
+end ProjectiveTwistorEinsteinGerms.Cards

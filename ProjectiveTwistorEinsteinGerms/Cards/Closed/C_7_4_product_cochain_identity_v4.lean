@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_4_product_cochain_identity_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_4_fibrewise_cochain_identity_v4
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_4_product_cochain_identity_v4 : T_7_4_product_cochain_identity_v4 := S_7_4_product_cochain_identity_v4_v1 C_7_4_fibrewise_cochain_identity_v4
+
+end ProjectiveTwistorEinsteinGerms.Cards

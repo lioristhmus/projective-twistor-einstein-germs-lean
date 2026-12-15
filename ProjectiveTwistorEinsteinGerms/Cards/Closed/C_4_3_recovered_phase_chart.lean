@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_recovered_phase_chart_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_incidence_velocity_field
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_phase_spin_coordinates
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_fiber_velocity_inverse
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_fiberwise_inverse_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_qfiber_null_pregeodesic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_contDiffOn
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_recovered_phase_chart : T_4_3_recovered_phase_chart := S_4_3_recovered_phase_chart_v1 C_4_3_incidence_velocity_field C_4_3_phase_spin_coordinates C_4_3_fiber_velocity_inverse C_4_3_fiberwise_inverse_chart C_4_3_qfiber_null_pregeodesic C_holo_contDiffOn
+
+end ProjectiveTwistorEinsteinGerms.Cards

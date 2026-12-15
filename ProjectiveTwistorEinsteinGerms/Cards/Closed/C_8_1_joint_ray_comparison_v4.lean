@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_1_joint_ray_comparison_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_1_holomorphic_image_angle_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_1_incidence_section_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_ray_comparison_kodaira
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_segre_frame
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_1_joint_ray_comparison_v4 : T_8_1_joint_ray_comparison_v4 := S_8_1_joint_ray_comparison_v4_v1 C_8_1_holomorphic_image_angle_v4 C_8_1_incidence_section_v4 C_4_3_ray_comparison_kodaira C_4_3_sky_segre_frame
+
+end ProjectiveTwistorEinsteinGerms.Cards

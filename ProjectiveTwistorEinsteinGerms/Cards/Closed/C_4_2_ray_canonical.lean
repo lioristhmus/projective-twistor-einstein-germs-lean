@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_ray_canonical_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_atlas
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_transport_exists
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_canonical_conj
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hilbert_contact_core
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_bundle_core
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_ray_canonical : T_4_2_ray_canonical := S_4_2_ray_canonical_v1 C_4_2_hit_atlas C_4_2_tractor_transport_exists C_4_2_sky_canonical_conj C_4_2_hilbert_contact_core C_4_2_tractor_bundle_core
+
+end ProjectiveTwistorEinsteinGerms.Cards

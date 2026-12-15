@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c2c_actual_fixed_contact_edge_fd_family_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4a_sheaf_contact_quant_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_8_relative_normalized_inner_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c2c_actual_fixed_contact_edge_fd_family_v1 : T_h_4c2c_actual_fixed_contact_edge_fd_family_v1 := S_h_4c2c_actual_fixed_contact_edge_fd_family_v1_v1 C_h_4a_sheaf_contact_quant_v1 C_f_8_relative_normalized_inner_v1 C_f_1_local_model_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

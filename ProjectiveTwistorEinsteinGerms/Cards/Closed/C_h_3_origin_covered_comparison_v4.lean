@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_origin_covered_comparison_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_origin_quantized_roundtrip_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_1_refined_slit_root_slice_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_origin_quantized_sky_cover_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_origin_root_gluing_v4
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_origin_covered_comparison_v4 : T_h_3_origin_covered_comparison_v4 := S_h_3_origin_covered_comparison_v4_v1 C_h_3_origin_quantized_roundtrip_v4 C_h_1_refined_slit_root_slice_v1 C_h_3_origin_quantized_sky_cover_v4 C_h_3_origin_root_gluing_v4
+
+end ProjectiveTwistorEinsteinGerms.Cards

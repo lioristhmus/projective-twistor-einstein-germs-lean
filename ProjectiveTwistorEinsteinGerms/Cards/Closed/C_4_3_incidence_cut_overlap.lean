@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_incidence_cut_overlap_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_incidence_plaque_canonical_flow
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_two_incidence_cuts
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_charted_plaque_hit
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_plaque_inverse_overlap
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_incidence_cut_overlap : T_4_3_incidence_cut_overlap := S_4_3_incidence_cut_overlap_v1 C_4_3_incidence_plaque_canonical_flow C_4_3_two_incidence_cuts C_4_3_charted_plaque_hit C_4_3_plaque_inverse_overlap
+
+end ProjectiveTwistorEinsteinGerms.Cards

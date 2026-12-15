@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_joint_axis_comparison_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4b2a_linear_and_sheaf_mod_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_local_quantized_paths_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_position_transport_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_algebroid_atlas_analytic_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_local_family_edge_v5
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_joint_axis_comparison_v5 : T_h_3_joint_axis_comparison_v5 := S_h_3_joint_axis_comparison_v5_v1 C_h_4b2a_linear_and_sheaf_mod_v1 C_h_3_local_quantized_paths_v5 C_h_3_position_transport_v5 C_h_3_algebroid_atlas_analytic_v5 C_h_3_local_family_edge_v5
+
+end ProjectiveTwistorEinsteinGerms.Cards

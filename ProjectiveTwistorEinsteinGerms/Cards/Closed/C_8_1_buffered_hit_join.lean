@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_1_buffered_hit_join_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_single_arc
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_time_separation
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_estimates
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_1_buffered_hit_join : T_8_1_buffered_hit_join := S_8_1_buffered_hit_join_v1 C_4_2_short_single_arc C_4_2_short_time_separation C_4_2_hit_estimates
+
+end ProjectiveTwistorEinsteinGerms.Cards

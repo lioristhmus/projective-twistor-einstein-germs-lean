@@ -1,0 +1,18 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_physical_tractor_affine_at_hit_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_linear
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_const_data
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_frame_matrix
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_transport_null
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_unique
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hit_speed
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_null_readout
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_physical_tractor_affine_at_hit : T_4_2_physical_tractor_affine_at_hit := S_4_2_physical_tractor_affine_at_hit_v1 C_4_2_tractor_linear C_4_2_tractor_const_data C_4_2_tractor_frame_matrix C_4_2_tractor_transport_null C_4_2_hit_unique C_4_2_hit_speed C_4_2_null_readout
+
+end ProjectiveTwistorEinsteinGerms.Cards

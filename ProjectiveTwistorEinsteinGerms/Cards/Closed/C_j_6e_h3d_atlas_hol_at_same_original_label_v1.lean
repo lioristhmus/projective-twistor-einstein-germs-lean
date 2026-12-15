@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_6e_h3d_atlas_hol_at_same_original_label_v1_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_6e_h3d_atlas_hol_at_same_original_label_v1 : T_j_6e_h3d_atlas_hol_at_same_original_label_v1 := S_j_6e_h3d_atlas_hol_at_same_original_label_v1_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

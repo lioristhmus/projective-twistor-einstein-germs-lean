@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_finite_comparison_cores_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_incidence_patch_domains
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_compact_incidence_patch_cores
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_finite_comparison_cores : T_4_3_finite_comparison_cores := S_4_3_finite_comparison_cores_v1 C_4_3_incidence_patch_domains C_4_3_compact_incidence_patch_cores
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c2d_h1_literal_cap_b2_v1_projective_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2d_actual_hausdorff_open_germ_v1_projective_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c2d_h1_literal_cap_b2_v1_projective_v1 : T_h_4c2d_h1_literal_cap_b2_v1_projective_v1 := S_h_4c2d_h1_literal_cap_b2_v1_projective_v1_v1 C_h_4c2d_actual_hausdorff_open_germ_v1_projective_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_two_cut_tractor_transition_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_two_cut_affine_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_tractor_qfiber_evaluation
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_eval_transition
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_linear
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_two_cut_tractor_transition : T_4_3_two_cut_tractor_transition := S_4_3_two_cut_tractor_transition_v1 C_4_3_two_cut_affine_lift C_4_3_tractor_qfiber_evaluation C_4_3_sky_eval_transition C_4_2_tractor_linear
+
+end ProjectiveTwistorEinsteinGerms.Cards

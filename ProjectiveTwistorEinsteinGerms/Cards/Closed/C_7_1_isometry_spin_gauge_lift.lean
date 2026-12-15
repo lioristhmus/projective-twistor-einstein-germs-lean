@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_isometry_spin_gauge_lift_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_linear_ode_family
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_isometry_spin_gauge_lift : T_7_1_isometry_spin_gauge_lift := S_7_1_isometry_spin_gauge_lift_v1 C_holo_linear_ode_family
+
+end ProjectiveTwistorEinsteinGerms.Cards

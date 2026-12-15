@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_5_k5_reference_family_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_5_kappa_reference_analytic_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_5_pi_reference_analytic_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_5_fixed_reference_switches_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_5_pi_reference_inverse_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_5_k5_reference_family_v1 : T_h_5_k5_reference_family_v1 := S_h_5_k5_reference_family_v1_v1 C_h_5_kappa_reference_analytic_v1 C_h_5_pi_reference_analytic_v1 C_h_5_fixed_reference_switches_v1 C_h_5_pi_reference_inverse_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

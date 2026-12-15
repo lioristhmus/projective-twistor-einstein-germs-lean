@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4_comparison_charts_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_relative_graph_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_relative_inverse_chart_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_contact_germ_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_angular_root_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_12_affine_slice_transport_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_relative_segre_v6
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4_comparison_charts_v6 : T_h_4_comparison_charts_v6 := S_h_4_comparison_charts_v6_v1 C_h_4_relative_graph_v6 C_h_4_relative_inverse_chart_v6 C_h_4_contact_germ_v6 C_h_4_angular_root_v6 C_9_12_affine_slice_transport_v1 C_h_4_relative_segre_v6
+
+end ProjectiveTwistorEinsteinGerms.Cards

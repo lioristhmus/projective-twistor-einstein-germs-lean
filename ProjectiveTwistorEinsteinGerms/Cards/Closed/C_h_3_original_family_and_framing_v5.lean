@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_original_family_and_framing_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_complete_relative_module_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_relative_root_symbol_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_selected_cone_comparison_v5
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_original_family_and_framing_v5 : T_h_3_original_family_and_framing_v5 := S_h_3_original_family_and_framing_v5_v1 C_h_3_complete_relative_module_v5 C_h_3_relative_root_symbol_v5 C_h_3_selected_cone_comparison_v5
+
+end ProjectiveTwistorEinsteinGerms.Cards

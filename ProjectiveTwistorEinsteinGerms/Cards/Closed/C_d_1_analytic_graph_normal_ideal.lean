@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_d_1_analytic_graph_normal_ideal_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_d_1_analytic_graph_normal_ideal : T_d_1_analytic_graph_normal_ideal := S_d_1_analytic_graph_normal_ideal_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

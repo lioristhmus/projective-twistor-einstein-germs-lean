@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_g_5a_physical_triple_liouville_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_and_finite_descent_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_5a_physical_liouville_elimination_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_g_5a_physical_triple_liouville_v1 : T_g_5a_physical_triple_liouville_v1 := S_g_5a_physical_triple_liouville_v1_v1 C_f_1_local_model_and_finite_descent_v1 C_f_1_local_model_v1 C_g_5a_physical_liouville_elimination_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

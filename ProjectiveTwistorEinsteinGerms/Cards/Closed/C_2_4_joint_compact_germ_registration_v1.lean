@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_2_4_joint_compact_germ_registration_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_10_joint_compact_records_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_2_4_generated_ray_at_one_bridge_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_2_4_joint_compact_germ_registration_v1 : T_2_4_joint_compact_germ_registration_v1 := S_2_4_joint_compact_germ_registration_v1_v1 C_9_10_joint_compact_records_v1 C_2_4_generated_ray_at_one_bridge_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

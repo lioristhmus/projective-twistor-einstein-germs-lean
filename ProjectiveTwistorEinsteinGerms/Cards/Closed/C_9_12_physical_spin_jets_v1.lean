@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_physical_spin_jets_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_12_joint_spin_transport_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_3_spin_transport_and_lift_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_3_physical_isometry_hom_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_physical_spin_jets_v1 : T_9_12_physical_spin_jets_v1 := S_9_12_physical_spin_jets_v1_v1 C_9_12_joint_spin_transport_v1 C_8_3_spin_transport_and_lift_v1 C_8_3_physical_isometry_hom_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_analytic_linear_observation_v4_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_analytic_linear_observation_v4 : T_4_3_analytic_linear_observation_v4 := S_4_3_analytic_linear_observation_v4_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

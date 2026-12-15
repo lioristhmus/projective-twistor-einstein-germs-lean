@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_norming_analytic_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_fderiv_cauchy_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_iteratedFDeriv_comp_affine
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_norming_analytic_v4 : T_h_3_norming_analytic_v4 := S_h_3_norming_analytic_v4_v1 C_holo_fderiv_cauchy_bound C_holo_iteratedFDeriv_comp_affine
+
+end ProjectiveTwistorEinsteinGerms.Cards

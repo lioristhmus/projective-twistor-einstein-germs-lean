@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_6e_h4e_vertical_germ_rigidity_radius_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_calibrated_affine_equivalence_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_3_ray_affine_pullback_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_6a_curved_lt_bundle_and_beta_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_6e_h4e_vertical_germ_rigidity_radius_v1 : T_j_6e_h4e_vertical_germ_rigidity_radius_v1 := S_j_6e_h4e_vertical_germ_rigidity_radius_v1_v1 C_5_7_calibrated_affine_equivalence_v1 C_8_3_ray_affine_pullback_v1 C_j_6a_curved_lt_bundle_and_beta_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

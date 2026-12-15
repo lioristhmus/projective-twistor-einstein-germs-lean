@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_j_6e_h3a1a2_rooted_ref_germ_inj_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_6e_h3m3_moving_guarded_common_ref_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_j_6e_h3a1a2_rooted_ref_germ_inj_v1 : T_j_6e_h3a1a2_rooted_ref_germ_inj_v1 := S_j_6e_h3a1a2_rooted_ref_germ_inj_v1_v1 C_j_6e_h3m3_moving_guarded_common_ref_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

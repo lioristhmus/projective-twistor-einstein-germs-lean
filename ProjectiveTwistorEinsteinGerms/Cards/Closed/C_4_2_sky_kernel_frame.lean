@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_sky_kernel_frame_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_atlas_sky_normal
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_holo_map_smooth_germ
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_sky_kernel_frame : T_4_2_sky_kernel_frame := S_4_2_sky_kernel_frame_v1 C_4_2_atlas_sky_normal C_4_2_holo_map_smooth_germ
+
+end ProjectiveTwistorEinsteinGerms.Cards

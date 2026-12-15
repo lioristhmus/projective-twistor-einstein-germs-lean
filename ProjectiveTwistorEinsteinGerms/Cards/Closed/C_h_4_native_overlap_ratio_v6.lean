@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4_native_overlap_ratio_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_pair_patch_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_realized_inverse_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_1_actual_overlap_tau_root_ratio_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4_native_overlap_ratio_v6 : T_h_4_native_overlap_ratio_v6 := S_h_4_native_overlap_ratio_v6_v1 C_h_3_pair_patch_v5 C_h_3_realized_inverse_v5 C_h_1_actual_overlap_tau_root_ratio_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

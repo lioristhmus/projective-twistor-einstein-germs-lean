@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_p1_line_mobius_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_entire_polynomial_growth
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_p1_line_mobius : T_7_1_p1_line_mobius := S_7_1_p1_line_mobius_v1 C_holo_osgood C_holo_entire_polynomial_growth
+
+end ProjectiveTwistorEinsteinGerms.Cards

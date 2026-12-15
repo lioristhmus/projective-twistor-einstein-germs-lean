@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_canonical_subunit_hit_transport_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_flow_reparam
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_canonical_subunit_hit_transport : T_4_3_canonical_subunit_hit_transport := S_4_3_canonical_subunit_hit_transport_v1 C_4_2_flow_reparam
+
+end ProjectiveTwistorEinsteinGerms.Cards

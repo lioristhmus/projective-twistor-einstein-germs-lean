@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_sky_tangent_coboundary_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_p1_one_cousin_local
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_p1_one_cousin_normalized
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_p1_one_refined_section_zero
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_partial_differentiable
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_sky_tangent_coboundary_v4 : T_h_3_sky_tangent_coboundary_v4 := S_h_3_sky_tangent_coboundary_v4_v1 C_4_2_sky_p1_one_cousin_local C_4_2_sky_p1_one_cousin_normalized C_4_2_sky_p1_one_refined_section_zero C_holo_partial_differentiable
+
+end ProjectiveTwistorEinsteinGerms.Cards

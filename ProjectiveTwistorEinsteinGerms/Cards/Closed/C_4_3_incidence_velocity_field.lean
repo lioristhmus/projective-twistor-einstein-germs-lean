@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_incidence_velocity_field_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_maximal_transverse_coordinate
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_incidence_transverse_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_box_normalized_velocity
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_incidence_velocity_field : T_4_3_incidence_velocity_field := S_4_3_incidence_velocity_field_v1 C_4_3_maximal_transverse_coordinate C_4_3_incidence_transverse_chart C_4_3_box_normalized_velocity
+
+end ProjectiveTwistorEinsteinGerms.Cards

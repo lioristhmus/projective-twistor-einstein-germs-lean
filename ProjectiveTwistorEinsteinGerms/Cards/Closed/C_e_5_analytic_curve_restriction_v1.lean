@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_e_5_analytic_curve_restriction_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_5_filtration_families
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_e_5_analytic_curve_restriction_v1 : T_e_5_analytic_curve_restriction_v1 := S_e_5_analytic_curve_restriction_v1_v1 C_e_5_filtration_families
+
+end ProjectiveTwistorEinsteinGerms.Cards

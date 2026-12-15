@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_jet_clock_scaling_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_remainder
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_of_remainder
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft14_step_jet_calculus_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_jet_clock_scaling_v1 : T_9_7_jet_clock_scaling_v1 := S_9_7_jet_clock_scaling_v1_v1 C_6_jet_trunc_remainder C_6_jet_trunc_of_remainder C_5_ft14_step_jet_calculus_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

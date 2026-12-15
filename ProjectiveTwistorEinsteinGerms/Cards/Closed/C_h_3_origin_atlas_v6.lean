@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_origin_atlas_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_origin_action_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_origin_recovery_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_analytic_physical_family_v5
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_origin_atlas_v6 : T_h_3_origin_atlas_v6 := S_h_3_origin_atlas_v6_v1 C_h_3_origin_action_v6 C_h_3_origin_recovery_v6 C_h_3_analytic_physical_family_v5
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_source_plaque_rechart_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_source_sky_overlap
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_source_plaque_rechart : T_4_3_source_plaque_rechart := S_4_3_source_plaque_rechart_v1 C_4_3_source_sky_overlap
+
+end ProjectiveTwistorEinsteinGerms.Cards

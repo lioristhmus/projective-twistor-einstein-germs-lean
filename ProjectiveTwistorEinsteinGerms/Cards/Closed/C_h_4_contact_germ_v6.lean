@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4_contact_germ_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_atlas_same_symm
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_atlas_same_trans
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_6e_h3d_atlas_hol_at_same_original_label_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4_contact_germ_v6 : T_h_4_contact_germ_v6 := S_h_4_contact_germ_v6_v1 C_holo_atlas_same_symm C_holo_atlas_same_trans C_j_6e_h3d_atlas_hol_at_same_original_label_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

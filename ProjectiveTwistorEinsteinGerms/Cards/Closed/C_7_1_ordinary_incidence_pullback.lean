@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_1_ordinary_incidence_pullback_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_ordinary_incidence_north
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_1_ordinary_incidence_pullback : T_7_1_ordinary_incidence_pullback := S_7_1_ordinary_incidence_pullback_v1 C_7_1_ordinary_incidence_north C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

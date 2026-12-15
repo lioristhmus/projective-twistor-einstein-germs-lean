@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_2_completed_positive_weyl_vanishes_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_2_correction_chiral_span
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_2_completed_positive_weyl_vanishes : T_7_2_completed_positive_weyl_vanishes := S_7_2_completed_positive_weyl_vanishes_v1 C_7_2_correction_chiral_span
+
+end ProjectiveTwistorEinsteinGerms.Cards

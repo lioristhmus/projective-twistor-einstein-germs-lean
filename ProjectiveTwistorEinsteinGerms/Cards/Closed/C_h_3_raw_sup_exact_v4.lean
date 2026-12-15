@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_raw_sup_exact_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_raw_ambient_coboundary_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_spin_sky_compact_homeomorph
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_atlas_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_actual_atlas_derivative_cocycle
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_d_7_raw_central_contact_normal
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_raw_sup_exact_v4 : T_h_3_raw_sup_exact_v4 := S_h_3_raw_sup_exact_v4_v1 C_h_3_raw_ambient_coboundary_v4 C_4_2_spin_sky_compact_homeomorph C_4_2_ray_atlas_chart C_4_2_actual_atlas_derivative_cocycle C_d_7_raw_central_contact_normal C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

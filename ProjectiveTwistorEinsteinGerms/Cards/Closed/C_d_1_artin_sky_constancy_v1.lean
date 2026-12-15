@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_d_1_artin_sky_constancy_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_d_1_flat_analytic_graph_quotient
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_d_1_analytic_quotient_neighborhood_agreement
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_complete_point_objects_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_open_presentation
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_d_1_artin_sky_constancy_v1 : T_d_1_artin_sky_constancy_v1 := S_d_1_artin_sky_constancy_v1_v1 C_d_1_flat_analytic_graph_quotient C_d_1_analytic_quotient_neighborhood_agreement C_h_3_complete_point_objects_v1 C_4_2_sky_open_presentation
+
+end ProjectiveTwistorEinsteinGerms.Cards

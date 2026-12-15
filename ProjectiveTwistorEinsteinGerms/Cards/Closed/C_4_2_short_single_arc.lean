@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_short_single_arc_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_chart_segment
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_core_cover
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_hit_return
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_flow_arc
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_short_leaf_equivalence
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_short_single_arc : T_4_2_short_single_arc := S_4_2_short_single_arc_v1 C_4_2_short_chart_segment C_4_2_short_core_cover C_4_2_short_hit_return C_4_2_short_flow_arc C_4_2_short_leaf_equivalence
+
+end ProjectiveTwistorEinsteinGerms.Cards

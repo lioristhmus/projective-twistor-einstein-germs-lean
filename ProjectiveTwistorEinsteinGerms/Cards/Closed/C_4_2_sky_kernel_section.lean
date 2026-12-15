@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_sky_kernel_section_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_kernel_frame
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_normal_transitions
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_normal_weights
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_negative
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_sky_kernel_section : T_4_2_sky_kernel_section := S_4_2_sky_kernel_section_v1 C_4_2_sky_kernel_frame C_4_2_sky_normal_transitions C_4_2_sky_normal_weights C_p1p1_section_negative
+
+end ProjectiveTwistorEinsteinGerms.Cards

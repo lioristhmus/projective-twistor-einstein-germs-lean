@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_stored_normalized_overlap_contact_pullback_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_hilbert_transition
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_stored_normalized_overlap_contact_pullback_v1 : T_9_7_stored_normalized_overlap_contact_pullback_v1 := S_9_7_stored_normalized_overlap_contact_pullback_v1_v1 C_4_2_hilbert_transition
+
+end ProjectiveTwistorEinsteinGerms.Cards

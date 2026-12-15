@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_joint_chart_coherence_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_b_ray_object_exists
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_1_prop81_contact_affine_comparison_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_5_finite_analytic_jets_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_joint_chart_coherence_v5 : T_h_3_joint_chart_coherence_v5 := S_h_3_joint_chart_coherence_v5_v1 C_4_2_b_ray_object_exists C_8_1_prop81_contact_affine_comparison_v1 C_h_5_finite_analytic_jets_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

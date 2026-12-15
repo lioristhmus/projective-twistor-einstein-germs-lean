@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_1_marked_optical_coupling_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_1_marked_short_ray_comparison_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_4_optical_identity_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_1_contact_dual_calibration_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_1_marked_optical_coupling_v6 : T_8_1_marked_optical_coupling_v6 := S_8_1_marked_optical_coupling_v6_v1 C_8_1_marked_short_ray_comparison_v6 C_j_4_optical_identity_v6 C_8_1_contact_dual_calibration_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

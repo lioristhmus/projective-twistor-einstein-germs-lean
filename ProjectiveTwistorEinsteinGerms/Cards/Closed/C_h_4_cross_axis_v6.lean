@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4_cross_axis_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_contact_chart_pair_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_mixed_origin_hom_v6
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4_cross_axis_v6 : T_h_4_cross_axis_v6 := S_h_4_cross_axis_v6_v1 C_h_4_contact_chart_pair_v6 C_h_4_mixed_origin_hom_v6
+
+end ProjectiveTwistorEinsteinGerms.Cards

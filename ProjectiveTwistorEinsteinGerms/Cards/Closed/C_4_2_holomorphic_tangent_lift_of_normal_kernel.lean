@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_holomorphic_tangent_lift_of_normal_kernel_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_d_1_analytic_immersion_adapted_chart
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_holomorphic_tangent_lift_of_normal_kernel : T_4_2_holomorphic_tangent_lift_of_normal_kernel := S_4_2_holomorphic_tangent_lift_of_normal_kernel_v1 C_d_1_analytic_immersion_adapted_chart
+
+end ProjectiveTwistorEinsteinGerms.Cards

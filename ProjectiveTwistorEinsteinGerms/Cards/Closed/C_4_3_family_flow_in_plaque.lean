@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_family_flow_in_plaque_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_plaque_analytic_continuation
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_pregeodesic_prescribed_speed
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_family_flow_in_plaque : T_4_3_family_flow_in_plaque := S_4_3_family_flow_in_plaque_v1 C_4_3_plaque_analytic_continuation C_4_3_pregeodesic_prescribed_speed
+
+end ProjectiveTwistorEinsteinGerms.Cards

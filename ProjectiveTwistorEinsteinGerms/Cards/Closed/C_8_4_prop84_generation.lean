@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_4_prop84_generation_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_4_real_bridge
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_4_record_reality_equiv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_4_cech_involution
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_factorial_realization
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_2_4_metric_level
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_4_prop84_generation : T_8_4_prop84_generation := S_8_4_prop84_generation_v1 C_8_4_real_bridge C_8_4_record_reality_equiv C_8_4_cech_involution C_4_1_factorial_realization C_2_4_metric_level
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_atlas_sky_normal_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_levi_chain
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_holo_map_smooth_germ
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_contact_normal_fiber
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_atlas_sky_normal : T_4_2_atlas_sky_normal := S_4_2_atlas_sky_normal_v1 C_4_2_sky_levi_chain C_4_2_holo_map_smooth_germ C_4_2_contact_normal_fiber
+
+end ProjectiveTwistorEinsteinGerms.Cards

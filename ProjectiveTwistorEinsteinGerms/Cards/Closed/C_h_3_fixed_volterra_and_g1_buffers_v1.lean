@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_fixed_volterra_and_g1_buffers_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_2c_evol_properties_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_2b_inter_engine_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4b2a_linear_and_sheaf_mod_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_fixed_volterra_and_g1_buffers_v1 : T_h_3_fixed_volterra_and_g1_buffers_v1 := S_h_3_fixed_volterra_and_g1_buffers_v1_v1 C_g_2c_evol_properties_v1 C_g_2b_inter_engine_v1 C_g_1_local_model_v1 C_h_4b2a_linear_and_sheaf_mod_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

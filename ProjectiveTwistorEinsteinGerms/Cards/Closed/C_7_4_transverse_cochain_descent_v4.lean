@@ -1,0 +1,11 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_7_4_transverse_cochain_descent_v4_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_7_4_transverse_cochain_descent_v4 : T_7_4_transverse_cochain_descent_v4 := S_7_4_transverse_cochain_descent_v4_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

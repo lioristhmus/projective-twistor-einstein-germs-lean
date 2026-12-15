@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_2_4_actual_ray_components_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_2_4_joint_traced_ray_return_v5
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_2_4_actual_ray_components_v5 : T_2_4_actual_ray_components_v5 := S_2_4_actual_ray_components_v5_v1 C_2_4_joint_traced_ray_return_v5
+
+end ProjectiveTwistorEinsteinGerms.Cards

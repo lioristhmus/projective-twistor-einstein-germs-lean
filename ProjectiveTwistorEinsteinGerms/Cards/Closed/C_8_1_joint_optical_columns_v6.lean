@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_1_joint_optical_columns_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_d_1_marked_density_frame_comparison
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_d78_projective_jet_and_root_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_jet_trunc_congr_germ
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_3_jet_trunc_sub
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_1_joint_optical_columns_v6 : T_8_1_joint_optical_columns_v6 := S_8_1_joint_optical_columns_v6_v1 C_d_1_marked_density_frame_comparison C_5_7_d78_projective_jet_and_root_v1 C_6_jet_trunc_ring_hom C_6_3_jet_trunc_congr_germ C_6_3_jet_trunc_sub
+
+end ProjectiveTwistorEinsteinGerms.Cards

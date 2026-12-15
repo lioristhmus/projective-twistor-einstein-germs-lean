@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_5_an49_position_matches_calibrated_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_1_comparison_frame_pullback_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_frame_core
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_tractor_const_data
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_5_an49_position_matches_calibrated_v1 : T_h_5_an49_position_matches_calibrated_v1 := S_h_5_an49_position_matches_calibrated_v1_v1 C_8_1_comparison_frame_pullback_v1 C_4_2_ray_frame_core C_4_2_tractor_const_data
+
+end ProjectiveTwistorEinsteinGerms.Cards

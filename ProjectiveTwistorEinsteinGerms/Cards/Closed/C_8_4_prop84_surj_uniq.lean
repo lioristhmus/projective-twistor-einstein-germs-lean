@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_4_prop84_surj_uniq_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_4_conj_holomorphic
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_4_real_bridge
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_4_cech_involution
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_1_marked_isometry_uniqueness
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_2_4_metric_level
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_4_prop84_surj_uniq : T_8_4_prop84_surj_uniq := S_8_4_prop84_surj_uniq_v1 C_8_4_conj_holomorphic C_8_4_real_bridge C_8_4_cech_involution C_4_1_marked_isometry_uniqueness C_2_4_metric_level
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4_retained_identity_diagram_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_retained_identity_tests_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_origin_refinement_on_sky_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_origin_quad_refinement_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_j_6e_origin_return_square_v6
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4_retained_identity_diagram_v6 : T_h_4_retained_identity_diagram_v6 := S_h_4_retained_identity_diagram_v6_v1 C_h_4_retained_identity_tests_v6 C_h_4_origin_refinement_on_sky_v6 C_h_4_origin_quad_refinement_v6 C_j_6e_origin_return_square_v6
+
+end ProjectiveTwistorEinsteinGerms.Cards

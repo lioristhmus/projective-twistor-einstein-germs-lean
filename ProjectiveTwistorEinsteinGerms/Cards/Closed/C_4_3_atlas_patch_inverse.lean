@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_atlas_patch_inverse_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_atlas_sections_glue
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_atlas_patch_inverse : T_4_3_atlas_patch_inverse := S_4_3_atlas_patch_inverse_v1 C_4_3_atlas_sections_glue
+
+end ProjectiveTwistorEinsteinGerms.Cards

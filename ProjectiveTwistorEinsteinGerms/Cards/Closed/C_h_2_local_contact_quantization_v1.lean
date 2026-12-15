@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_2_local_contact_quantization_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_and_finite_descent_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_fderiv_cauchy_bound
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_2_contact_factor_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_2_local_contact_quantization_v1 : T_h_2_local_contact_quantization_v1 := S_h_2_local_contact_quantization_v1_v1 C_f_1_local_model_and_finite_descent_v1 C_holo_fderiv_cauchy_bound C_h_2_contact_factor_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

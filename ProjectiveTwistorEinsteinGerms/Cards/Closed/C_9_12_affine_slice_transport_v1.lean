@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_affine_slice_transport_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_incidence_angular_lift
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_compared_kodaira_chain
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_coord_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_kodaira_line_section
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_affine_slice_transport_v1 : T_9_12_affine_slice_transport_v1 := S_9_12_affine_slice_transport_v1_v1 C_4_3_incidence_angular_lift C_4_3_compared_kodaira_chain C_4_3_sky_coord_chart C_4_3_kodaira_line_section
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_1_prescribed_cover_admission_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_9_7_supported_module_gluing_on_refined_atlas_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_1_generated_root_germ_coordinate_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_1_prescribed_cover_admission_v1 : T_h_1_prescribed_cover_admission_v1 := S_h_1_prescribed_cover_admission_v1_v1 C_9_7_supported_module_gluing_on_refined_atlas_v2 C_h_1_generated_root_germ_coordinate_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

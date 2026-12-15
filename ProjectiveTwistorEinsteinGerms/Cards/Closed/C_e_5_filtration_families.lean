@@ -1,0 +1,17 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_e_5_filtration_families_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_5_filtration_flat
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_5_param_core
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_1_penrose_inverse
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_circle_integral_differentiable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_interval_integral_fderiv
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_e_5_filtration_families : T_e_5_filtration_families := S_e_5_filtration_families_v1 C_e_5_filtration_flat C_e_5_param_core C_e_1_penrose_inverse C_holo_circle_integral_differentiable C_holo_interval_integral_fderiv C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_holo_map_smooth_germ_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_contDiffOn
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_holo_map_smooth_germ : T_4_2_holo_map_smooth_germ := S_4_2_holo_map_smooth_germ_v1 C_holo_contDiffOn
+
+end ProjectiveTwistorEinsteinGerms.Cards

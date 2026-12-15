@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_3_highest_direction_variation_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_d_1_analytic_graph_normal_ideal
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_remainder
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_of_remainder
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_trunc_ring_hom
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_3_highest_direction_variation : T_6_3_highest_direction_variation := S_6_3_highest_direction_variation_v1 C_d_1_analytic_graph_normal_ideal C_6_jet_trunc_remainder C_6_jet_trunc_of_remainder C_6_jet_trunc_ring_hom
+
+end ProjectiveTwistorEinsteinGerms.Cards

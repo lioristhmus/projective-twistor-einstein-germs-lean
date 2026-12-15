@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_ten_germ_determination_v4_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_raw_ten_marking_v4
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_atlas_chart
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_ten_germ_determination_v4 : T_h_3_ten_germ_determination_v4 := S_h_3_ten_germ_determination_v4_v1 C_h_3_raw_ten_marking_v4 C_4_2_ray_atlas_chart
+
+end ProjectiveTwistorEinsteinGerms.Cards

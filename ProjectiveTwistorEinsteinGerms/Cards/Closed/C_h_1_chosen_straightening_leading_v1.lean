@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_1_chosen_straightening_leading_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_2a_leading_and_conj_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_1_chosen_straightening_leading_v1 : T_h_1_chosen_straightening_leading_v1 := S_h_1_chosen_straightening_leading_v1_v1 C_f_1_local_model_v1 C_g_1_local_model_v1 C_g_2a_leading_and_conj_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

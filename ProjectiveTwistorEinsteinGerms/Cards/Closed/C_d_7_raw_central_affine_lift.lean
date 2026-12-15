@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_d_7_raw_central_affine_lift_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_ray_atlas_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_arbitrary_cover_h1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_negative
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_d_7_raw_central_affine_lift : T_d_7_raw_central_affine_lift := S_d_7_raw_central_affine_lift_v1 C_4_2_ray_atlas_chart C_4_2_sky_arbitrary_cover_h1 C_p1p1_section_negative
+
+end ProjectiveTwistorEinsteinGerms.Cards

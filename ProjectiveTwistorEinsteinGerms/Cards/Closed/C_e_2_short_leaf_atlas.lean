@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_e_2_short_leaf_atlas_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_2_alpha_integrable
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_commuting_flow_family
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_e_2_sublevel_convex_2d
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_e_2_short_leaf_atlas : T_e_2_short_leaf_atlas := S_e_2_short_leaf_atlas_v1 C_7_2_alpha_integrable C_holo_commuting_flow_family C_e_2_sublevel_convex_2d
+
+end ProjectiveTwistorEinsteinGerms.Cards

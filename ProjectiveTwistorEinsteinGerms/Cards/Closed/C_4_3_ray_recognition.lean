@@ -1,0 +1,16 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_ray_recognition_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_i_reconstruction
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_ray_identification
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_ray_comparison_induced_isometry
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_fixed_mark_isometry_lifts_ray_comparison
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_fixed_mark_ray_faithfulness
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_ray_recognition : T_4_3_ray_recognition := S_4_3_ray_recognition_v1 C_4_3_i_reconstruction C_4_3_ray_identification C_4_3_ray_comparison_induced_isometry C_4_3_fixed_mark_isometry_lifts_ray_comparison C_4_3_fixed_mark_ray_faithfulness
+
+end ProjectiveTwistorEinsteinGerms.Cards

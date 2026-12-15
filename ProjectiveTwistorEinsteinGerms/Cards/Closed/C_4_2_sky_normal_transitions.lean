@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_2_sky_normal_transitions_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_contact_levi_transition
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_2_sky_normal_transitions : T_4_2_sky_normal_transitions := S_4_2_sky_normal_transitions_v1 C_4_2_contact_levi_transition
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_metric_pair_in_one_screen_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_tidal_frame_full
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_metric_pair_in_one_screen : T_5_3_metric_pair_in_one_screen := S_5_3_metric_pair_in_one_screen_v1 C_5_3_tidal_frame_full
+
+end ProjectiveTwistorEinsteinGerms.Cards

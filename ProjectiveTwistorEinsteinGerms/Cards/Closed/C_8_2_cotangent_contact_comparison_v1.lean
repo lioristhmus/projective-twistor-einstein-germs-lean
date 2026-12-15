@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_8_2_cotangent_contact_comparison_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_8_2_proj_cotangent_annihilator_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_8_2_cotangent_contact_comparison_v1 : T_8_2_cotangent_contact_comparison_v1 := S_8_2_cotangent_contact_comparison_v1_v1 C_8_2_proj_cotangent_annihilator_v1 C_holo_osgood
+
+end ProjectiveTwistorEinsteinGerms.Cards

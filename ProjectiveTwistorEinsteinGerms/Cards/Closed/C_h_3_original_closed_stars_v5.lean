@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_original_closed_stars_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_compact_actual_edges_v4
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_original_closed_stars_v5 : T_h_3_original_closed_stars_v5 := S_h_3_original_closed_stars_v5_v1 C_h_3_compact_actual_edges_v4
+
+end ProjectiveTwistorEinsteinGerms.Cards

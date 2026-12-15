@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_12_original_local_ricci_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_7_calibrated_affine_equivalence_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_marked_einstein_germ_congr
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_12_original_local_ricci_v1 : T_9_12_original_local_ricci_v1 := S_9_12_original_local_ricci_v1_v1 C_5_7_calibrated_affine_equivalence_v1 C_4_3_marked_einstein_germ_congr
+
+end ProjectiveTwistorEinsteinGerms.Cards

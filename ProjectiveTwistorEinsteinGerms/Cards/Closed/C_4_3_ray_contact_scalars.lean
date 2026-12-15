@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_ray_contact_scalars_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_contact_change_target_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_contact_multiplier_holomorphic
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_ray_contact_scalars : T_4_3_ray_contact_scalars := S_4_3_ray_contact_scalars_v1 C_4_3_contact_change_target_chart C_4_3_contact_multiplier_holomorphic
+
+end ProjectiveTwistorEinsteinGerms.Cards

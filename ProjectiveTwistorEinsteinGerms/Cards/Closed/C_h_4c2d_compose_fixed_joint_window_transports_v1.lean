@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c2d_compose_fixed_joint_window_transports_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2d_joint_conic_rectangle_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4c2d_joint_family_local_product_gluing_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c2d_compose_fixed_joint_window_transports_v1 : T_h_4c2d_compose_fixed_joint_window_transports_v1 := S_h_4c2d_compose_fixed_joint_window_transports_v1_v1 C_h_4c2d_joint_conic_rectangle_v1 C_h_4c2d_joint_family_local_product_gluing_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

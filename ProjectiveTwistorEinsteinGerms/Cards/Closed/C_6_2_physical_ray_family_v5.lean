@@ -1,0 +1,15 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_6_2_physical_ray_family_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_joint_hit_and_tractor_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_joint_material_sky_branch
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_glue
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_2_sky_basic
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_6_2_physical_ray_family_v5 : T_6_2_physical_ray_family_v5 := S_6_2_physical_ray_family_v5_v1 C_4_2_joint_hit_and_tractor_v5 C_6_2_joint_material_sky_branch C_4_2_sky_glue C_4_2_sky_basic
+
+end ProjectiveTwistorEinsteinGerms.Cards

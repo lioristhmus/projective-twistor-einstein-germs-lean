@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_actual_shared_moving_operator_associator_v4_point_v4_v2
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_actual_chart_clock_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_actual_shared_moving_operator_associator_v4_point_v4 : T_h_3_actual_shared_moving_operator_associator_v4_point_v4 := S_h_3_actual_shared_moving_operator_associator_v4_point_v4_v2 C_h_3_actual_chart_clock_v1 C_f_1_local_model_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_4_3_raw_ray_kernel_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_coord_chart
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_sky_segre_frame
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_kodaira_jet
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_4_3_raw_ray_kernel_v6 : T_4_3_raw_ray_kernel_v6 := S_4_3_raw_ray_kernel_v6_v1 C_4_3_sky_coord_chart C_4_3_sky_segre_frame C_4_3_kodaira_jet
+
+end ProjectiveTwistorEinsteinGerms.Cards

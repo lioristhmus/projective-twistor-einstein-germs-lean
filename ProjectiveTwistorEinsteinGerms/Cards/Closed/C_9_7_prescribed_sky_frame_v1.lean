@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_prescribed_sky_frame_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_holo_osgood
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_4_3_kodaira_line_section
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_p1p1_section_O11
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_prescribed_sky_frame_v1 : T_9_7_prescribed_sky_frame_v1 := S_9_7_prescribed_sky_frame_v1_v1 C_holo_osgood C_4_3_kodaira_line_section C_p1p1_section_O11
+
+end ProjectiveTwistorEinsteinGerms.Cards

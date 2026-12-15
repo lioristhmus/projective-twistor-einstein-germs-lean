@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_g_2d_jets_and_witness_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_2b_inter_engine_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_g_2d_jets_and_witness_v1 : T_g_2d_jets_and_witness_v1 := S_g_2d_jets_and_witness_v1_v1 C_f_1_local_model_v1 C_g_1_local_model_v1 C_g_2b_inter_engine_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

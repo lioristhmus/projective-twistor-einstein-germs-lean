@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_relative_root_symbol_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_holo_root_near_one
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_relative_root_symbol_v5 : T_h_3_relative_root_symbol_v5 := S_h_3_relative_root_symbol_v5_v1 C_7_1_holo_root_near_one
+
+end ProjectiveTwistorEinsteinGerms.Cards

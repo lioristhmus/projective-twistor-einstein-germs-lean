@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4c2c_fixed_sky_edge_tangent_flow_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_f_1_local_model_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_7_1_holo_root_near_one
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4c2c_fixed_sky_edge_tangent_flow_v1 : T_h_4c2c_fixed_sky_edge_tangent_flow_v1 := S_h_4c2c_fixed_sky_edge_tangent_flow_v1_v1 C_f_1_local_model_v1 C_7_1_holo_root_near_one
+
+end ProjectiveTwistorEinsteinGerms.Cards

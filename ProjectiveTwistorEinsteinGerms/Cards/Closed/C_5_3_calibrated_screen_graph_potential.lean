@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_5_3_calibrated_screen_graph_potential_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_3_jacobi_graph_curvature
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_5_3_calibrated_screen_graph_potential : T_5_3_calibrated_screen_graph_potential := S_5_3_calibrated_screen_graph_potential_v1 C_5_3_jacobi_graph_curvature
+
+end ProjectiveTwistorEinsteinGerms.Cards

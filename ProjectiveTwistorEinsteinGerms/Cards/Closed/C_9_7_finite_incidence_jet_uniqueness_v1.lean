@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_9_7_finite_incidence_jet_uniqueness_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_2_compact_parameter_inverse
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_6_jet_multivariate_comp_congruent
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_5_ft14_step_jet_calculus_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_9_7_finite_incidence_jet_uniqueness_v1 : T_9_7_finite_incidence_jet_uniqueness_v1 := S_9_7_finite_incidence_jet_uniqueness_v1_v1 C_6_2_compact_parameter_inverse C_6_jet_multivariate_comp_congruent C_5_ft14_step_jet_calculus_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

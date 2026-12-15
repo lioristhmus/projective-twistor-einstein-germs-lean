@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_g_2_tangent_transport_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_2a_leading_and_conj_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_2c_evol_properties_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_g_2d_jets_and_witness_v1
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_g_2_tangent_transport_v1 : T_g_2_tangent_transport_v1 := S_g_2_tangent_transport_v1_v1 C_g_2a_leading_and_conj_v1 C_g_2c_evol_properties_v1 C_g_2d_jets_and_witness_v1
+
+end ProjectiveTwistorEinsteinGerms.Cards

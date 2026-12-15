@@ -1,0 +1,12 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_d_7_raw_central_normal_visible_coboundary_v1_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_d_7_raw_central_normal_cover_primitives
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_d_7_raw_central_normal_visible_coboundary_v1 : T_d_7_raw_central_normal_visible_coboundary_v1 := S_d_7_raw_central_normal_visible_coboundary_v1_v1 C_d_7_raw_central_normal_cover_primitives
+
+end ProjectiveTwistorEinsteinGerms.Cards

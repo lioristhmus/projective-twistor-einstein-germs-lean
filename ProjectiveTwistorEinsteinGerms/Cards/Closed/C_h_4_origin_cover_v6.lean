@@ -1,0 +1,14 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_4_origin_cover_v6_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_origin_incidence_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_origin_marked_triple_v6
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_4_origin_moving_triangle_v6
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_4_origin_cover_v6 : T_h_4_origin_cover_v6 := S_h_4_origin_cover_v6_v1 C_h_4_origin_incidence_v6 C_h_4_origin_marked_triple_v6 C_h_4_origin_moving_triangle_v6
+
+end ProjectiveTwistorEinsteinGerms.Cards

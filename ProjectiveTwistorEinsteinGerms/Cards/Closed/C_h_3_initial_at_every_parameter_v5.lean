@@ -1,0 +1,13 @@
+module
+
+public import ProjectiveTwistorEinsteinGerms.Cards.Solutions.S_h_3_initial_at_every_parameter_v5_v1
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_relative_homogeneous_origin_v5
+public import ProjectiveTwistorEinsteinGerms.Cards.Closed.C_h_3_fixed_shared_normalized_three_edges_v2_point_v4
+
+@[expose] public section
+
+namespace ProjectiveTwistorEinsteinGerms.Cards
+
+theorem C_h_3_initial_at_every_parameter_v5 : T_h_3_initial_at_every_parameter_v5 := S_h_3_initial_at_every_parameter_v5_v1 C_h_3_relative_homogeneous_origin_v5 C_h_3_fixed_shared_normalized_three_edges_v2_point_v4
+
+end ProjectiveTwistorEinsteinGerms.Cards
