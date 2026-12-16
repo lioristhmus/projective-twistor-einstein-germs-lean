@@ -10,7 +10,7 @@ At order $N$, the finite construction determines the corrected geometry modulo $
 
 ## How to trace the Lean proof
 
-Start with the quantifiers. One admissible presentation `P` serves all bounded holomorphic input families and all single inputs. For each input, the statement supplies a finite execution record `E` and a normalization `F` **before** choosing the radii or the Cartan witness. For every $1<T_c<T_b<T_{\rm in}$ it supplies a witness. For **each** admissible witness `W` it then supplies an analytic normalization `B` with `B.Tc = Tc`. The comparison concerns this same `F` and `B.Y`. On the finite side, Lean represents the output by jets of analytic lifts with prescribed branch choices. [Family and single-input clauses](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_6_3_public_candidate_v2.lean)
+Start with the quantifiers. One admissible presentation `P` serves all bounded holomorphic input families and all single inputs. For each input, the statement supplies a finite execution record `E` and a normalization `F` **before** choosing the radii or the Cartan witness. For every $1<T_c<T_b<T_{\mathrm{in}}$ it supplies a witness. For **each** admissible witness `W` it then supplies an analytic normalization `B` with `B.Tc = Tc`. The comparison concerns this same `F` and `B.Y`. On the finite side, Lean represents the output by jets of analytic lifts with prescribed branch choices. [Family and single-input clauses](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_6_3_public_candidate_v2.lean)
 
 The final [checked declaration](ProjectiveTwistorEinsteinGerms/Cards/Closed/C_6_3_public_candidate_v2.lean) applies its [proof](ProjectiveTwistorEinsteinGerms/Cards/Solutions/S_6_3_public_candidate_v2_v1.lean) to 13 previously proved declarations. Each link in the table points to a direct proof argument. The rows group those arguments by their mathematical role.
 
@@ -28,11 +28,11 @@ The [package entry point](ProjectiveTwistorEinsteinGerms.lean) also imports sepa
 
 ## Reading the conclusion
 
-The [stored-tuple agreement predicate](ProjectiveTwistorEinsteinGerms/Cards/Definitions/D_6_3_milestone_interfaces_v1.lean#L274-L297) gives compatible truncations on the marked sky core. The neighborhood where the original finite output agrees with the analytic jet may depend on $N$. The analytic representative supplies a common domain for its coefficients. At $\varepsilon=1$ the Taylor series sums to `B.Y p 1`. One circle bound $M_C$ works across the retained parameter set and yields, for $1<T_*<T_c$,
+The [stored-tuple agreement predicate](ProjectiveTwistorEinsteinGerms/Cards/Definitions/D_6_3_milestone_interfaces_v1.lean#L274-L297) gives compatible truncations on the marked sky core. The neighborhood where the original finite output agrees with the analytic jet may depend on $N$. The analytic representative supplies a common domain for its coefficients. At $\varepsilon=1$ the Taylor series sums to `B.Y p 1`. One circle bound $M_C$ works across the retained parameter set and yields, for $1<T_{\ast}<T_c$,
 
 $$
-\left\|Y_C(1)-X_N(1)\right\|
-\le M_C\,\frac{T_*^{-(N+1)}}{1-T_*^{-1}}.
+\left\lVert Y_C(1)-X_N(1)\right\rVert
+\le M_C\hspace{0.167em}\frac{T_{\ast}^{-(N+1)}}{1-T_{\ast}^{-1}}.
 $$
 
 Here $X_N(1)$ evaluates the degree-$N$ coefficient polynomial. On the spacetime side the theorem compares all six components of the selected section. On the ray atlas it compares the distinguished sections $I$ and $X$ and their three Gram pairings in the chosen chart frame, as well as the stored Cauchy data. For a fixed amplitude and input parameter, the section coordinates and these three pairings are constant in the chart variables. The full rank-six transition matrices, nonlinear changes of the trial atlas, and fixed finite conditioned point/spin diagrams remain outside this milestone. [Theorem 6.3 scope and build record](THEOREM-6.3.md) | [Correspondence through Theorem 9.12](CORRESPONDENCE.md)

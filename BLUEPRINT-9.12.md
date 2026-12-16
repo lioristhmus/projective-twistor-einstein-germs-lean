@@ -44,12 +44,12 @@ Both live on the same $T_0$. The opposite chirality enters the operator descript
 
 1. **Extract and realize both records.** The [two-chart normal form](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_3_1_cech_normal_form.lean#L16) gives coefficient data. The [ordered bounds](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_b_4_ordered_coefficient_bounds.lean#L18) and [record flow](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_3_3_record_flow_convergence.lean#L11) lead to convergent local geometry. The [Cartan realization](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_4_1_cartan_realization_einstein_germ.lean#L23) gives a marked Einstein germ. For the converse read the [extraction of data from a germ](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_4_1_general_germ_converse.lean#L16) and the [coverage statement](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_4_1_covers_all_germs.lean#L19) together. The [theorem for the geometric correspondence](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_2_4_main_correspondence_v1.lean#L47) collects the marked comparisons.
 2. **Correct the finite construction before comparing it with its analytic target.** At a trial stage compute the [actual optical defect](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_5_5_actual_defect_to_schouten_class_v1.lean#L44) and identify its class. The [fixed-rule transcript](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_5_9_fixed_rule_canonical_transcript_v2.lean#L27) connects that computation to the successive corrections. The choice of the finite rule precedes the analytic comparison. This order matters because choosing the truncations of an already known analytic solution would bypass the assertion about the prescribed source construction.
-3. **Identify the stored data.** The [uniform Cartan geometry](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_6_1_cartan_family_uniform_geometry_v1.lean#L73) and the [prescribed representative](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_6_2_prescribed_stored_representative_v1.lean#L44) supply the analytic side. The [integrated comparison for Theorem 6.3](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_6_3_public_candidate_v2.lean#L59) identifies the finite tuple with its Taylor jet. Under the common-domain and norm hypotheses of [Theorem 6.3](https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/a263eb1a61119465a932b333b7efd6197d31485e/release/paper-v1.1/manuscript.md?plain=1#L1289-L1305), for $1<T_*<T_c$ the comparison yields
+3. **Identify the stored data.** The [uniform Cartan geometry](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_6_1_cartan_family_uniform_geometry_v1.lean#L73) and the [prescribed representative](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_6_2_prescribed_stored_representative_v1.lean#L44) supply the analytic side. The [integrated comparison for Theorem 6.3](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_6_3_public_candidate_v2.lean#L59) identifies the finite tuple with its Taylor jet. Under the common-domain and norm hypotheses of [Theorem 6.3](https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/a263eb1a61119465a932b333b7efd6197d31485e/release/paper-v1.1/manuscript.md?plain=1#L1289-L1305), for $1<T_{\ast}<T_c$ the comparison yields
 
 $$
 X_N=j_\varepsilon^N Y_C,\qquad
-\left\|X(1)-X_N(1)\right\|\leq
-\frac{M_C T_*^{-N-1}}{1-T_*^{-1}} .
+\left\lVert X(1)-X_N(1)\right\rVert\leq
+\frac{M_C T_{\ast}^{-N-1}}{1-T_{\ast}^{-1}} .
 $$
 
 The [6.3 blueprint](BLUEPRINT.md) follows the 14 stored component families and their inverses. In v6 the [finite execution clause](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L3088-L3094) relates the stored values of two finite constructions at the same analytic representative. The [transfer of the return comparison](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L3273-L3290) specifies how to change the finite part. Equality of the stored jets leaves the execution histories free to differ.
@@ -64,7 +64,7 @@ Read the [single-object predicate](ProjectiveTwistorEinsteinGerms/Cards/Definiti
 
 ## 2. Where the same comparison is used
 
-In the [opening quantifiers](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L97-L100) the order is $\exists\,P,\mathrm{src},\mathrm{Can},\beta$. The presentation and source determine `pick`. The assignment `Can` supplies canonical models and $\beta$ gives comparisons to them. Thus an object that appears in two squares has one assigned comparison. A new existential choice of $\beta$ inside each square would lose precisely that constraint.
+In the [opening quantifiers](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L97-L100) the order is $\exists\hspace{0.167em}P,\mathrm{src},\mathrm{Can},\beta$. The presentation and source determine `pick`. The assignment `Can` supplies canonical models and $\beta$ gives comparisons to them. Thus an object that appears in two squares has one assigned comparison. A new existential choice of $\beta$ inside each square would lose precisely that constraint.
 
 The [first part of the proof](ProjectiveTwistorEinsteinGerms/Cards/Solutions/S_9_12_main_correspondence_v6_v1.lean#L54-L65) obtains the four witnesses from v5 and extracts earlier results at those choices. The [second part](ProjectiveTwistorEinsteinGerms/Cards/Solutions/S_9_12_main_correspondence_v6_v1.lean#L66-L85) uses them where needed, inserts general results where they suffice and keeps the [previous assertions](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L3291-L3292) at the same choices. The [v5 predicate](ProjectiveTwistorEinsteinGerms/Cards/Definitions/D_9_12_v5_at_same_choices_v6.lean#L65) in turn retains the [v4 predicate](ProjectiveTwistorEinsteinGerms/Cards/Definitions/D_9_12_v4_at_same_choices_v5.lean#L95). The [argument guide](blueprint/arguments.md) identifies each use.
 
@@ -95,8 +95,8 @@ The issue is whether these local identifications can carry a specified vector. C
 
 $$
 b_i r_{ij}=b_j,\qquad
-b_o\,\mathrm{gain}_o\,\mathrm{root}_o
-  = \mathrm{native}_o\,\mathrm{vector}.
+b_o\hspace{0.167em}\mathrm{gain}_o\hspace{0.167em}\mathrm{root}_o
+  = \mathrm{native}_o\hspace{0.167em}\mathrm{vector}.
 $$
 
 The second equation fixes the common scalar freedom. With the analytic vector hypothesis, the comparison gives nonzero holomorphic coefficients and uniqueness subject to that calibration. Changing the calibration changes the question.
@@ -110,8 +110,8 @@ $$
 The equality after applying $F_i$ is tested with the mixed jets of the same representative. The [comparison with the regenerated transition](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L806-L837) uses the prescribed frame factors. On triples, the [equation involving both associators](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L1048-L1070) has the order
 
 $$
-U_{ij}\,\varphi^O_{ij}(U_{jk})\,C^O_{ijk}
-  = k_i(C^Z_{ijk})\,U_{ik}.
+U_{ij}\hspace{0.167em}\varphi^O_{ij}(U_{jk})\hspace{0.167em}C^O_{ijk}
+  = k_i(C^Z_{ijk})\hspace{0.167em}U_{ik}.
 $$
 
 Here $Z$ is the regenerated object and $k_i$ transports the second associator. The ordered products and their adjoints are compared on the stated intersections. The [local analyticity result](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L1071-L1083) explains the use of an open common triple domain. The [return square](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L1342-L1411) then tracks the given assignment at the object and its reindexing.
@@ -121,7 +121,7 @@ Here $Z$ is the regenerated object and $k_i$ transports the second associator. T
 In a [joint optical frame](ProjectiveTwistorEinsteinGerms/Cards/Definitions/D_8_1_optical_frame_v6.lean#L27-L45) take the two columns $\sigma$ and $\sigma\tau$, with vertical derivative $\partial_t$. Their Wronskian is
 
 $$
-\sigma\,\partial_t(\sigma\tau) - (\partial_t\sigma)\sigma\tau
+\sigma\hspace{0.167em}\partial_t(\sigma\tau) - (\partial_t\sigma)\sigma\tau
 =\sigma^2\partial_t\tau=1.
 $$
 
