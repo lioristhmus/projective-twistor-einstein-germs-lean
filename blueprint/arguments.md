@@ -14,7 +14,7 @@ Jump to [shared choices](#shared-choices), [moving objects and comparisons](#mov
 
 [`prior`](../ProjectiveTwistorEinsteinGerms/Cards/Solutions/S_9_12_main_correspondence_v6_v1.lean#L34) · [Clause 3291–3292](../ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L3291-L3292) · [Use](../ProjectiveTwistorEinsteinGerms/Cards/Solutions/S_9_12_main_correspondence_v6_v1.lean#L85) · Paper [9.12](https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/a263eb1a61119465a932b333b7efd6197d31485e/release/paper-v1.1/manuscript.md?plain=1#L2011)
 
-Take `P`, `src`, `Can` and `β` from v5. Extract the unit, generated return and shared naturality results through the earlier predicates. The [destructuring step](../ProjectiveTwistorEinsteinGerms/Cards/Solutions/S_9_12_main_correspondence_v6_v1.lean#L54-L65) explains how those results are available at the required choices. The last conjunct retains the whole v5 assertion there.
+The first argument (`prior`) supplies `P`, `src`, `Can` and `β` from the preceding formulation of Theorem 9.12. Extract the unit, generated return and shared naturality results through the earlier predicates. The [destructuring step](../ProjectiveTwistorEinsteinGerms/Cards/Solutions/S_9_12_main_correspondence_v6_v1.lean#L54-L65) explains how those results are available at the required choices. The last conjunct retains the entire earlier assertion at these same choices.
 
 `C_9_12_main_correspondence_v5` · [T](../ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v5.lean#L85) · [S](../ProjectiveTwistorEinsteinGerms/Cards/Solutions/S_9_12_main_correspondence_v5_v1.lean#L36) · [C](../ProjectiveTwistorEinsteinGerms/Cards/Closed/C_9_12_main_correspondence_v5.lean#L30)
 

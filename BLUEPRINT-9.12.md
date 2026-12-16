@@ -1,8 +1,8 @@
 # A proof blueprint for Theorem 9.12
 
-**Paper 1 · local analytic gravitational googly problem · manuscript v1.1 · Lean formulation v6**
+**Paper 1 · local analytic gravitational googly problem · manuscript v1.1**
 
-[Manuscript index](blueprint/manuscript.md)  ·  [The 19 proof arguments](blueprint/arguments.md)  ·  [Dependencies and checks](blueprint/dependencies.md)  ·  [Theorem 6.3](BLUEPRINT.md)
+[Manuscript index](blueprint/manuscript.md)  ·  [The 19 proof arguments](blueprint/arguments.md)  ·  [Dependencies and checks](blueprint/dependencies.md)  ·  [Theorem 6.3](BLUEPRINT.md)  ·  [Finite Laurent example](#a-finite-laurent-example)
 
 [Theorem 9.12](https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/a263eb1a61119465a932b333b7efd6197d31485e/release/paper-v1.1/manuscript.md?plain=1#L2011-L2025) asks a question about identity. Starting with two classes on one twistor space, can one recover the marked Einstein germ, pass to operators and back, and still recognize the **same** optical section, point modules and local twistors under the comparisons? Merely producing isomorphic objects separately would leave open which maps identify these structures.
 
@@ -52,7 +52,7 @@ X_N=j_\varepsilon^N Y_C,\qquad
 \frac{M_C T_{\ast}^{-N-1}}{1-T_{\ast}^{-1}} .
 $$
 
-The [6.3 blueprint](BLUEPRINT.md) follows the 14 stored component families and their inverses. In v6 the [finite execution clause](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L3088-L3094) relates the stored values of two finite constructions at the same analytic representative. The [transfer of the return comparison](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L3273-L3290) specifies how to change the finite part. Equality of the stored jets leaves the execution histories free to differ.
+The [6.3 blueprint](BLUEPRINT.md) follows the 14 stored component families and their inverses. In Theorem 9.12 the [finite execution clause](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L3088-L3094) relates the stored values of two finite constructions at the same analytic representative. The [transfer of the return comparison](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L3273-L3290) specifies how to change the finite part. Equality of the stored jets leaves the execution histories free to differ.
 
 ### Reverse route · why the independent input matters
 
@@ -66,7 +66,7 @@ Read the [single-object predicate](ProjectiveTwistorEinsteinGerms/Cards/Definiti
 
 In the [opening quantifiers](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L97-L100) the order is $\exists\hspace{0.167em}P,\mathrm{src},\mathrm{Can},\beta$. The presentation and source determine `pick`. The assignment `Can` supplies canonical models and $\beta$ gives comparisons to them. Thus an object that appears in two squares has one assigned comparison. A new existential choice of $\beta$ inside each square would lose precisely that constraint.
 
-The [first part of the proof](ProjectiveTwistorEinsteinGerms/Cards/Solutions/S_9_12_main_correspondence_v6_v1.lean#L54-L65) obtains the four witnesses from v5 and extracts earlier results at those choices. The [second part](ProjectiveTwistorEinsteinGerms/Cards/Solutions/S_9_12_main_correspondence_v6_v1.lean#L66-L85) uses them where needed, inserts general results where they suffice and keeps the [previous assertions](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L3291-L3292) at the same choices. The [v5 predicate](ProjectiveTwistorEinsteinGerms/Cards/Definitions/D_9_12_v5_at_same_choices_v6.lean#L65) in turn retains the [v4 predicate](ProjectiveTwistorEinsteinGerms/Cards/Definitions/D_9_12_v4_at_same_choices_v5.lean#L95). The [argument guide](blueprint/arguments.md) identifies each use.
+The [first part of the proof](ProjectiveTwistorEinsteinGerms/Cards/Solutions/S_9_12_main_correspondence_v6_v1.lean#L54-L65) takes its four witnesses from the [preceding statement](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v5.lean#L85) and extracts earlier results at those choices. The [second part](ProjectiveTwistorEinsteinGerms/Cards/Solutions/S_9_12_main_correspondence_v6_v1.lean#L66-L85) uses them where needed, inserts general results where they suffice and keeps the [previous assertions](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L3291-L3292) at the same choices. The [predicate for the shared choices](ProjectiveTwistorEinsteinGerms/Cards/Definitions/D_9_12_v5_at_same_choices_v6.lean#L65) in turn retains the [predicate for the generated projective return](ProjectiveTwistorEinsteinGerms/Cards/Definitions/D_9_12_v4_at_same_choices_v5.lean#L95). The [argument guide](blueprint/arguments.md) identifies each use.
 
 | What must survive in [the four preservation clauses](https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/a263eb1a61119465a932b333b7efd6197d31485e/release/paper-v1.1/manuscript.md?plain=1#L2013-L2019) | Where to examine the comparison |
 | --- | --- |
@@ -137,4 +137,20 @@ For a clock change $\tau'=\tau/d+u$, choose the prescribed local root $r^2=d$ an
 
 For example, start at [J.6](https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/a263eb1a61119465a932b333b7efd6197d31485e/release/paper-v1.1/manuscript.md?plain=1#L5275-L5288), read [the return square](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L1342-L1411), inspect [the shared arguments](ProjectiveTwistorEinsteinGerms/Cards/Solutions/S_9_12_main_correspondence_v6_v1.lean#L74) and follow the [closed proof of the square](ProjectiveTwistorEinsteinGerms/Cards/Closed/C_j_6e_origin_return_square_v6.lean#L15). Its application lists further closed theorems in order. The [dependency guide](blueprint/dependencies.md) shows how to trace those steps in either direction. The source files give the types of the maps and all mathematical premises.
 
-See the [reproduction instructions](README.md#source-and-build) for the package build and axiom checks. The separate [finite Laurent calculation](README.md#finite-laurent-calculation-using-axiommathstacks) has its own imports and checks. The blueprint describes the formal results and their relation to the paper. The kernel checks the Lean statements.
+See the [reproduction instructions](README.md#source-and-build) for the package build and axiom checks. The blueprint describes the formal results and their relation to the paper. The kernel checks the Lean statements.
+
+## A finite Laurent example
+
+The [AxiomMath/Stacks supplement](README.md#supplement-using-axiommaths-formalization-of-the-stacks-project) gives a second way to check one step in [Theorem 3.1](https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/a263eb1a61119465a932b333b7efd6197d31485e/release/paper-v1.1/manuscript.md?plain=1#L295-L306). It uses the projective-line calculation from [AxiomMath's Lean formalization of the Stacks Project](https://github.com/AxiomMath/Stacks).
+
+Take a Laurent polynomial in the overlap coordinate $\zeta$ at weight $m$ and fiber degree $n$. A change of representative on the north chart removes powers with exponent $h\geq 0$. The south chart removes those with $h\leq m-n$. This leaves the [middle range](ProjectiveTwistorEinsteinGerms/Twistor/FiniteLaurentMiddle.lean#L55-L57)
+
+$$
+m-n+1\leq h\leq -1.
+$$
+
+For $m=2$ and $n=4$, the only surviving power is $\zeta^{-1}$. For instance, $3\zeta^{-2}+5\zeta^{-1}+7$ has the unique middle representative $5\zeta^{-1}$.
+
+The [uniqueness proof](ProjectiveTwistorEinsteinGerms/Twistor/FiniteLaurentMiddle.lean#L77-L97) uses the direct sum decomposition from AxiomMath/Stacks. The paper takes the chart difference in the opposite order. [Reversing the sign](ProjectiveTwistorEinsteinGerms/Twistor/SourceCechDifferential.lean#L38-L53) preserves the space of coboundaries, so the same representative works in the paper's convention.
+
+For the two weights $m=2$ and $m=-6$, the [analytic statement](ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_3_1_cech_normal_form.lean#L10-L33) also treats convergent series and controls the two tails on a smaller neighborhood. Its [proof](ProjectiveTwistorEinsteinGerms/Cards/Solutions/S_3_1_cech_normal_form_v1.lean#L12-L29) is independent of the [six supplementary modules and their 17 checks](blueprint/dependencies.md#finite-laurent-checks-using-axiommathstacks).

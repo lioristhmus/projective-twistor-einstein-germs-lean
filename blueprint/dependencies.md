@@ -2,9 +2,9 @@
 
 [Proof blueprint](../BLUEPRINT-9.12.md) · [Manuscript index](manuscript.md) · [Argument guide](arguments.md)
 
-There are two useful counts here. The [main entry point](../ProjectiveTwistorEinsteinGerms.lean) imports 44 selected modules. Their full import graph contains **9,397 project modules** with the entry point excluded. The 9.12 v6 module accounts for 9,213 including itself. Definitions, proofs and supporting library modules all contribute to these counts.
+There are two useful counts here. The [main entry point](../ProjectiveTwistorEinsteinGerms.lean) imports 44 selected modules. Their full import graph contains **9,397 project modules** with the entry point excluded. The final Theorem 9.12 module accounts for 9,213, including itself. Definitions, proofs and supporting library modules all contribute to these counts.
 
-The main project has 36,876 direct internal imports. The separate six-module Stacks supplement adds five more. These counts exclude the package entry file, query scripts and external libraries.
+The main project has 36,876 direct internal imports. The separate [AxiomMath/Stacks supplement](#finite-laurent-checks-using-axiommathstacks) has six modules and five direct internal imports. These counts exclude the package entry file, query scripts and external libraries.
 
 The proof dependency graph focuses on the **2,728 closed applications** of the form `C = S C₁ … Cₙ` in the main package. Its 10,233 arrows point from a theorem to the closed theorems supplied to its proof. The graph records the order of arguments in each application, checked against the corresponding imports in `Cards/Closed`. A node with an empty list (510 cases) can still use definitions, library theorems and the resources of its proof module.
 
@@ -12,13 +12,13 @@ The union reached by queries 1–20 contains 1,058 nodes. Query 44 alone reaches
 
 ## Two paths through the graph
 
-Every arrow below is a **direct argument**. The diagram selects a few paths and omits other arguments. Numbers refer to the query table. In the [mathematical overview](../BLUEPRINT-9.12.md) arrows instead describe how to construct the objects.
+Every arrow below is a **direct argument**. The diagram selects a few paths and omits other arguments. Numbers refer to the query table. Queries 42–44 trace successive formulations of Theorem 9.12 within this one release. The suffixes `v4`, `v5` and `v6` distinguish their Lean declarations. In the [mathematical overview](../BLUEPRINT-9.12.md) arrows instead describe how to construct the objects.
 
 ```mermaid
 flowchart TD
-  V6["44 · 9.12 v6"]
-  V5["43 · 9.12 v5"]
-  V4["42 · 9.12 v4"]
+  V6["44 · 9.12 integrated proof"]
+  V5["43 · Shared choices"]
+  V4["42 · Projective return"]
   Shared["Earlier results at shared choices"]
   Move["39 · Moving composition"]
   Real["40 · Real family"]
@@ -48,7 +48,7 @@ flowchart TD
   class Th63,Th24,Th910 other
 ```
 
-For example, [9.12 v6](../ProjectiveTwistorEinsteinGerms/Cards/Closed/C_9_12_main_correspondence_v6.lean#L28) takes [the 9.7 result](../ProjectiveTwistorEinsteinGerms/Cards/Closed/C_9_7_prescribed_edge_and_comparison_v6.lean#L19) directly. That result uses queries 01 and 04. The [retained 6.3 proof](../ProjectiveTwistorEinsteinGerms/Cards/Closed/C_6_3_public_candidate_v2.lean#L22) uses these two results as well. Queries 34 and 36 take query 20 directly. In the other branch the [v4 application](../ProjectiveTwistorEinsteinGerms/Cards/Closed/C_9_12_main_correspondence_v4.lean#L73) uses the [earlier results at shared choices](../ProjectiveTwistorEinsteinGerms/Cards/Closed/C_9_12_v2_on_same_selections_v1_projective_v1.lean#L30). This is why the proof of v6 can carry earlier mathematical content without applying every earlier integrated theorem by name.
+For example, [the integrated proof of Theorem 9.12](../ProjectiveTwistorEinsteinGerms/Cards/Closed/C_9_12_main_correspondence_v6.lean#L28) takes [the 9.7 result](../ProjectiveTwistorEinsteinGerms/Cards/Closed/C_9_7_prescribed_edge_and_comparison_v6.lean#L19) directly. That result uses queries 01 and 04. The [retained 6.3 proof](../ProjectiveTwistorEinsteinGerms/Cards/Closed/C_6_3_public_candidate_v2.lean#L22) uses these two results as well. Queries 34 and 36 take query 20 directly. In the other branch the [proof at query 42](../ProjectiveTwistorEinsteinGerms/Cards/Closed/C_9_12_main_correspondence_v4.lean#L73) uses the [earlier results at shared choices](../ProjectiveTwistorEinsteinGerms/Cards/Closed/C_9_12_v2_on_same_selections_v1_projective_v1.lean#L30). The final proof thus retains results from earlier steps through its arguments.
 
 ## Main queries
 
@@ -113,9 +113,15 @@ For example, [9.12 v6](../ProjectiveTwistorEinsteinGerms/Cards/Closed/C_9_12_mai
 | [43](../checks/Main.lean#L45) | Theorem 9.12 with the earlier common choices | [T](../ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v5.lean#L85) · [S](../ProjectiveTwistorEinsteinGerms/Cards/Solutions/S_9_12_main_correspondence_v5_v1.lean#L36) · [C](../ProjectiveTwistorEinsteinGerms/Cards/Closed/C_9_12_main_correspondence_v5.lean#L30) | 2,402 | yes |
 | [44](../checks/Main.lean#L46) | Theorem 9.12, current formulation | [T](../ProjectiveTwistorEinsteinGerms/Cards/Theorems/T_9_12_main_correspondence_v6.lean#L97) · [S](../ProjectiveTwistorEinsteinGerms/Cards/Solutions/S_9_12_main_correspondence_v6_v1.lean#L33) · [C](../ProjectiveTwistorEinsteinGerms/Cards/Closed/C_9_12_main_correspondence_v6.lean#L28) | 2,668 | yes |
 
-## Stacks supplement
+## Finite Laurent checks using AxiomMath/Stacks
 
-The [separate check](../checks/Stacks.lean) imports the source differential. The six-module build connects the finite Laurent decomposition to the chosen Čech difference. Its 17 queries are separate from the graph above. See the [upstream attribution](../THIRD-PARTY.md#axiommathstacks) and [build commands](../README.md#stacks-supplement).
+The [six-module supplement](../README.md#supplement-using-axiommaths-formalization-of-the-stacks-project) checks the finite Laurent step in Theorem 3.1. The main graph above has no dependency on these modules. The [17 axiom queries](../checks/Stacks.lean) fall into three groups.
+
+- **01–05** check the unique middle representative and the range of exponents in the paper's notation.
+- **06–14** check the chart difference, its evaluation and the analytic properties of the finite sums.
+- **15–17** check the projective-line lemmas adapted from [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks). These lemmas supply the decomposition used in the first two groups.
+
+See the [worked example](../BLUEPRINT-9.12.md#a-finite-laurent-example), [upstream attribution](../THIRD-PARTY.md#axiommathstacks) and [build commands](../README.md#building-the-axiommathstacks-supplement).
 
 | Query | Module | Declaration |
 | ---: | --- | --- |
