@@ -1,6 +1,10 @@
 # Einstein germs and the local analytic gravitational googly problem
 
-This Lean 4 package accompanies Lior Isthmus's [Paper 1, version 1.1](https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/a263eb1a61119465a932b333b7efd6197d31485e/release/paper-v1.1/manuscript.md). It formalizes the main local analytic correspondence of Theorems 2.4 and 9.10–9.12. The starting data are two analytic classes on one projective twistor space. The comparison recovers marked Einstein metric germs and relates them to independently specified operator data, for complex Λ including zero.
+**[Paper v1.2 (PDF)](https://github.com/lioristhmus/projective-twistor-einstein-germs/releases/download/paper-v1.2/projective-twistor-einstein-germs-v1.2.pdf)** · [Zenodo DOI 10.5281/zenodo.25309051](https://doi.org/10.5281/zenodo.25309051) · [Hexagon 2611.00123v3](https://hexagonmath.org/2611.00123v3)
+
+This Lean 4 package formalizes the solution to the local analytic gravitational googly problem in Lior Isthmus's [Paper 1](https://github.com/lioristhmus/projective-twistor-einstein-germs). The formalization and the blueprint use [manuscript v1.1](https://github.com/lioristhmus/projective-twistor-einstein-germs/blob/a263eb1a61119465a932b333b7efd6197d31485e/release/paper-v1.1/manuscript.md) as their reference text. Version 1.2 retains the theorem and equation numbers.
+
+Theorems 2.4 and 9.10–9.12 give the main local analytic correspondence. The starting data are two analytic classes on one projective twistor space. The comparison recovers marked Einstein metric germs and relates them to independently specified operator data, for complex Λ including zero.
 
 **[Proof blueprint for Theorem 9.12](BLUEPRINT-9.12.md)** · [83 manuscript entries](blueprint/manuscript.md) · [19 direct arguments](blueprint/arguments.md) · [44 checked declarations](blueprint/dependencies.md)
 
@@ -24,9 +28,9 @@ The [supplement builds separately](#building-the-axiommathstacks-supplement) and
 
 ## Source and build
 
-The [first GitHub release](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/releases/tag/paper-v1.1-lean-9.12-v6) extends the earlier public formalization through Theorem 6.3. The suffix `v6` in the tag and in the Lean names for Theorem 9.12 identifies an internal revision of that theorem's statement. The manuscript version is 1.1.
+The [first GitHub release](https://github.com/lioristhmus/projective-twistor-einstein-germs-lean/releases/tag/paper-v1.1-lean-9.12-v6) extends the earlier public formalization through Theorem 6.3. The suffix `v6` in the tag and in the Lean names for Theorem 9.12 identifies an internal revision of that theorem's statement. The tag records the reference manuscript version, v1.1.
 
-Start in the root of a clean checkout with Git and elan installed. Verify the source inventory with `shasum -a 256 -c SHA256SUMS` on macOS or `sha256sum -c SHA256SUMS` on Linux. The [toolchain](lean-toolchain) selects Lean 4.35.0. The [manifest](lake-manifest.json) pins mathlib at `56a005855ea17e0b0958f73ec801ae140b0a1679` and the other Git dependencies. The manuscript SHA-256 is `4656ea43e242db566847247a8a189417760055f0a0dd7f3efa2f71e8f3e4f379`.
+Start in the root of a clean checkout with Git and elan installed. Verify the source inventory with `shasum -a 256 -c SHA256SUMS` on macOS or `sha256sum -c SHA256SUMS` on Linux. The [toolchain](lean-toolchain) selects Lean 4.35.0. The [manifest](lake-manifest.json) pins mathlib at `56a005855ea17e0b0958f73ec801ae140b0a1679` and the other Git dependencies. The SHA-256 of the v1.1 Markdown manuscript is `4656ea43e242db566847247a8a189417760055f0a0dd7f3efa2f71e8f3e4f379`.
 
 ### Main formalization
 
